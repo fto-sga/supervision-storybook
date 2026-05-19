@@ -1,0 +1,20 @@
+{
+  "title": {
+    "add": "Stop distribution"
+  },
+  "subtitle": {
+    "add": "Stop a distribution on a terminal"
+  },
+  "transactions": "Transactions",
+  "transactionsPlaceholder": "Select one or more transactions",
+  "noTransactions": "No transactions available",
+  "transactionsRequired": "Please select at least one transaction",
+  "execute": "Execute",
+  "success": "Success",
+  "error": "Error",
+  "invalidForm": "The form is invalid",
+  "noTransactionsSelected": "No transactions selected",
+  "stopSuccess": "The transactions have been successfully stopped: '{{ids}}'",
+  "stopPending": "The message has been sent to the terminal but it hasn't been processed yet",
+  "stopError": "The transactions could not be stopped: '{{ids}}'"
+}

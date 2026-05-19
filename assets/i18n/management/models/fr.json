@@ -1,0 +1,126 @@
+{
+	"title": "Liste des modèles",
+	"create-btn": "Créer un modèle",
+	"table": {
+		"id": "#",
+		"name": "Nom",
+		"description": "Description",
+		"manufacturer": "Fabriquant",
+		"forBoats": "Pour bateau",
+		"forCars": "Pour voiture",
+		"hatchPresent": "Une trappe",
+		"isHaropa": "Est Haropa"
+	},
+	"actions": {
+		"edit": "Modifier",
+		"delete": "Supprimer",
+		"delete_confirmation": "Êtes-vous sûr de vouloir supprimer le modèle '{{name}}' ?",
+		"delete_confirmation_header": "Suppression de l'entité",
+		"delete_accept": "Supprimer",
+		"delete_reject": "Annuler"
+	},
+	"create-update": {
+		"title": {
+			"add": "Création d'un modèle",
+			"edit": "Modification d'un modèle"
+		},
+		"subtitle": {
+			"add": "Remplissez les informations ci-dessous pour créer un modèle",
+			"edit": "Remplissez les informations ci-dessous pour modifier un modèle"
+		},
+		"back": "Retour",
+		"form": {
+			"basic": {
+				"title": "Informations",
+				"name": {
+					"label": "Nom du modèle",
+					"error": {
+						"required": "Le nom est requis",
+						"minlength": "Le nom doit contenir au moins 3 caractères"
+					}
+				},
+				"manufacturer": {
+					"label": "Fabriquant",
+					"error": {
+						"required": "Le fabriquant est requis",
+						"minlength": "Le fabriquant doit contenir au moins 2 caractères"
+					}
+				},
+				"description": {
+					"label": "Description",
+					"error": {
+						"required": "La description est requise",
+						"minlength": "La description doit contenir au moins 10 caractères"
+					}
+				}
+			},
+			"features": {
+				"title": "Caractéristiques",
+				"isHaropa": "Est HAROPA",
+				"hatchPresent": "Est verrouillable",
+				"forCars": "Pour voitures",
+				"forBoats": "Pour bateaux",
+				"yes": "Oui",
+				"no": "Non"
+			},
+			"chargingPoints": {
+				"title": "Points de charge",
+				"point": "Point de Charge",
+				"addPoint": "Ajouter un point de charge",
+				"removePoint": "Supprimer le point de charge",
+				"pointsCount": "points de charge",
+				"pointCount": "point de charge",
+				"connectors": {
+					"title": "Connecteurs disponibles",
+					"addConnector": "Ajouter un connecteur",
+					"connectorsCount": "connecteurs disponibles",
+					"connectorCount": "connecteur disponible",
+					"removeConnector": "Supprimer le connecteur",
+					"type": {
+						"label": "Type de connecteur",
+						"placeholder": "Sélectionner un type",
+						"error": {
+							"required": "Le type de connecteur est requis"
+						}
+					},
+					"position": {
+						"label": "Position",
+						"placeholder": "Sélectionner une position",
+						"left": "Gauche",
+						"right": "Droite",
+						"center": "Centre"
+					}
+				}
+			},
+			"buttons": {
+				"create": "Créer le modèle",
+				"edit": "Modifier le modèle"
+			}
+		},
+		"errors": {
+			"error": "Erreur",
+			"success": "Succès",
+			"modelCreated": "Modèle créé avec succès",
+			"modelUpdated": "Modèle modifié avec succès",
+			"modelDeleted": "Modèle supprimé avec succès",
+			"modelNotFound": "Modèle introuvable.",
+			"modelNotFoundWithName": "Le modèle '{{name}}' n'a pas été trouvé.",
+			"createFailed": "Échec de la création du modèle.",
+			"updateFailed": "Échec de la modification du modèle.",
+			"deleteFailed": "Impossible de supprimer le modèle",
+			"deleteFailedHeader": "Suppression impossible",
+			"loadConnectorTypes": "Impossible de charger les types de connecteurs",
+			"forbidden": "Vous n'avez pas la permission nécessaire.",
+			"forbiddenDelete": "Vous n'avez pas la permission de supprimer ce modèle.",
+			"notFound": "Le modèle n'a pas été trouvé.",
+			"badRequest": "Données invalides.",
+			"serverError": "Une erreur interne s'est produite.",
+			"deleteError": "Une erreur s'est produite lors de la suppression du modèle.",
+			"unexpectedError": "Une erreur inattendue s'est produite."
+		}
+	},
+	"mobile": {
+		"name": "Nom",
+		"description": "Description"
+	}
+}

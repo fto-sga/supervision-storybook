@@ -1,0 +1,22 @@
+{
+	"title": {
+		"add": "Data Transfer"
+	},
+	"subtitle": {
+		"add": "Send configuration data to the selected terminals"
+	},
+	"execute": "Execute",
+	"stations": "Stations",
+	"stationsPlaceholder": "Select Stations",
+	"messageId": "Message ID",
+	"messageIdPlaceholder": "Select Message ID",
+	"key": "Key",
+	"value": "Value",
+	"terminalResponses": "Terminal Responses",
+	"terminalResponse": "Terminal Response",
+	"stationsEmpty": "No stations found",
+	"stationsRequired": "Please select a station",
+	"messageIdRequired": "Please select or enter a message ID",
+	"success": "Success",
+	"pending": "The message has been sent to the terminal but it hasn't been processed yet"
+}

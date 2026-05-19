@@ -1,0 +1,6 @@
+{
+	"title": "Historique des versions",
+	"version": "Version {{version}}",
+	"versionHeader": "Version {{version}} - {{date}}",
+	"selectVersion": "Sélectionnez une version pour voir les détails"
+}

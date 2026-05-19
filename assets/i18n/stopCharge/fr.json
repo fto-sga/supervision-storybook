@@ -1,0 +1,12 @@
+{
+  "title": "Arrêter la charge",
+  "confirmMessage": "Êtes-vous sûr de vouloir arrêter la charge sur le connecteur n°{{connectorNum}} ?",
+  "cancel": "Annuler",
+  "stopCharge": "Arrêter la charge",
+  "success": "Succès",
+  "successDetail": "Charge arrêtée avec succès sur le connecteur {{connectorNum}}",
+  "error": "Erreur",
+  "errorDetail": "Impossible d'arrêter la charge sur le connecteur {{connectorNum}}",
+  "terminalOffline": "Borne hors ligne",
+  "terminalOfflineDetail": "La borne est hors ligne. Impossible d'arrêter la charge."
+}

@@ -1,0 +1,160 @@
+{
+	"title": "Incidents List",
+	"create-btn": "Add incident",
+	"tasks-btn": "Manage tasks",
+	"table": {
+		"id": "#",
+		"status": "Status",
+		"terminal": "Terminal",
+		"description": "Description",
+		"emergencyFollowUp": "Emergency / Follow-up",
+		"emergency": "Emergency",
+		"followUp": "Status Follow-up",
+		"solution": "Solution",
+		"reportedAt": "Reported on",
+		"createdAt": "Creation date",
+		"updatedAt": "Last updated",
+		"nbCalls": "No. of calls"
+	},
+	"actions": {
+		"edit": "Edit",
+		"delete": "Delete",
+		"resolve": "Resolve",
+		"delete_confirmation": "Are you sure you want to delete incident #{{id}}?",
+		"delete_confirmation_header": "Delete Confirmation"
+	},
+	"create-update": {
+		"title": {
+			"add": "Report an Incident",
+			"edit": "Edit Incident"
+		},
+		"subtitle": {
+			"add": "Fill in the information below to create an incident.",
+			"edit": "Fill in the information below to edit an incident."
+		},
+		"back": "Back",
+		"form": {
+			"terminal": {
+				"label": "Terminal",
+				"placeholder": "Select a terminal",
+				"error": "Terminal is required.",
+				"filterPlaceholder": "Search a terminal"
+			},
+			"declarationDate": {
+				"label": "Declaration Date and Time",
+				"error": "Date and time are required."
+			},
+			"urgency": {
+				"label": "Urgency",
+				"placeholder": "Select urgency level",
+				"error": "Urgency level is required.",
+				"levels": {
+					"low": "Low",
+					"medium": "Medium",
+					"high": "High"
+				}
+			},
+			"followUpStatus": {
+				"label": "Follow-up Status",
+				"placeholder": "Select follow-up status",
+				"error": "Follow-up status is required."
+			},
+			"description": {
+				"label": "Problem Description",
+				"error": {
+					"required": "Description is required.",
+					"minlength": "Description must be at least 10 characters long."
+				}
+			},
+			"isInternal": "Internal Incident",
+			"isResolved": "Incident Resolved",
+			"resolution": {
+				"title": "Resolved Incident Details",
+				"label": "Resolution Description",
+				"placeholder": "Describe how the incident was resolved",
+				"error": {
+					"required": "Resolution description is required.",
+					"minlength": "Resolution description must be at least 10 characters long."
+				}
+			},
+			"tasks": {
+				"title": "Tasks performed to resolve the incident",
+				"search": {
+					"add": "Add this task",
+					"label": "Search or create a task",
+					"placeholder": "Search or enter a new task...",
+					"button": "Add this task",
+					"noMatch": "No predefined task matches. Click \"Add this task\" to create a new task.",
+					"noPredefined": "No predefined tasks available."
+				},
+				"selected": {
+					"title": "Tasks performed",
+					"deleteAll": "Delete all",
+					"none": "No tasks selected. Use the search field above to add tasks."
+				}
+			},
+			"buttons": {
+				"create": "Create an incident",
+				"edit": "Edit an incident"
+			}
+		},
+		"errors": {
+			"loadTasks": "Unable to load predefined tasks.",
+			"loadTerminals": "Unable to load terminals.",
+			"loadIncident": "Unable to load incident.",
+			"emptyTerminals": "The terminal list is empty. Unable to pre-fill the form.",
+			"loadError": "An error occurred while loading the incident.",
+			"createError": "Unable to create incident",
+			"updateError": "Unable to update incident",
+			"taskExists": "Task exists",
+			"taskExistsDetail": "This task already exists in the list.",
+			"success": "Success",
+			"createSuccess": "Incident created successfully",
+			"updateSuccess": "Incident updated successfully"
+		}
+	},
+	"status": {
+		"resolved": "Resolved on ",
+		"unresolved": "Unresolved",
+		"movement": "Movement on {{date}}"
+	},
+	"mobile": {
+		"status": "Status",
+		"resolved": "Resolved",
+		"unresolved": "Unresolved",
+		"terminal": "Terminal",
+		"description": "Description",
+		"see_more": "See more",
+		"see_less": "See less",
+		"emergency": "Emergency",
+		"low": "Low",
+		"medium": "Medium",
+		"high": "High",
+		"created_at": "Created on",
+		"calls": "Calls"
+	},
+	"messages": {
+		"error": "Error",
+		"success": "Success",
+		"internal_error": "Internal Error",
+		"incident_not_found": "Incident not found.",
+		"incident_not_found_with_id": "Incident '{id}' not found.",
+		"no_permission_delete": "You don't have permission to delete this incident.",
+		"no_permission_resolve": "You don't have permission to resolve this incident.",
+		"delete_error": "An error occurred while deleting the incident.",
+		"resolve_error": "An error occurred while resolving the incident.",
+		"delete_success": "Incident deleted successfully",
+		"resolve_success": "Incident resolved successfully"
+	},
+	"followUpStatus": {
+		"INTERVENTION_A_PREVOIR": "Intervention to schedule",
+		"A_SURVEILLER": "To monitor",
+		"VERIFICATION_BE_DEMANDEE": "BE verification requested",
+		"AUTO": "Automatic resolution",
+		"MAINTENEUR_A_PREVENIR": "Maintainer to notify",
+		"MAINTENEUR_PREVENU": "Maintainer notified",
+		"EN_ATTENTE_DEVIS_SIGNE": "Awaiting signed quote",
+		"EN_ATTENTE_PIECES": "Awaiting parts",
+		"DEPLACEMENT_SGA_NON_POSSIBLE": "SGA visit not possible"
+	}
+}

@@ -1,0 +1,20 @@
+{
+	"title": {
+		"add": "Libérer un connecteur"
+	},
+	"subtitle": {
+		"add": "Sélectionnez une borne et un connecteur pour le libérer"
+	},
+	"terminals": "Borne",
+	"stationsPlaceholder": "Sélectionner une ou plusieurs bornes",
+	"stationsRequired": "Veuillez sélectionner au moins une borne",
+	"stationsEmpty": "Aucune borne sélectionnée",
+	"connector": "Connecteur",
+	"connectorPlaceholder": "Sélectionner un connecteur",
+	"connectorRequired": "Veuillez sélectionner un connecteur",
+	"connectorEmpty": "Aucun connecteur disponible",
+	"execute": "Exécuter",
+	"success": "Connecteur libéré avec succès",
+	"error": "Une erreur est survenue lors de la libération du connecteur",
+	"terminalOffline": "La borne est hors ligne. Impossible de libérer le connecteur."
+}

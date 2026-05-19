@@ -1,0 +1,40 @@
+{
+	"title": {
+		"add": "Change Availability"
+	},
+	"subtitle": {
+		"add": "Modifies the availability of a terminal."
+	},
+	"terminal": "Terminal",
+	"terminalPlaceholder": "Search for a terminal...",
+	"noTerminals": "No terminals online currently",
+	"connector": "Connector Number",
+	"connectorPlaceholder": "Select a connector",
+	"availability": "Availability",
+	"availabilityPlaceholder": "Select availability",
+	"execute": "Apply",
+	"changeAvailability": "Change Availability",
+	"selectAvailabilityForConnector": "Please select the availability for connector {{connectorNum}}:",
+	"changeState": "Change State",
+	"cancel": "Cancel",
+	"makeConnectorAvailable": "Make connector available",
+	"makeConnectorUnavailable": "Make connector unavailable",
+	"available": "Available",
+	"unavailable": "Unavailable",
+	"connectorStatusChanged": "Connector {{connectorNum}} successfully {{status}}",
+	"deactivated": "deactivated",
+	"activated": "activated",
+	"scheduled": "Scheduled",
+	"availabilityChangeScheduled": "Availability change request scheduled",
+	"refused": "Refused",
+	"terminalRefusedRequest": "The terminal refused the availability change request",
+	"unableToChangeState": "Unable to change the connector state",
+	"terminalOffline": "Terminal offline",
+	"terminalOfflineDetail": "The terminal is offline. Unable to change availability.",
+	"terminalRequired": "Please select a terminal",
+	"connectorRequired": "Please select a connector",
+	"availabilityRequired": "Please select an availability",
+	"terminalEmpty": "No terminal selected",
+	"connectorEmpty": "No connector selected",
+	"availabilityEmpty": "No availability selected"
+}

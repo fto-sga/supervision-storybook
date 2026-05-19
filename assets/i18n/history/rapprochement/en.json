@@ -1,0 +1,50 @@
+{
+	"title": "Reconciliation History",
+	"upload": {
+		"chooseLabel": "Upload Excel File",
+		"uploadLabel": "Process File",
+		"dragDrop": "Drag and drop Excel files here or click to upload",
+		"supportedFormats": "Supported formats: .xls, .xlsx (Max size: 1MB)"
+	},
+	"summary": {
+		"totalLines": "Total Lines",
+		"impossible": "Impossible",
+		"differences": "Differences"
+	},
+	"export": {
+		"button": "Export"
+	},
+	"table": {
+		"id": "#",
+		"management": "Management",
+		"supervision": "Supervision",
+		"managementPart": "Management Part",
+		"supervisionPart": "Supervision Part",
+		"result": "Result",
+		"date": "Date",
+		"amount": "Amount",
+		"cost": "Cost",
+		"total": "Total",
+		"number": "Number",
+		"valueDate": "Value Date",
+		"totalAmount": "Total Amount",
+		"transactions": "Transactions",
+		"contract": "Contract",
+		"terminal": "Terminal",
+		"difference": "Difference",
+		"nbTransactions": "Nb Trans.",
+		"contractNumber": "Contract No.",
+		"terminalName": "Terminal",
+		"noData": "Download and process your file for reconciliation",
+		"noMatch": "No match found"
+	},
+	"messages": {
+		"noFile": "No file selected",
+		"processFailed": "Failed to process Excel file",
+		"readFailed": "Failed to read file",
+		"noValidData": "No valid data found in the uploaded file",
+		"success": "Reconciliation data processed successfully",
+		"noDataReturned": "No data returned from server",
+		"processingFailed": "Failed to process reconciliation data"
+	}
+}

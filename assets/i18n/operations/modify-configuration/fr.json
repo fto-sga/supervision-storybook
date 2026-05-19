@@ -1,0 +1,28 @@
+{
+  "title": {
+    "add": "Modifier la configuration"
+  },
+  "subtitle": {
+    "add": "Modifier les paramètres de configuration des bornes sélectionnées"
+  },
+  "terminals": "Borne(s)",
+  "stationsPlaceholder": "Sélectionner une ou plusieurs bornes",
+  "stationsRequired": "Veuillez sélectionner au moins une borne",
+  "key": "Clé",
+  "keyPlaceholder": "Sélectionner une clé",
+  "keyRequired": "Veuillez sélectionner une clé",
+  "keyValue": "Valeur",
+  "keyValuePlaceholder": "Sélectionner une valeur",
+  "keyValueRequired": "Veuillez sélectionner une valeur",
+  "customKey": "Clé personnalisée",
+  "customKeyRequired": "Veuillez entrer une clé personnalisée",
+  "customKeyPlaceholder": "Sélectionner une clé personnalisée",
+  "stationsEmpty": "Aucune borne sélectionnée",
+  "submit": "Exécuter",
+  "success": "Configuration modifiée",
+  "successDetail": "La configuration a bien été modifiée sur la borne '{terminalName}'",
+  "error": "Erreur",
+  "errorDetail": "La configuration n'a pas été modifiée sur la borne '{terminalName}'",
+  "rebootRequired": "Redémarrage requis",
+  "rebootRequiredDetail": "La configuration a été modifiée sur la borne '{terminalName}', mais un redémarrage est nécessaire pour appliquer les changements"
+}

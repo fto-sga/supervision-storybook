@@ -1,0 +1,41 @@
+ <svg width="width" height="height" class="iconClass" id="flag-icon-css-it"
+        xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px"
+        y="0px" viewBox="0 0 100 60" style="enable-background:new 0 0 100 60;" xml:space="preserve">
+    <style>
+        .st0 {
+            clip-path: url(#SVGID_00000047056824088548482410000014735254852586144925_);
+        }
+
+        .st1 {
+            fill-rule: evenodd;
+            clip-rule: evenodd;
+            fill: #FFFFFF;
+        }
+
+        .st2 {
+            fill-rule: evenodd;
+            clip-rule: evenodd;
+            fill: #00318F;
+        }
+
+        .st3 {
+            fill-rule: evenodd;
+            clip-rule: evenodd;
+            fill: #CE2B37;
+        }
+    </style>
+    <g>
+        <defs>
+            <path id="SVGID_1_"
+                    d="M90,60H10C4.5,60,0,55.5,0,50V10C0,4.5,4.5,0,10,0h80c5.5,0,10,4.5,10,10v40C100,55.5,95.5,60,90,60z" />
+        </defs>
+        <clipPath id="SVGID_00000094579189362933787950000012380842187399304851_">
+            <use xlink:href="#SVGID_1_" style="overflow:visible;" />
+        </clipPath>
+        <g style="clip-path:url(#SVGID_00000094579189362933787950000012380842187399304851_);">
+            <path class="st1" d="M0,0h100v60H0V0z" />
+            <path class="st2" d="M0,0h33.3v60H0V0z" />
+            <path class="st3" d="M66.7,0H100v60H66.7V0z" />
+        </g>
+    </g>
+</svg>

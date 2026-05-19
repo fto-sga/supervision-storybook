@@ -1,0 +1,311 @@
+{
+  "title": "Liste des badges",
+  "create-btn": "Ajouter un badge",
+  "import-waitlist-btn": "Importer badges d'attente",
+  "type": {
+    "2": "Communautaire",
+    "9": "Prépayé",
+    "1": "SGA",
+    "10": "Réservations obligatoires"
+  },
+  "table": {
+    "id": "#",
+    "name": "Nom",
+    "value": "Valeur",
+    "expiryAt": "Date d'expiration",
+    "blocked": "Bloqué",
+    "owner": "Propriétaire",
+    "note": "Note",
+    "transactionCount": "Nb. Util.",
+    "wallet": "Portefeuille",
+    "entityAndParent": "Entité Propriétaire"
+  },
+  "actions": {
+    "details": "Détails",
+    "viewTransactions": "Voir les transactions",
+    "viewBadgePassages": "Voir les passages de badge",
+    "edit": "Editer",
+    "block": "Bloquer",
+    "unblock": "Débloquer",
+    "delete": "Supprimer",
+    "unlink": "Délier",
+    "addFunds": "Modifier des fonds",
+    "modifyFunds": "Modifier les fonds"
+  },
+  "dialogs": {
+    "block": {
+      "message": "Êtes-vous sûr de vouloir bloquer le badge '{{name}}' ?",
+      "header": "Bloquer un badge",
+      "acceptLabel": "Bloquer",
+      "rejectLabel": "Annuler"
+    },
+    "unlink": {
+      "message": "Êtes-vous sûr de vouloir supprimer l'attribution du badge '{{name}}' ?",
+      "header": "Suppression d'une attribution",
+      "acceptLabel": "Supprimer",
+      "rejectLabel": "Annuler"
+    },
+    "unblock": {
+      "message": "Êtes-vous sûr de vouloir débloquer le badge '{{name}}' ?",
+      "header": "Déblocage d'un badge",
+      "acceptLabel": "Débloquer",
+      "rejectLabel": "Annuler"
+    },
+    "delete": {
+      "message": "Êtes-vous sûr de vouloir supprimer le badge '{{name}}' ?",
+      "header": "Suppression de l'entité",
+      "acceptLabel": "Supprimer",
+      "rejectLabel": "Annuler"
+    }
+  },
+  "messages": {
+    "success": "Succès",
+    "error": "Erreur",
+    "internalError": "Erreur interne",
+    "warning": "Attention",
+    "partialImport": "Import partiel",
+    "badgesExist": "Badges déjà existants",
+    "importFailed": "Échec",
+    "blockSuccess": "Badge bloqué avec succès",
+    "alreadyBlocked": "Le badge est déjà bloqué",
+    "blockError": "Une erreur s'est produite lors du blocage du badge.",
+    "unlinkSuccess": "Badge délié avec succès",
+    "unlinkError": "Une erreur s'est produite lors de la suppression de l'attribution du badge.",
+    "unblockSuccess": "Badge débloqué avec succès",
+    "alreadyUnblocked": "Le badge est déjà débloqué",
+    "unblockError": "Une erreur s'est produite lors du déblocage du badge.",
+    "deleteSuccess": "Badge supprimé avec succès",
+    "deleteNotPermitted": "Vous n'avez pas la permission de supprimer ce badge.",
+    "deleteNotFound": "Le badge '{{name}}' n'a pas été trouvé.",
+    "deleteError": "Une erreur s'est produite lors de la suppression du badge.",
+    "noBadgesFound": "Aucun badge trouvé dans le fichier CSV",
+    "importSuccess": "{{count}} badges ont été importés avec succès",
+    "partialImportDetail": "{created} badges importés, {{failed}} badges déjà existants",
+    "badgesExistDetail": "Badges non importés: {{tags}}",
+    "allBadgesExist": "Tous les badges, au nombre de {{count}}, existent déjà dans le système",
+    "importError": "Impossible d'importer les badges: {{error}}",
+    "addFundsSuccess": "Fonds ajoutés avec succès: {{amount}}",
+    "subtractFundsSuccess": "Fonds soustraits avec succès: {{amount}}",
+    "addFundsError": "Une erreur s'est produite lors de la modification des fonds."
+  },
+  "create-edit": {
+    "title": {
+      "add": "Création d'un badge",
+      "edit": "Modification de badge"
+    },
+    "subtitle": {
+      "add": "Remplissez les informations ci-dessous pour créer un badge",
+      "edit": "Remplissez les informations ci-dessous pour modifier un badge"
+    },
+    "back": "Retour",
+    "form": {
+      "recreate-badge": {
+        "label": "Supprimer et recréer ce badge avec les informations actuelles"
+      },
+      "rfid": {
+        "label": "RFID",
+        "placeholder": "Entrez un RFID",
+        "notFind": "Badge non trouvé. Cliquez-ici pour le créer et l'ajouter",
+        "footer": "Format attendu: 8, 12 ou 14 caractères hexadécimaux de 0 à 9 et de A à F. Exemple: 1A2B3C4D",
+        "verify": "Vérifier",
+        "import": "Importer des RFID",
+        "fileFormat": "Format du fichier"
+      },
+      "badges": {
+        "manual": "Badges ajoutés manuellement",
+        "imported": "Badges importés",
+        "none": "Aucun badge sélectionné",
+        "alreadyAdded": "Badge déjà ajouté",
+        "alreadyAddedDetail": "Ce badge est déjà dans la liste.",
+        "alreadyExists": "Badges déjà existants",
+        "alreadyExistsDetail": "Les badges suivants existent déjà: {{badges}}",
+        "conflict": "Badges en conflit",
+        "conflictDetail": "Les badges suivants sont en conflit et ne peuvent pas être ajoutés: {{badges}}",
+        "error": "Erreur de vérification",
+        "errorDetail": "Erreur lors de la vérification des badges suivants: {{badges}}"
+      },
+      "tagType": {
+        "label": "Type de badge",
+        "placeholder": "Sélectionnez un type de badge",
+        "options": {
+          "generic": "Générique",
+          "community": "Communautaire",
+          "sga": "SGA",
+          "prepaid": "Prépayé",
+          "reservation": "Réservations obligatoires"
+        },
+        "required": "Sélectionnez un type de badge"
+      },
+      "client": {
+        "label": "Entité propriétaire",
+        "placeholder": "Sélectionnez une entité propriétaire",
+        "noResult": "Aucun résultat trouvé",
+        "none": "Aucun propriétaire sélectionné"
+      },
+      "entity": {
+        "label": "Entité",
+        "placeholder": "Sélectionnez une ou plusieurs entités",
+        "required": "Sélectionnez au moins une entité ou des bornes associées",
+        "none": "Aucune entité sélectionnée",
+        "tooltip": "Sélectionnez les entités où les badges pourront se charger"
+      },
+      "name": {
+        "label": "Nom",
+        "placeholder": "Entrez un nom"
+      },
+      "owner": {
+        "label": "Propriétaire (Ex: Nom Prenom, immatriculation, société, etc...)",
+        "placeholder": "Veuillez entrer le propriétaire",
+        "required": "Veuillez entrer le propriétaire"
+      },
+      "description": {
+        "label": "Description",
+        "placeholder": "Entrez une description"
+      },
+      "date": {
+        "label": "Date d'expiration",
+        "placeholder": "Entrez une date d'expiration (optionnel)"
+      },
+      "blocked": {
+        "label": "Bloquer par défaut"
+      },
+      "terminals": {
+        "label": "Bornes associées",
+        "placeholder": "Sélectionnez les bornes",
+        "dialog": {
+          "title": "Sélection d'une ou plusieurs bornes",
+          "search": "Rechercher une borne..."
+        },
+        "none": "Aucune bornes sélectionnée"
+      },
+      "prepaid": {
+        "title": "Configuration badge prépayé",
+        "min-balence": {
+          "label": "Solde minimum",
+          "footer": "Ce montant désigne le solde minimum requis pour pouvoir lancer une charge"
+        },
+        "max-balance": {
+          "label": "Solde maximum"
+        }
+      },
+      "credit-configuration": {
+        "title": "Configuration du crédit régulier",
+        "label": "Activer le crédit régulier",
+        "period": {
+          "label": "Périodicité",
+          "placeholder": "Selectionnez une période",
+          "options": {
+            "daily": "Journalier",
+            "weekly": "Hebdomadaire - tous les lundis",
+            "monthly": "Mensuel - tous les 1ers du mois"
+          }
+        },
+        "amount": {
+          "label": "Montant"
+        },
+        "credit-now": "Créditer maintenant"
+      },
+      "btn": {
+        "create": "Créer un badge",
+        "edit": "Modifier le badge",
+        "cancel": "Annuler",
+        "confirm": "Confirmer",
+        "close": "Fermer",
+        "add": "Ajouter",
+        "create-new": "Créer"
+      },
+      "validation": {
+        "checking": "Vérification du RFID en cours...",
+        "exists": "Le RFID existe. Vous pouvez l'ajouter à la liste.",
+        "not-exists": "Le RFID n'existe pas. Vous pouvez créer un nouveau badge.",
+        "conflict": "Ce badge existe ne peut pas être ajouté (déjà assigné ou en conflit)",
+        "error": "Erreur lors de la vérification du RFID",
+        "badge-found": "Badge trouvé",
+        "badge-found-detail": "Le badge existe mais les détails ne sont pas disponibles. Vous pouvez l'ajouter.",
+        "unknown": "Inconnu",
+        "existing": "Existant",
+        "invalid-format": "Format RFID invalide"
+      },
+      "messages": {
+        "create-success": "Badges créés avec succès",
+        "create-success-detail": "Les badges ont été créés avec succès.",
+        "create-error": "Erreur lors de la création des badges",
+        "create-error-detail": "Une erreur est survenue lors de la création des badges.",
+        "update-success": "Badge modifié avec succès",
+        "update-success-detail": "Le badge a bien été modifié avec succès.",
+        "validation-failed": "Validation échouée",
+        "validation-failed-detail": "Vous devez sélectionner au moins une Entité et/ou des Bornes associées."
+      },
+      "separator": "ET / OU",
+      "multiple-config": "Vous pouvez configurer plusieurs badges en même temps avec la même configuration",
+      "tutorial": {
+        "title": "Format du fichier d'import",
+        "accepted-format": "Format accepté:",
+        "file-type": "Fichier .csv ou .xlsx",
+        "column": "Une colonne avec les RFID",
+        "one-per-line": "Un RFID par ligne",
+        "no-header": "Pas d'en-tête nécessaire",
+        "example": "Exemple:",
+        "copy-paste": "Vous pouvez copier-coller ces données dans Excel ou un éditeur de texte pour créer votre fichier."
+      },
+      "non-rfid": {
+        "title": "Valeurs non-RFID détectées",
+        "message": "Le fichier importé contient des valeurs qui ne sont pas au format RFID standard. Souhaitez-vous conserver ces valeurs ?",
+        "values": "Valeurs non-RFID :",
+        "keep": "Conserver ces valeurs"
+      },
+      "terminals-selected": "{0} bornes sélectionnées"
+    }
+  },
+  "export": {
+    "columns": {
+      "id": "Identifiant",
+      "name": "Nom",
+      "value": "Valeur",
+      "expiryAt": "Date d'expiration",
+      "blocked": "Bloqué",
+      "owner": "Propriétaire",
+      "note": "Remarque",
+      "transactionCount": "Nombre de transactions"
+    }
+  },
+  "details": {
+    "title": "Détails du badge",
+    "sections": {
+      "owner": "Propriétaire",
+      "general": "Informations générales",
+      "status": "Statut",
+      "note": "Note"
+    },
+    "fields": {
+      "name": "Nom",
+      "value": "Valeur",
+      "expiry": "Expiration",
+      "status": "État",
+      "wallet": "Portefeuille",
+      "walletMin": "Portefeuille Min",
+      "walletMax": "Portefeuille Max",
+      "creditId": "ID Crédit",
+      "creditAmount": "Montant Crédit",
+      "creditPeriod": "Période Crédit"
+    },
+    "values": {
+      "blocked": "Bloqué",
+      "active": "Actif"
+    },
+    "close": "Fermer"
+  },
+  "addFunds": {
+    "title": "Modifier les fonds",
+    "subtitle": "Modifier les fonds du badge '{{name}}'",
+    "amountLabel": "Nouveau montant",
+    "amountPlaceholder": "Entrez le nouveau montant",
+    "amountRequired": "Le montant est requis",
+    "cancel": "Annuler",
+    "confirm": "Confirmer",
+    "currentWallet": "Portefeuille actuel",
+    "walletMinLabel": "Minimum autorisé",
+    "walletMaxLabel": "Maximum autorisé",
+    "resultingWallet": "Nouveau solde"
+  }
+}

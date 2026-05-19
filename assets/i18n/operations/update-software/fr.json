@@ -1,0 +1,21 @@
+{
+	"title": {
+		"add": "Mettre à jour du logiciel"
+	},
+	"subtitle": {
+		"add": "Mettre à jour du logiciel de la borne"
+	},
+	"station": "Borne",
+	"stationPlaceholder": "Rechercher une borne...",
+	"execute": "Exécuter",
+	"URLError": "URL invalide",
+	"URL": "URL",
+	"triesNumber": "Nombre d'essai",
+	"triesNumberError": "Le nombre d'essai doit être supérieur ou égal à 1",
+	"dayDelay": "Délai entre chaque essai",
+	"dayDelayError": "Le délai doit être supérieur ou égal à 0",
+	"dateUpdate": "Date de mise à jour",
+	"dateUpdateError": "La date de mise à jour est requise",
+	"stationEmpty": "Aucune borne trouvée",
+	"stationError": "Veuillez sélectionner une borne"
+}

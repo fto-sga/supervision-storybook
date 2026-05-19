@@ -1,0 +1,25 @@
+{
+	"title": {
+		"add": "Clear Charging Profile"
+	},
+	"subtitle": {
+		"add": "Clear Charging Profile"
+	},
+	"terminal": "Terminal",
+	"search": "Search Terminal",
+	"execute": "Execute",
+	"chargingProfileID": "Charging Profile ID",
+	"chargePoint": "Charge Point",
+	"stackLevel": "Stack Level",
+	"chargingProfilePurpose": "Charging Profile Purpose",
+	"searchChargePoint": "Search a charge point...",
+	"searchChargingProfilePurpose": "Search a charging profile purpose...",
+	"terminalEmpty": "No terminal found",
+	"terminalRequired": "Please select a terminal",
+	"chargingProfileIDRequired": "Please select a charging profile",
+	"chargePointRequired": "Please select a charge point",
+	"stackLevelRequired": "Please select a stack level",
+	"chargingProfilePurposeRequired": "Please select a charging profile purpose",
+	"chargePointEmpty": "No charge point found",
+	"chargingProfilePurposeEmpty": "No charging profile purpose found"
+}

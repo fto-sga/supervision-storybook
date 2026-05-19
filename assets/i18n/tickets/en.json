@@ -1,0 +1,107 @@
+{
+	"title": "Tickets list",
+	"create-btn": "Add a ticket",
+	"table": {
+		"id": "#",
+		"subject": "Subject",
+		"userName": "User",
+		"entity": "Entity",
+		"status": "Status",
+		"station": "Terminal",
+		"createdAt": "Created on",
+		"lastMessageDate": "Last message date"
+	},
+	"actions": {
+		"view": "View",
+		"delete": "Delete"
+	},
+	"status": {
+		"STATUS_ANSWER_WAITED": "Waiting for response",
+		"STATUS_ANSWERED": "Answered",
+		"STATUS_BEINGRESOLVED": "Being resolved",
+		"STATUS_RESOLVED": "Resolved"
+	},
+	"confirmation": {
+		"delete": {
+			"header": "Delete ticket",
+			"message": "Are you sure you want to delete ticket <strong>{{id}}</strong>?",
+			"rejectBtn": "Cancel",
+			"acceptBtn": "Delete",
+			"successHeader": "Success",
+			"errorHeader": "Error",
+			"success": "The ticket has been successfully deleted!",
+			"error": "An error occurred while deleting the ticket."
+		},
+		"resolve": {
+			"header": "Confirm resolution",
+			"message": "Are you sure you want to mark this ticket as resolved?",
+			"acceptBtn": "Yes",
+			"rejectBtn": "No"
+		}
+	},
+	"message": {
+		"inprogress": {
+			"header": "Ticket in progress",
+			"message": {
+				"detail": "The ticket has been set to in progress."
+			}
+		},
+		"resolved": {
+			"header": "Ticket resolved",
+			"message": {
+				"detail": "The ticket has been marked as resolved."
+			}
+		}
+	},
+	"create-edit": {
+		"back": "Back",
+		"title": {
+			"add": "Create a ticket"
+		},
+		"subtitle": {
+			"add": "Fill in the information below to create a ticket"
+		},
+		"form": {
+			"item": {
+				"label": "Problem type",
+				"placeholder": "Please select the ticket subject",
+				"required": "The problem type is required"
+			},
+			"terminal": {
+				"label": "Select a terminal",
+				"placeholder": "Please select a terminal"
+			},
+			"message": {
+				"label": "Message",
+				"info": "(20 to 500 characters)",
+				"required": "The message is required",
+				"minlength": "The message must contain a minimum of 20 characters"
+			},
+			"submit": {
+				"label": "Create ticket"
+			}
+		},
+		"types": {}
+	},
+	"mobile": {
+		"subject": "Subject",
+		"user": "User",
+		"entity": "Entity",
+		"terminal": "Terminal",
+		"status": "Status",
+		"created_at": "Created on",
+		"last_message": "Last message"
+	},
+	"view": {
+		"page_title": "Tickets",
+		"subject": "Subject",
+		"terminal": "Terminal",
+		"return_button": "Back to tickets",
+		"resolve_button": "Resolve",
+		"in_progress_button": "In progress",
+		"your_message": "Your message (20-500 characters)",
+		"send_button": "Send",
+		"message_required": "The message is required",
+		"message_minlength": "The message must contain a minimum of 20 characters"
+	}
+}

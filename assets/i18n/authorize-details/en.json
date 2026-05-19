@@ -1,0 +1,27 @@
+{
+	"dialogHeader": "Authorization Details",
+	"title": "Tags presented (last week)",
+	"header": "Tags Information",
+	"description": "List of tags presented on the terminal in the last week",
+	"legend": {
+		"blocked": "Blocked: Existing tag but blocked by administrator",
+		"invalid": "Invalid: Unknown tag or no access on terminal",
+		"expired": "Expired: tag has expired",
+		"concurrent": "Concurrent Transaction: Tag already has an ongoing transaction"
+	},
+	"search": "Search for a tag...",
+	"table": {
+		"badge": "Tag",
+		"status": "Status",
+		"date": "Date"
+	},
+	"status": {
+		"accepted": "Accepted",
+		"blocked": "Blocked",
+		"invalid": "Invalid",
+		"expired": "Expired",
+		"concurrent": "Concurrent Transaction"
+	},
+	"empty": "No authorization data found",
+	"total": "Total: {{count}} tag(s)"
+}

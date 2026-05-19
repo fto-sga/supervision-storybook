@@ -1,0 +1,149 @@
+{
+	"period": {
+		"select": "Sélectionner une période",
+		"year": "Année",
+		"month": "Mois (12 mois)",
+		"week": "Semaine (16 semaines)",
+		"day": "Jour"
+	},
+	"station": {
+		"select": "Sélectionner une borne",
+		"noResults": "Aucune borne trouvée",
+		"startTyping": "Commencez à taper pour rechercher"
+	},
+	"connectors": {
+		"status": {
+			"title": "Statut des connecteurs",
+			"available": "Disponible",
+			"occupied": "Occupé",
+			"error": "En erreur",
+			"unknown": "Inconnu"
+		},
+    "sessionsByType": {
+      "title": "Transactions par connecteurs"
+    },
+		"mostUsed": {
+			"title": "Connecteurs les plus utilisés",
+			"terminal": "Terminal",
+			"connectorNumber": "N° Connecteur",
+			"type": "Type",
+			"transactions": "Transactions"
+		},
+		"mostConsumption": {
+			"title": "Connecteurs avec le plus de consommation",
+			"terminal": "Terminal",
+			"connectorNumber": "N° Connecteur",
+			"type": "Type",
+			"consumption": "Conso. (kWh)"
+		},
+		"leastUsed": {
+			"title": "Connecteurs les moins utilisés",
+			"terminal": "Terminal",
+			"connectorNumber": "N° Connecteur",
+			"type": "Type",
+			"transactions": "Transactions"
+		},
+		"other": "Autres"
+	},
+	"tags": {
+		"mostUsed": {
+			"title": "Badges les plus utilisés",
+			"name": "Nom du badge",
+			"identifier": "Identifiant",
+			"transactions": "Transactions"
+		},
+		"leastUsed": {
+			"title": "Badges les moins utilisés",
+			"name": "Nom du badge",
+			"identifier": "Identifiant",
+			"transactions": "Transactions"
+		},
+		"typeDistribution": {
+			"title": "Répartition des types de badges"
+		}
+	},
+	"badge": {
+		"other": "Autre"
+	},
+	"payments": {
+		"count": {
+			"title": "Nombre de paiements",
+			"label": "Nombre de paiements"
+		},
+		"total": {
+			"title": "Montant total des paiements",
+			"label": "Montant total (€)"
+		},
+		"average": {
+			"title": "Montant moyen des paiements",
+			"label": "Montant moyen (€)"
+		}
+	},
+	"lyra": {
+		"count": {
+			"title": "Nombre de paiements Lyra",
+			"label": "Nombre de paiements"
+		},
+		"total": {
+			"title": "Montant total des paiements Lyra",
+			"label": "Montant total (€)"
+		},
+		"average": {
+			"title": "Montant moyen des paiements Lyra",
+			"label": "Montant moyen (€)"
+		}
+	},
+	"transactions": {
+		"count": {
+			"title": "Nombre de transactions",
+			"completed": "Transactions complétées",
+			"failed": "Transactions échouées",
+			"ongoing": "Transactions en cours",
+			"zeroValue": "Transactions à 0kW"
+		},
+		"energy": {
+			"title": "Consommation d'énergie totale",
+			"label": "Énergie totale (kWh)"
+		},
+		"consumption": {
+			"title": "Consommation moyenne d'énergie",
+			"average": "Consommation moyenne (kWh)",
+			"averageWithZeros": "Consommation moyenne (avec zéros) (kWh)"
+		}
+	},
+	"water": {
+		"count": {
+			"title": "Nombre de transactions d'eau",
+			"completed": "Transactions d'eau complétées",
+			"ongoing": "Transactions d'eau en cours",
+			"zeroValue": "Transactions d'eau à 0L"
+		},
+		"consumption": {
+			"title": "Consommation moyenne d'eau",
+			"average": "Consommation moyenne d'eau (L)",
+			"averageWithZeros": "Consommation moyenne d'eau (avec zéros) (L)"
+		}
+	},
+	"dateFormat": {
+		"month": {
+			"jan": "Jan",
+			"feb": "Fév",
+			"mar": "Mar",
+			"apr": "Avr",
+			"may": "Mai",
+			"jun": "Juin",
+			"jul": "Juil",
+			"aug": "Août",
+			"sep": "Sep",
+			"oct": "Oct",
+			"nov": "Nov",
+			"dec": "Déc"
+		},
+		"week": "Sem. {{week}}",
+		"day": "{{day}}/{{month}}"
+	},
+	"favorites": {
+		"noFavorites": "Aucun favori",
+		"markAsFavorites": "Marquez des graphiques comme favoris pour les voir apparaître ici."
+	}
+}

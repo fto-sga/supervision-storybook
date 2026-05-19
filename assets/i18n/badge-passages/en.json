@@ -1,0 +1,35 @@
+{
+	"dialogHeader": "Badge Passages",
+	"title": "Badge Passages",
+	"header": "Badge Information",
+	"description": "List of passages for this badge",
+	"badgeValue": "Badge Value",
+	"legend": {
+		"blocked": "Blocked: Badge is blocked by administrator",
+		"invalid": "Invalid: Unknown badge or no access on terminal",
+		"expired": "Expired: Badge has expired",
+		"concurrent": "Concurrent Transaction: Badge already has an ongoing transaction"
+	},
+	"search": "Search for a passage...",
+	"table": {
+		"badge": "Badge",
+		"status": "Status",
+		"date": "Date",
+		"terminal": "Terminal"
+	},
+	"status": {
+		"accepted": "Accepted",
+		"blocked": "Blocked",
+		"invalid": "Invalid",
+		"expired": "Expired",
+		"concurrent": "Concurrent Transaction"
+	},
+	"empty": "No passage data found",
+	"total": "Total: {{count}} passage(s)",
+	"messages": {
+		"error": {
+			"title": "Error",
+			"loadingFailed": "Failed to load badge passages"
+		}
+	}
+}

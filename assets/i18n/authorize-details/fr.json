@@ -1,0 +1,26 @@
+{
+	"dialogHeader": "Liste des badges présentés (7 jours)",
+	"header": "Informations badges",
+	"description": "Liste des badges présentés sur la borne depuis 1 semaine",
+	"legend": {
+		"blocked": "Bloqué : Badge existant mais bloqué par l'administrateur",
+		"invalid": "Invalide : Badge inconnu ou aucun accès sur la borne",
+		"expired": "Expiré : Badge expiré",
+		"concurrent": "Transaction concurrente : Le badge a déjà une transaction en cours"
+	},
+	"search": "Rechercher un badge...",
+	"table": {
+		"badge": "Badge",
+		"status": "Status",
+		"date": "Date"
+	},
+	"status": {
+		"accepted": "Accepté",
+		"blocked": "Bloqué",
+		"invalid": "Invalide",
+		"expired": "Expiré",
+		"concurrent": "Transaction concurrente"
+	},
+	"empty": "Aucune donnée d'autorisation trouvée",
+	"total": "Total: {{count}} badge(s)"
+}

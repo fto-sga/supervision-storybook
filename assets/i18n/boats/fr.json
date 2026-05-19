@@ -1,0 +1,86 @@
+{
+	"title": "Liste des bateaux",
+	"create-btn": "Ajouter un bateau",
+	"table": {
+		"id": "#",
+		"name": "Nom",
+		"eni": "ENI",
+		"email": "Email",
+		"phone": "Téléphone",
+		"pathToCertificat": "Chemin du certificat",
+		"pathToTva": "Chemin de la TVA",
+		"certificat": "Certificat",
+		"tva": "Justificatif d'exonération de TVA",
+		"clientName": "Client",
+		"badgeValue": "Mot de passe",
+		"createTimeStamp": "Date de création",
+		"deleteTimestamp": "Date de suppression",
+		"transactionCount": "Nombre de transactions"
+	},
+ "actions": {
+    "viewTransactions": "Voir les transactions",
+		"edit": "Modifier",
+		"delete": "Supprimer",
+		"viewCertificateMobile": "Certi.",
+		"viewTvaMobile": "TVA"
+	},
+	"mobile": {
+		"id": "ID",
+		"eni": "ENI",
+		"email": "Email",
+		"phone": "Téléphone",
+		"client": "Client",
+		"creation_date": "Date de création"
+	},
+	"create-update": {
+		"back": "Retour",
+		"title": {
+			"add": "Ajouter un bateau",
+			"edit": "Modifier un bateau"
+		},
+		"subtitle": {
+			"add": "Remplissez les champs ci-dessous pour créer un nouveau bateau",
+			"edit": "Remplissez les champs ci-dessous pour modifier le bateau"
+		},
+		"name-required": "Le nom du bateau est requis",
+		"eni-required": "L'ENI est requis",
+		"email-required": "L'email de facturation est requis",
+		"phone-required": "Le téléphone est requis",
+		"client-required": "Le client est requis",
+		"certificate-required": "Le certificat est requis",
+		"tva-required": "La TVA est requise",
+		"optional": "Optionnel",
+		"name": "Nom du bateau",
+		"eni": "ENI",
+		"email": "Email de facturation",
+		"phone": "Téléphone",
+		"client": "Client",
+		"select-client": "Sélectionner un client",
+		"certificate": "Certificat",
+		"choose-file": "Choisir un fichier",
+		"tva": "TVA (optionnel)",
+		"create-button": "Créer le bateau",
+		"update-button": "Mettre à jour le bateau"
+	},
+	"document-modal": {
+		"error": "Impossible de charger le document",
+		"download": "Télécharger",
+		"close": "Fermer",
+		"view": "Voir"
+	},
+	"messages": {
+		"success": {
+			"title": "Succès",
+			"create": "Navire créé avec succès",
+			"update": "Navire mis à jour avec succès"
+		},
+		"error": {
+			"title": "Erreur",
+			"clients-load": "Une erreur est survenue lors du chargement des clients",
+			"ship-load": "Une erreur est survenue lors du chargement du navire",
+			"create": "Une erreur est survenue lors de la création du navire",
+			"update": "Une erreur est survenue lors de la mise à jour du navire",
+			"eni-conflict": "Un navire avec cet ENI existe déjà"
+		}
+	}
+}

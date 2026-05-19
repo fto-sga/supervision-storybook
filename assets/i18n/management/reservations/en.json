@@ -1,0 +1,34 @@
+{
+	"title": "Reservations List",
+	"table": {
+		"id": "#",
+		"connectorNum": "Connector No.",
+		"connectorType": "Connector Type",
+		"userName": "User",
+		"expiryAt": "Expiry Date",
+		"code": "Code",
+		"tagName": "Tags",
+		"userEntityName": "User Entity",
+		"used": "Used",
+		"canceled": "Canceled",
+		"terminalName": "Terminal"
+	},
+	"status": {
+		"used": "Yes",
+		"not_used": "No",
+		"canceled": "Yes",
+		"active": "No"
+	},
+	"actions": {
+		"view": "View"
+	},
+	"mobile": {
+		"terminal": "Terminal",
+		"connector": "Connector",
+		"user": "User",
+		"entity": "Entity",
+		"expiration": "Expiration",
+		"code": "Code",
+		"badge": "Badge"
+	}
+}

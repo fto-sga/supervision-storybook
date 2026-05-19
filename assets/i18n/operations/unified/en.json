@@ -1,0 +1,48 @@
+{
+  "title": "Remote Operations",
+  "subtitle": "Select an operation and fill out the form to execute it",
+  "selectOperation": "Select an operation",
+  "selectOperationPlaceholder": "Select an operation...",
+  "noOperationSelected": "Please select an operation from the list above",
+  "groups": {
+    "simple": "Simple operations",
+    "terminalExtra": "Terminal + parameters",
+    "batch": "Batch operations",
+    "listBased": "List-based operations"
+  },
+  "operations": {
+    "clearCache": "Clear cache",
+    "closeSocket": "Close socket",
+    "changeAvailability": "Modify availability",
+    "releaseConnector": "Release a connector",
+    "remoteStartNew": "Start a charge",
+    "startDistribution": "Start a distribution",
+    "stopDistribution": "Stop a distribution",
+    "reserveConnector": "Reserve a connector",
+    "cancelReservation": "Cancel a reservation",
+    "restart": "Restart",
+    "modifyConfiguration": "Modify configuration",
+    "retrieveConfiguration": "Retrieve configuration",
+    "sendPermissions": "Send permissions",
+    "dataTransfer": "Data transfer",
+    "getCompositeSchedule": "Get composite schedule",
+    "getDiagnostics": "Get diagnostics",
+    "setChargingProfile": "Set charging profile",
+    "clearChargingProfile": "Clear charging profile",
+    "updateSoftware": "Update software",
+    "triggerMessage": "Trigger message"
+  },
+  "results": {
+    "title": "Result",
+    "noResult": "No operation executed",
+    "clear": "Clear",
+    "status": {
+      "success": "Success",
+      "warning": "Warning",
+      "error": "Error",
+      "pending": "Pending"
+    },
+    "details": "Details",
+    "terminal": "Terminal"
+  }
+}

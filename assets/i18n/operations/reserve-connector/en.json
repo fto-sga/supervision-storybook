@@ -1,0 +1,24 @@
+{
+	"title": {
+		"add": "Reserve a connector"
+	},
+	"subtitle": {
+		"add": "Select a terminal and a connector to reserve it"
+	},
+	"terminal": "Terminal",
+	"search": "Search for a terminal...",
+	"terminalRequired": "Please select a terminal",
+	"noTerminal": "No terminal selected",
+	"connector": "Connector",
+	"selectChargePoint": "Select a connector",
+	"chargePointRequired": "Please select a connector",
+	"noChargePoint": "No connector available",
+	"expiryDate": "Expiry Date",
+	"expiryDateRequired": "Please select an expiry date",
+	"expiryDateInPast": "The expiry date must be in the future",
+	"badge": "Badge",
+	"badgeRequired": "Please select a badge",
+	"searchBadge": "Search for a badge...",
+	"noBadge": "No badge found",
+	"execute": "Execute"
+}

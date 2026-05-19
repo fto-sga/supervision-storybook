@@ -1,0 +1,20 @@
+{
+	"title": {
+		"add": "Release Connector"
+	},
+	"subtitle": {
+		"add": "Select a terminal and a connector to release it"
+	},
+	"terminals": "Terminal",
+	"stationsPlaceholder": "Select one or more terminals",
+	"stationsRequired": "Please select at least one terminal",
+	"stationsEmpty": "No terminal selected",
+	"connector": "Connector",
+	"connectorPlaceholder": "Select a connector",
+	"connectorRequired": "Please select a connector",
+	"connectorEmpty": "No connector available",
+	"execute": "Execute",
+	"success": "Connector released successfully",
+	"error": "An error occurred while releasing the connector",
+	"terminalOffline": "The terminal is offline. Unable to release connector."
+}

@@ -1,0 +1,12 @@
+{
+  "title": "Stop Charge",
+  "confirmMessage": "Are you sure you want to stop the charge on connector #{{connectorNum}}?",
+  "cancel": "Cancel",
+  "stopCharge": "Stop Charge",
+  "success": "Success",
+  "successDetail": "Charge successfully stopped on connector {{connectorNum}}",
+  "error": "Error",
+  "errorDetail": "Unable to stop charge on connector {{connectorNum}}",
+  "terminalOffline": "Terminal offline",
+  "terminalOfflineDetail": "The terminal is offline. Unable to stop charge."
+}

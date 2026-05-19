@@ -1,0 +1,32 @@
+{
+	"title": "Liste des clés API",
+	"filters": "Filtres",
+	"global_search": "Recherche globale",
+	"no_data": "Aucune donnée disponible",
+	"table": {
+		"id": "#",
+    "apiKey": "Clé API",
+    "owner": "Propriétaire",
+    "ownerEmail": "Email du propriétaire",
+    "enabled": "Activée",
+    "expiresAt": "Expiration",
+    "createdAt": "Date de création",
+    "updatedAt": "Date de modification"
+	},
+  "actions":{
+    "enableDisable": "Activer/Désactiver"
+  },
+  "mobile": {
+    "apiKey": "Clé API",
+    "owner": "Propriétaire",
+    "email": "Email",
+    "expiresAt": "Expire le",
+    "createdAt": "Créé le",
+    "updatedAt": "Mis à jour le",
+    "status": "Statut",
+    "enabled": "Activé",
+    "disabled": "Désactivé",
+    "enable": "Activer",
+    "disable": "Désactiver"
+  }
+}

@@ -1,0 +1,27 @@
+{
+	"title": {
+		"add": "Envoyer les autorisarions"
+	},
+	"subtitle": {
+		"add": "Envoyer des autorisations sur une ou plusieurs bornes"
+	},
+	"stations": "Bornes",
+	"rfid": "RFID(s)",
+	"maxBadge": "Nb max de badges",
+	"noStations": "Aucune borne en ligne actuellement",
+	"searchStations": "Rechercher une borne ou plusieurs bornes...",
+	"addBadge": "Appuyez sur Entrée pour ajouter un badge autorisée sur la borne",
+	"rfidPlaceholder": "Entrez un RFID et appuyez sur Entrée",
+	"submit": "Exécuter",
+	"name": "Nom de la borne",
+	"status": "Status",
+	"loading": "En cours...",
+	"stationsRequired": "Veuillez sélectionner au moins une borne",
+	"rfidRequired": "Veuillez entrer au moins un RFID",
+	"maxBadgeRequired": "Veuillez entrer un nombre de badges",
+	"success": "Autorisations envoyées avec succès",
+	"pending": "Message envoyé, en attente de réponse",
+	"error": "Une erreur s'est produite lors de l'envoi des autorisations",
+	"badRequest": "Requête invalide. Veuillez vérifier les données saisies.",
+	"notSupported": "Cette opération n'est pas supportée par la borne."
+}

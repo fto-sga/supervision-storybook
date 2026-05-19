@@ -1,0 +1,38 @@
+{
+	"title": "Shipowners",
+	"header": {
+		"refusedShipowners": "List of rejected shipowners",
+		"shipowners": "List of shipowners"
+	},
+	"filters": "Filters",
+	"global_search": "Global search",
+	"no_data": "No data available",
+	"table": {
+		"id": "#",
+		"name": "Name",
+		"billingEmail": "Billing email",
+		"address": "Address",
+		"zipcode": "Postal code",
+		"cityName": "City",
+		"countryName": "Country",
+		"companyId": "Company ID",
+		"phoneNumber": "Phone",
+		"codeParis": "Client code"
+	},
+	"actions": {
+		"details": "Details",
+		"delete": "Delete"
+	},
+	"mobile": {
+		"id": "ID",
+		"email": "Email",
+		"address": "Address",
+		"city": "City",
+		"country": "Country",
+		"companyId": "Company ID",
+		"phone": "Phone",
+		"codeParis": "Client code",
+		"details": "Details",
+		"delete": "Delete"
+	}
+}

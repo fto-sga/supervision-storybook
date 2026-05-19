@@ -1,0 +1,79 @@
+{
+	"title": "Liste des credentials OCPI",
+	"create-btn": "Ajouter un référentiel",
+	"back-to-list": "Retour",
+	"selectCredential": "Sélectionnez une credential à consulter",
+	"filters": "Filtres",
+	"search": {
+		"placeholder": "Rechercher..."
+	},
+	"noData": "Aucune credential trouvée",
+	"table": {
+		"id": "#",
+		"name": "Nom",
+		"tokenSga": "Token SGA",
+		"tokenOther": "Token Autre",
+		"urlVersion": "URL",
+		"createdAt": "Date de création",
+		"updatedAt": "Date de modification"
+	},
+	"actions": {
+		"edit": "Modifier",
+		"delete": "Supprimer"
+	},
+	"ocpi": {
+		"confirmDelete": "Êtes-vous sûr de vouloir supprimer cette credential OCPI ?",
+		"confirmDeleteTitle": "Confirmation de suppression",
+		"confirmDeleteAccept": "Oui",
+		"confirmDeleteReject": "Non",
+		"deleteSuccess": {
+			"summary": "Succès",
+			"detail": "Suppression de l'OCPI Credential '{{name}}'"
+		},
+		"deleteError": {
+			"summary": "Erreur",
+			"detail": "Impossible de supprimer l'OCPI Credential '{{name}}'"
+		},
+		"deleteNotFoundError": {
+			"summary": "Erreur",
+			"detail": "Impossible de supprimer l'OCPI Credential '{{name}}'. Cette credential n'existe pas."
+		}
+	},
+	"create-update": {
+		"back": "Retour",
+		"title": {
+			"add": "Création des identifiants OCPI",
+			"edit": "Modification des identifiants OCPI"
+		},
+		"subtitle": {
+			"add": "Remplissez le formulaire pour créer de nouveaux identifiants OCPI",
+			"edit": "Modifiez les informations des identifiants OCPI"
+		},
+		"form": {
+			"name": {
+				"label": "Nom",
+				"placeholder": "Entrez le nom de l'OCPI",
+				"error": "Le nom est requis et doit contenir au moins 3 caractères"
+			},
+			"tokenSga": {
+				"label": "Token SGA",
+				"placeholder": "Entrez le token SGA",
+				"error": "Le token SGA est requis"
+			},
+			"authToken": {
+				"label": "Token Autre",
+				"placeholder": "Entrez l'autre token",
+				"error": "Le token Autre est requis"
+			},
+			"url": {
+				"label": "URL",
+				"placeholder": "Entrez l'URL",
+				"error": "L'URL est requise"
+			},
+			"btn": {
+				"create": "Créer les identifiants",
+				"edit": "Mettre à jour les identifiants"
+			}
+		}
+	}
+}

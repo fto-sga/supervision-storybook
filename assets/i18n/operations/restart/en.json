@@ -1,0 +1,15 @@
+{
+	"title": {
+		"add": "Restart"
+	},
+	"description": {
+		"add": "Select the stations and the type of restart to perform"
+	},
+	"stations": "Select stations",
+	"placeholder": "Select stations",
+	"type": "Restart type",
+	"submit": "Restart",
+	"stationsRequired": "Please select at least one station",
+	"restartTypeRequired": "Please select a restart type",
+	"noTerminal": "No terminal selected"
+}

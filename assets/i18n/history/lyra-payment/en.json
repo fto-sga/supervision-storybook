@@ -1,0 +1,27 @@
+{
+	"title": "Lyra Payment History",
+	"table": {
+		"id": "#",
+		"orderId": "Order ID",
+		"transactionUuid": "Transaction UUID",
+		"authorizedAmount": "Authorized Amount",
+		"authorizedAt": "Authorization Date",
+		"payedAmount": "Amount Paid",
+    "payedAt": "Payment Date",
+		"terminalName": "Terminal",
+		"connectorNum": "Connector No.",
+		"userEmail": "User Email"
+	},
+  "actions": {
+    "reconciliation": "Lyra reconciliation"
+  },
+  "reconciliation": {
+    "title": "Lyra reconciliation",
+    "description": "Import the CSV file retrieved via Lyra and reconcile it with the supervision data.",
+    "chooseFile": "Import",
+    "import": "Download reconciliation",
+    "dragDrop": "Drag and drop your file here or click to browse",
+    "supportedFormats": "Supported format: .csv",
+    "loading": "Processing..."
+  }
+}

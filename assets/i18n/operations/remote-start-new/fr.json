@@ -1,0 +1,40 @@
+{
+  "title": {
+    "add": "Démarrer une distribution"
+  },
+  "subtitle": {
+    "add": "Démarrer une distribution sur une borne"
+  },
+  "terminals": "Bornes",
+  "terminalsPlaceholder": "Rechercher une borne...",
+  "chargePoints": "Points de charge",
+  "chargePointsPlaceholder": "Sélectionner un point de charge",
+  "tagId": "Badge (rfid)",
+  "tagIdPlaceholder": "Entrez le rfid du badge",
+  "chargePointsEmpty": "Aucun point de charge sélectionné",
+  "execute": "Exécuter",
+  "terminalsRequired": "Veuillez sélectionner au moins une borne",
+  "chargePointsRequired": "Veuillez sélectionner un point de charge",
+  "tagIdRequired": "Veuillez entrer un rfid",
+  "error": "Erreur",
+  "success": "Succès",
+  "invalidForm": "Le formulaire est invalide",
+  "terminalNotFound": "Borne non trouvée",
+  "startPending": "Le message a bien été envoyé à la borne mais celle-ci n'as pas encore été traitée",
+  "startSuccess": "La transaction a bien été démarrée sur la borne '{name}'",
+  "startError": "La transaction n'a pas pu être démarrée sur la borne '{name}'",
+  "terminalOffline": "Borne hors ligne",
+  "terminalOfflineDetail": "La borne '{name}' est hors ligne",
+  "timeout": "Délai dépassé",
+  "timeoutDetail": "La demande a expiré (timeout) pour la borne '{name}'",
+  "errors": {
+    "TagDeleted": "Le badge est supprimé.",
+    "TagNoEntity": "Le badge n'est rattaché à aucune entité.",
+    "LowTagBalance": "Le solde du badge est insuffisant.",
+    "TagNotAllowed": "Le badge n'est pas autorisé sur ce connecteur.",
+    "ReservationRequired": "Une réservation est requise pour utiliser ce connecteur.",
+    "CaptainNotAuthorized": "Le capitaine n'est pas autorisé.",
+    "ArmateurNotAuthorized": "L'armateur n'est pas autorisé.",
+    "ReservationInvalid": "La réservation est invalide ou expirée."
+  }
+}

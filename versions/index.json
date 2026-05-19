@@ -1,0 +1,18 @@
+{
+  "files": {
+    "fr": [
+      "version-4.0.0.md",
+      "version-4.0.10.md",
+      "version-4.1.0.md",
+      "version-4.2.0.md",
+      "version-5.0.0.md"
+    ],
+    "en": [
+      "version-4.0.0.md",
+      "version-4.0.10.md",
+      "version-4.1.0.md",
+      "version-4.2.0.md",
+      "version-5.0.0.md"
+    ]
+  }
+}

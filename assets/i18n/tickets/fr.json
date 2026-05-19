@@ -1,0 +1,107 @@
+{
+	"title": "Liste des tickets",
+	"create-btn": "Ajouter un ticket",
+	"table": {
+		"id": "#",
+		"subject": "Sujet",
+		"userName": "Utilisateur",
+		"entity": "Entité",
+		"status": "Statut",
+		"station": "Borne",
+		"createdAt": "Créé le",
+		"lastMessageDate": "Date du dernier message"
+	},
+	"actions": {
+		"view": "Voir",
+		"delete": "Supprimer"
+	},
+	"status": {
+		"STATUS_ANSWER_WAITED": "En attente de réponse",
+		"STATUS_ANSWERED": "Répondu",
+		"STATUS_BEINGRESOLVED": "En cours de résolution",
+		"STATUS_RESOLVED": "Résolu"
+	},
+	"confirmation": {
+		"delete": {
+			"header": "Suppression du ticket",
+			"message": "Êtes-vous sûr de vouloir supprimer le ticket <strong>{{id}}</strong> ?",
+			"rejectBtn": "Annuler",
+			"acceptBtn": "Supprimer",
+			"successHeader": "Succès",
+			"errorHeader": "Erreur",
+			"success": "Le ticket a été supprimé avec succès !",
+			"error": "Une erreur s'est produite lors de la suppression du ticket."
+		},
+		"resolve": {
+			"header": "Confirmer la résolution",
+			"message": "Êtes-vous sûr(e) de vouloir marquer ce ticket comme résolu ?",
+			"acceptBtn": "Oui",
+			"rejectBtn": "Non"
+		}
+	},
+	"message": {
+		"inprogress": {
+			"header": "Ticket en cours",
+			"message": {
+				"detail": "Le ticket a été mis en cours de résolution."
+			}
+		},
+		"resolved": {
+			"header": "Ticket résolu",
+			"message": {
+				"detail": "Le ticket a été marqué comme résolu."
+			}
+		}
+	},
+	"create-edit": {
+		"back": "Retour",
+		"title": {
+			"add": "Création d'un ticket"
+		},
+		"subtitle": {
+			"add": "Remplissez les informations ci-dessous pour créer un ticket"
+		},
+		"form": {
+			"item": {
+				"label": "Type de problème",
+				"placeholder": "Veuillez sélectionner le sujet du ticket",
+				"required": "Le type de problème est requis"
+			},
+			"terminal": {
+				"label": "Sélectionner une borne",
+				"placeholder": "Veuillez sélectionner une borne"
+			},
+			"message": {
+				"label": "Message",
+				"info": "(20 à 500 caractères)",
+				"required": "Le message est requis",
+				"minlength": "Le message doit contenir au minimum 20 caractères"
+			},
+			"submit": {
+				"label": "Créer le ticket"
+			}
+		},
+		"types": {}
+	},
+	"mobile": {
+		"subject": "Sujet",
+		"user": "Utilisateur",
+		"entity": "Entité",
+		"terminal": "Borne",
+		"status": "Statut",
+		"created_at": "Créé le",
+		"last_message": "Dernier message"
+	},
+	"view": {
+		"page_title": "Tickets",
+		"subject": "Sujet",
+		"terminal": "Borne",
+		"return_button": "Retour aux tickets",
+		"resolve_button": "Résoudre",
+		"in_progress_button": "En cours",
+		"your_message": "Votre message (20-500 caractères)",
+		"send_button": "Envoyer",
+		"message_required": "Le message est requis",
+		"message_minlength": "Le message doit contenir au minimum 20 caractères"
+	}
+}

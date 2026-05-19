@@ -1,0 +1,13 @@
+{
+	"title": {
+		"add": "Clear Cache"
+	},
+	"subtitle": {
+		"add": "Clear the cache of the terminal"
+	},
+	"terminal": "Terminal",
+	"search": "Search a terminal...",
+	"execute": "Execute",
+	"terminalEmpty": "No terminal found",
+	"terminalRequired": "Please select a terminal"
+}

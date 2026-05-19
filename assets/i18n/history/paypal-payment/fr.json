@@ -1,0 +1,14 @@
+{
+  "title": "Historique des paiements Paypal",
+  "table": {
+    "id": "#",
+    "paymentId": "ID de paiement",
+    "authorizedAmount": "Montant autorisé",
+    "payedAmount": "Montant payé",
+    "fee": "Frais",
+    "authorizedTimestamp": "Date d'autorisation",
+    "paiementTimestamp": "Date de paiement",
+    "terminalName": "Terminal",
+    "connectorNumber": "N° connecteur"
+  }
+}

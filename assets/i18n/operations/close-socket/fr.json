@@ -1,0 +1,13 @@
+{
+	"title": {
+		"add": "Fermer le socket"
+	},
+	"subtitle": {
+		"add": "Ferme le socket de la borne"
+	},
+	"terminal": "Borne",
+	"search": "Rechercher une borne...",
+	"execute": "Exécuter",
+	"terminalEmpty": "Aucune borne trouvée",
+	"terminalRequired": "Veuillez sélectionner une borne"
+}

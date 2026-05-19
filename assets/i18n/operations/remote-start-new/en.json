@@ -1,0 +1,40 @@
+{
+  "title": {
+    "add": "Start a distribution"
+  },
+  "subtitle": {
+    "add": "Start a distribution on a terminal"
+  },
+  "terminals": "Terminals",
+  "terminalsPlaceholder": "Search a terminal...",
+  "chargePoints": "Charge points",
+  "chargePointsPlaceholder": "Select a charge point",
+  "tagId": "Tag ID",
+  "tagIdPlaceholder": "Enter the tag ID",
+  "chargePointsEmpty": "No charge point selected",
+  "execute": "Execute",
+  "terminalsRequired": "Please select at least one terminal",
+  "chargePointsRequired": "Please select a charge point",
+  "tagIdRequired": "Please enter a tag ID",
+  "error": "Error",
+  "success": "Success",
+  "invalidForm": "The form is invalid",
+  "terminalNotFound": "Terminal not found",
+  "startPending": "The message has been sent to the terminal but it hasn't been processed yet",
+  "startSuccess": "The transaction has been successfully started on terminal '{name}'",
+  "startError": "The transaction could not be started on terminal '{name}'",
+  "terminalOffline": "Terminal offline",
+  "terminalOfflineDetail": "Terminal '{name}' is offline",
+  "timeout": "Timeout",
+  "timeoutDetail": "The request timed out for terminal '{name}'",
+  "errors": {
+    "TagDeleted": "Tag is deleted.",
+    "TagNoEntity": "Tag is not attached to any entity.",
+    "LowTagBalance": "Tag balance is too low.",
+    "TagNotAllowed": "Tag is not allowed on this connector.",
+    "ReservationRequired": "A reservation is required to use this connector.",
+    "CaptainNotAuthorized": "Captain is not authorized.",
+    "ArmateurNotAuthorized": "Armateur is not authorized.",
+    "ReservationInvalid": "Reservation is invalid or expired."
+  }
+}

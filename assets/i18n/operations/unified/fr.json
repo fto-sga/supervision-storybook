@@ -1,0 +1,48 @@
+{
+  "title": "Opérations à distance",
+  "subtitle": "Sélectionnez une opération et remplissez le formulaire pour l'exécuter",
+  "selectOperation": "Choisir une opération",
+  "selectOperationPlaceholder": "Sélectionnez une opération...",
+  "noOperationSelected": "Veuillez sélectionner une opération dans la liste ci-dessus",
+  "groups": {
+    "simple": "Opérations simples",
+    "terminalExtra": "Borne + paramètres",
+    "batch": "Opérations par lot",
+    "listBased": "Opérations sur liste"
+  },
+  "operations": {
+    "clearCache": "Vider le cache",
+    "closeSocket": "Fermer la socket",
+    "changeAvailability": "Modifier la disponibilité",
+    "releaseConnector": "Libérer un connecteur",
+    "remoteStartNew": "Démarrer une charge",
+    "startDistribution": "Démarrer une distribution",
+    "stopDistribution": "Arrêter une distribution",
+    "reserveConnector": "Réserver un connecteur",
+    "cancelReservation": "Annuler une réservation",
+    "restart": "Redémarrer",
+    "modifyConfiguration": "Modifier la configuration",
+    "retrieveConfiguration": "Récupérer la configuration",
+    "sendPermissions": "Envoyer les permissions",
+    "dataTransfer": "Transfert de données",
+    "getCompositeSchedule": "Récupérer le planning composite",
+    "getDiagnostics": "Récupérer les diagnostics",
+    "setChargingProfile": "Définir le profil de charge",
+    "clearChargingProfile": "Vider le profil de charge",
+    "updateSoftware": "Mettre à jour le logiciel",
+    "triggerMessage": "Déclencher un message"
+  },
+  "results": {
+    "title": "Résultat",
+    "noResult": "Aucune opération exécutée",
+    "clear": "Effacer",
+    "status": {
+      "success": "Succès",
+      "warning": "Avertissement",
+      "error": "Erreur",
+      "pending": "En cours"
+    },
+    "details": "Détails",
+    "terminal": "Borne"
+  }
+}

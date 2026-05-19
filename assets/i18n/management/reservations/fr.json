@@ -1,0 +1,34 @@
+{
+	"title": "Liste des réservations",
+	"table": {
+		"id": "#",
+		"connectorNum": "N° connecteur",
+		"connectorType": "Type de connecteur",
+		"userName": "Utilisateur",
+		"expiryAt": "Date d'expiration",
+		"code": "Code",
+		"tagName": "Tags",
+		"userEntityName": "Entité de l'Utilisateur",
+		"used": "Utilisé",
+		"canceled": "Annulé",
+		"terminalName": "Borne"
+	},
+	"status": {
+		"used": "Oui",
+		"not_used": "Non",
+		"canceled": "Oui",
+		"active": "Non"
+	},
+	"actions": {
+		"view": "Voir"
+	},
+	"mobile": {
+		"terminal": "Borne",
+		"connector": "Connecteur",
+		"user": "Utilisateur",
+		"entity": "Entité",
+		"expiration": "Expiration",
+		"code": "Code",
+		"badge": "Badge"
+	}
+}

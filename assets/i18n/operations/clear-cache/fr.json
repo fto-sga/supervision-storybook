@@ -1,0 +1,13 @@
+{
+	"title": {
+		"add": "Nettoyer le cache"
+	},
+	"subtitle": {
+		"add": "Nettoyer le cache de la borne"
+	},
+	"terminal": "Borne",
+	"search": "Rechercher une borne...",
+	"execute": "Exécuter",
+	"terminalEmpty": "Aucune borne trouvée",
+	"terminalRequired": "Veuillez sélectionner une borne"
+}

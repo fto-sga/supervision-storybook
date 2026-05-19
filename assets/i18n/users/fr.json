@@ -1,0 +1,573 @@
+{
+  "title": "Liste des utilisateurs",
+  "create-btn": "Ajouter un utilisateur",
+  "filters": {
+    "title": "Filtres",
+    "globalSearch": "Recherche globale",
+    "name": "Nom",
+    "email": "Email",
+    "client": "Client",
+    "searchClient": "Rechercher un client...",
+    "showDeleted": "Afficher les utilisateurs supprimés"
+  },
+  "table": {
+    "id": "#",
+    "name": "Nom",
+    "email": "Email",
+    "entityClientName": "Entité / Client",
+    "createdAt": "Date de création",
+    "last-loginAt": "Dernière connexion",
+    "activated": "Activé",
+    "status": "Statut"
+  },
+  "actions": {
+    "edit": "Modifier",
+    "delete": "Supprimer",
+    "restore": "Restaurer",
+    "permissions": "Copier les permissions",
+    "resendConfirmationEmail": "Renvoyer l'email de confirmation",
+    "export": "Exporter"
+  },
+  "create-update": {
+    "title": {
+      "add": "Ajouter un utilisateur",
+      "edit": "Modifier un utilisateur"
+    },
+    "subtitle": {
+      "add": "Remplissez les informations ci-dessous pour créer un utilisateur",
+      "edit": "Remplissez les informations ci-dessous pour modifier un utilisateur"
+    },
+    "back": "Retour",
+    "userInfo": {
+      "title": "Informations de l'utilisateur",
+      "name": {
+        "label": "Nom",
+        "placeholder": "Nom de l'utilisateur",
+        "required": "Le nom est requis"
+      },
+      "email": {
+        "label": "Email",
+        "placeholder": "email@exemple.com",
+        "required": "Un email valide est requis"
+      },
+      "password": {
+        "label": "Mot de passe",
+        "prompt": "Entrez un mot de passe",
+        "weak": "Faible",
+        "medium": "Moyen",
+        "strong": "Fort",
+        "keepCurrent": "Laissez vide pour conserver le mot de passe actuel"
+      },
+      "entity": {
+        "label": "Entité",
+        "placeholder": "Sélectionner une entité",
+        "emptyMessage": "Aucune entité trouvée",
+        "filterPlaceholder": "Rechercher une entité",
+        "required": "Une entité est requise",
+        "yourEntity": "Votre entité",
+        "entityOfUser": "Entité de l'utilisateur modifié",
+        "noPermissionChange": "Vous n'avez pas la permission de changer l'entité de cet utilisateur.",
+        "noPermissionSelect": "Vous n'avez pas la permission de sélectionner des entités. Votre entité sera utilisée."
+      }
+    },
+    "resources": {
+      "*": {
+        "label": "Toutes les ressources",
+        "groupLabel": "Super Admin",
+        "description": "Permission wildcard - accès complet à toutes les ressources et actions"
+      },
+      "login": {
+        "label": "Connexion",
+        "groupLabel": "Gestion des connexions",
+        "description": "Permet de décider quels utilisateurs hors supervision ont le droit de se connecter"
+      },
+      "tags": {
+        "label": "Badges",
+        "groupLabel": "Gestion des badges",
+        "description": "Permet de gérer les badges d'accès aux bornes de recharge"
+      },
+      "tags_assignments": {
+        "label": "Assignations de badges",
+        "groupLabel": "Gestion des assignations",
+        "description": "Permet d'assigner des badges aux utilisateurs"
+      },
+      "tickets": {
+        "label": "Tickets",
+        "groupLabel": "Gestion des tickets",
+        "description": "Permet de gérer les tickets d'assistance"
+      },
+      "charge_point_operators": {
+        "label": "Opérateurs de points de charge",
+        "groupLabel": "Gestion des CPO",
+        "description": "Permet de gérer les opérateurs de points de charge (CPO)"
+      },
+      "ocpi_credentials": {
+        "label": "Credentials OCPI",
+        "groupLabel": "Gestion des credentials OCPI",
+        "description": "Permet de gérer les identifiants pour l'interopérabilité des points de charge (OCPI)"
+      },
+      "users": {
+        "label": "Utilisateurs",
+        "groupLabel": "Gestion des utilisateurs",
+        "description": "Permet de gérer les utilisateurs de la plateforme et leurs permissions"
+      },
+      "models": {
+        "label": "Modèles",
+        "groupLabel": "Gestion des modèles",
+        "description": "Permet de gérer les modèles de bornes de recharge"
+      },
+      "tariffs": {
+        "label": "Tarifs",
+        "groupLabel": "Gestion des tarifications",
+        "description": "Permet de gérer les tarifs appliqués aux bornes de recharge"
+      },
+      "travels": {
+        "label": "Déplacements",
+        "groupLabel": "Gestion des déplacements",
+        "description": "Permet de gérer les déplacements liés à la maintenance des bornes"
+      },
+      "incidents": {
+        "label": "Incidents",
+        "groupLabel": "Gestion des incidents",
+        "description": "Permet de gérer les incidents signalés sur les bornes de recharge"
+      },
+      "charging_pools": {
+        "label": "Bornes de recharge",
+        "groupLabel": "Gestion des bornes de recharge",
+        "description": "Permet de gérer les bornes de recharge et leurs configurations"
+      },
+      "transactions": {
+        "label": "Transactions",
+        "groupLabel": "Historique des transactions",
+        "description": "Permet de consulter et de télécharger les transactions effectuées sur les bornes de recharge"
+      },
+      "entities": {
+        "label": "Entités",
+        "groupLabel": "Gestion des entités",
+        "description": "Permet de créer, modifier et supprimer les entités dans la plateforme"
+      },
+      "chargingprofiles": {
+        "label": "Profils de charge",
+        "groupLabel": "Gestion des profils de charge",
+        "description": "Permet de gérer les profils de charge des véhicules sur les bornes de recharge"
+      },
+      "ships": {
+        "label": "Bateaux",
+        "groupLabel": "Gestion des bateaux",
+        "description": "Permet de gérer les bateaux"
+      },
+      "shipowners": {
+        "label": "Armateurs",
+        "groupLabel": "Gestion des armateurs",
+        "description": "Permet de gérer les armateurs"
+      },
+      "remote_operations": {
+        "label": "Opérations à distance",
+        "groupLabel": "Opérations à distance",
+        "description": "Possibilité de voir et d'éxecuter les opérations à distance"
+      },
+      "apikeys": {
+        "label": "API Keys",
+        "groupLabel": "Gestion des API keys",
+        "description": "Permet de gérer les clés API"
+      },
+      "reservations": {
+        "label": "Réservations",
+        "groupLabel": "Gestion des réservations",
+        "description": "Permet de gérer les réservations"
+      },
+      "terminals": {
+        "label": "Terminaux",
+        "groupLabel": "Gestion des bornes",
+        "description": "Permet de gérer les terminaux des bornes de recharge"
+      },
+      "terminal_events": {
+        "label": "Événements terminaux",
+        "groupLabel": "Événements des bornes",
+        "description": "Permet de consulter les événements des bornes de recharge"
+      },
+      "charge_balancing": {
+        "label": "Équilibrage de charge",
+        "groupLabel": "Gestion de charge",
+        "description": "Permet de voir et configurer l'équilibrage de charge sur les bornes de recharge"
+      },
+      "illegal_parked_vehicles": {
+        "label": "Véhicules Ventouses",
+        "groupLabel": "Gestion des véhicules ventouses",
+        "description": "Permet de consulter et gérer les véhicules ventouses"
+      },
+      "stats_favorites": {
+        "label": "Statistiques - Favoris",
+        "groupLabel": "Statistiques des favoris",
+        "description": "Permet de consulter les statistiques des stations favorites"
+      },
+      "stats_connectors": {
+        "label": "Statistiques - Connecteurs",
+        "groupLabel": "Statistiques des connecteurs",
+        "description": "Permet de consulter les statistiques d'utilisation des connecteurs"
+      },
+      "stats_badges": {
+        "label": "Statistiques - Badges",
+        "groupLabel": "Statistiques des badges",
+        "description": "Permet de consulter les statistiques d'utilisation des badges"
+      },
+      "stats_cb": {
+        "label": "Statistiques - Cartes bancaires",
+        "groupLabel": "Statistiques des paiements CB",
+        "description": "Permet de consulter les statistiques des paiements par carte bancaire"
+      },
+      "stats_transactions": {
+        "label": "Statistiques - Transactions",
+        "groupLabel": "Statistiques des transactions",
+        "description": "Permet de consulter les statistiques des transactions de recharge"
+      },
+      "stats_lyra": {
+        "label": "Statistiques - Lyra",
+        "groupLabel": "Statistiques des paiements Lyra",
+        "description": "Permet de consulter les statistiques des paiements Lyra"
+      },
+      "history_transactions": {
+        "label": "Historique des transactions",
+        "groupLabel": "Historique des transactions",
+        "description": "Permet de consulter l'historique des transactions de recharge"
+      },
+      "history_cb_payments": {
+        "label": "Historique des paiements CB",
+        "groupLabel": "Historique des paiements CB",
+        "description": "Permet de consulter l'historique des paiements par carte bancaire"
+      },
+      "history_paypal_payments": {
+        "label": "Historique des paiements PayPal",
+        "groupLabel": "Historique des paiements PayPal",
+        "description": "Permet de consulter l'historique des paiements PayPal"
+      },
+      "history_lyra_payments": {
+        "label": "Historique des paiements Lyra",
+        "groupLabel": "Historique des paiements Lyra",
+        "description": "Permet de consulter l'historique des paiements Lyra"
+      },
+      "history_discounts": {
+        "label": "Historique des telecollectes",
+        "groupLabel": "Historique des telecollectes",
+        "description": "Permet de consulter l'historique des telecollectes"
+      },
+      "history_rapprochement": {
+        "label": "Historique des rapprochements",
+        "groupLabel": "Historique des rapprochements",
+        "description": "Permet de consulter l'historique des rapprochements bancaires"
+      },
+      "stats": {
+        "label": "Statistiques",
+        "groupLabel": "Accès aux statistiques",
+        "description": "Permet d'accéder aux tableaux de bord et statistiques de la plateforme"
+      },
+      "stats_admin": {
+        "label": "Statistiques - Admin",
+        "groupLabel": "Statistiques administrateur",
+        "description": "Permet d'accéder aux statistiques avancées d'administration"
+      },
+      "ROLE_ADMIN": {
+        "label": "Administrateur",
+        "groupLabel": "Rôle Administrateur",
+        "description": "Accès complet à toutes les fonctionnalités de la plateforme"
+      },
+      "ROLE_MANAGER": {
+        "label": "Gestionnaire",
+        "groupLabel": "Rôle Gestionnaire",
+        "description": "Accès aux fonctionnalités de gestion opérationnelle"
+      },
+      "ROLE_USER": {
+        "label": "Utilisateur",
+        "groupLabel": "Rôle Utilisateur",
+        "description": "Accès en lecture seule aux fonctionnalités de base"
+      }
+    },
+    "permissions": {
+      "title": "Permissions",
+      "subtitle": "Définissez les droits d'accès de l'utilisateur",
+      "toggleAll": "Tout sélectionner/désélectionner",
+      "toggleAllTooltip": "Sélectionner ou désélectionner toutes les permissions",
+      "copy": "Copier",
+      "copyTooltip": "Copier les permissions actuelles",
+      "copyFromUser": "Copier depuis un utilisateur",
+      "copyFromUserTooltip": "Copier les permissions d'un autre utilisateur",
+      "paste": "Coller",
+      "pasteTooltip": "Coller les permissions copiées",
+      "toggleResourceTooltip": "Sélectionner/Désélectionner tout",
+      "actions": {
+        "read": "Voir",
+        "write": "Créer",
+        "update": "Modifier",
+        "delete": "Supprimer",
+        "assign": "Assigner",
+        "download": "Télécharger",
+        "actions": "Actions",
+        "allow": "Autoriser",
+        "*": "Tout"
+      },
+      "resources": {
+        "*": {
+          "*": "Accès complet à toutes les ressources et actions"
+        },
+        "login": {
+          "ACTIONS": "Permet d'autoriser les utilisateurs privés à se connecter sur la supervision"
+        },
+        "terminals": {
+          "READ": "Permet de consulter les informations de bornes",
+          "WRITE": "Permet de créer de nouvelles bornes",
+          "UPDATE": "Permet de modifier les bornes existants",
+          "DELETE": "Permet de supprimer des bornes",
+          "ACTIONS": "Permet d'effectuer des actions spécifiques sur les bornes"
+        },
+        "remote_operations": {
+          "READ": "Permet de consulter les opérations à distance"
+        },
+        "terminal_events": {
+          "READ": "Permet de consulter les événements des bornes de recharge"
+        },
+        "reservations": {
+          "READ": "Permet de consulter les réservations"
+        },
+        "apikeys": {
+          "READ": "Permet de consulter les clés API"
+        },
+        "charging_pools": {
+          "READ": "Permet de consulter les bornes de recharge",
+          "WRITE": "Permet de créer de nouvelles bornes de recharge",
+          "UPDATE": "Permet de modifier les bornes de recharge existantes",
+          "DELETE": "Permet de supprimer des bornes de recharge"
+        },
+        "chargingprofiles": {
+          "READ": "Permet de consulter les profils de charge",
+          "WRITE": "Permet de créer de nouveaux profils de charge",
+          "UPDATE": "Permet de modifier les profils de charge existants"
+        },
+        "transactions": {
+          "UPDATE": "Permet de modifier les transactions",
+          "ACTIONS": "Permet d'effectuer des actions spécifiques sur les transactions"
+        },
+        "entities": {
+          "READ": "Permet de consulter les entités",
+          "WRITE": "Permet de créer de nouvelles entités",
+          "UPDATE": "Permet de modifier les entités existantes",
+          "DELETE": "Permet de supprimer des entités"
+        },
+        "tags": {
+          "READ": "Permet de consulter les badges",
+          "WRITE": "Permet de créer de nouveaux badges",
+          "UPDATE": "Permet de modifier les badges existants",
+          "DELETE": "Permet de supprimer des badges",
+          "ACTIONS": "Permet de bloquer ou débloquer un badge"
+        },
+        "tags_assignments": {
+          "DELETE": "Permet de supprimer l'attribution d'un badge à un utilisateur"
+        },
+        "tickets": {
+          "READ": "Permet de consulter les tickets",
+          "WRITE": "Permet de créer de nouveaux tickets",
+          "UPDATE": "Permet de modifier les tickets existants (réservé aux administrateurs)"
+        },
+        "charge_point_operators": {
+          "READ": "Permet de consulter les opérateurs de points de charge (CPO)",
+          "WRITE": "Permet de créer de nouveaux opérateurs de points de charge (CPO)",
+          "UPDATE": "Permet de modifier les opérateurs de points de charge (CPO) existants",
+          "DELETE": "Permet de supprimer des opérateurs de points de charge (CPO)"
+        },
+        "ocpi_credentials": {
+          "READ": "Permet de consulter les identifiants OCPI",
+          "WRITE": "Permet de créer de nouveaux identifiants OCPI",
+          "UPDATE": "Permet de modifier les identifiants OCPI existants",
+          "DELETE": "Permet de supprimer des identifiants OCPI"
+        },
+        "ships": {
+          "READ": "Permet de consulter les bateaux et de voir les statistiques d'eau dans \"Transactions\"",
+          "WRITE": "Permet de créer de nouveaux bateaux",
+          "UPDATE": "Permet de modifier les bateaux existants",
+          "DELETE": "Permet de supprimer des bateaux"
+        },
+        "users": {
+          "READ": "Permet de consulter les utilisateurs",
+          "WRITE": "Permet de créer de nouveaux utilisateurs",
+          "UPDATE": "Permet de modifier les utilisateurs existants",
+          "DELETE": "Permet de supprimer des utilisateurs"
+        },
+        "models": {
+          "READ": "Permet de consulter les modèles de bornes",
+          "WRITE": "Permet de créer de nouveaux modèles de bornes",
+          "UPDATE": "Permet de modifier les modèles de bornes existants",
+          "DELETE": "Permet de supprimer des modèles de bornes"
+        },
+        "tariffs": {
+          "READ": "Permet de consulter les tarifs",
+          "WRITE": "Permet de créer de nouveaux tarifs",
+          "UPDATE": "Permet de modifier les tarifs existants",
+          "DELETE": "Permet de supprimer des tarifs"
+        },
+        "travels": {
+          "READ": "Permet de consulter les déplacements",
+          "WRITE": "Permet de créer de nouveaux déplacements",
+          "UPDATE": "Permet de modifier les déplacements existants",
+          "DELETE": "Permet de supprimer des déplacements",
+          "DOWNLOAD": "Permet de télécharger les données des déplacements"
+        },
+        "incidents": {
+          "READ": "Permet de consulter les incidents",
+          "WRITE": "Permet de créer de nouveaux incidents",
+          "UPDATE": "Permet de modifier les incidents existants",
+          "DELETE": "Permet de supprimer des incidents"
+        },
+        "boats": {
+          "READ": "Permet de consulter les bateaux",
+          "WRITE": "Permet de créer de nouveaux bateaux",
+          "UPDATE": "Permet de modifier les bateaux existants",
+          "DELETE": "Permet de supprimer des bateaux"
+        },
+        "shipowners": {
+          "READ": "Permet de consulter les armateurs"
+        },
+        "charge_balancing": {
+          "UPDATE": "Permet de voir et configurer l'équilibrage de charge sur les bornes de recharge"
+        },
+        "illegal_parked_vehicles": {
+          "READ": "Permet de consulter les véhicules ventouses"
+        },
+        "stats_favorites": {
+          "READ": "Permet de consulter les statistiques des stations favorites"
+        },
+        "stats_connectors": {
+          "READ": "Permet de consulter les statistiques d'utilisation des connecteurs"
+        },
+        "stats_badges": {
+          "READ": "Permet de consulter les statistiques d'utilisation des badges"
+        },
+        "stats_cb": {
+          "READ": "Permet de consulter les statistiques des paiements par carte bancaire"
+        },
+        "stats_transactions": {
+          "READ": "Permet de consulter les statistiques des transactions de recharge"
+        },
+        "stats_lyra": {
+          "READ": "Permet de consulter les statistiques des paiements Lyra"
+        },
+        "history_transactions": {
+          "READ": "Permet de consulter l'historique des transactions de recharge"
+        },
+        "history_cb_payments": {
+          "READ": "Permet de consulter l'historique des paiements par carte bancaire"
+        },
+        "history_paypal_payments": {
+          "READ": "Permet de consulter l'historique des paiements PayPal"
+        },
+        "history_lyra_payments": {
+          "READ": "Permet de consulter l'historique des paiements Lyra"
+        },
+        "history_discounts": {
+          "READ": "Permet de consulter l'historique des telecollectes"
+        },
+        "history_rapprochement": {
+          "READ": "Permet de consulter l'historique des rapprochements bancaires"
+        },
+        "stats": {
+          "READ": "Permet d'accéder aux statistiques de la plateforme"
+        },
+        "stats_admin": {
+          "READ": "Permet d'accéder aux statistiques avancées d'administration",
+          "ACTIONS": "Permet d'effectuer des actions d'administration sur les statistiques"
+        },
+        "ROLE_ADMIN": {
+          "ALLOW": "Accorde le rôle Administrateur avec accès complet"
+        },
+        "ROLE_MANAGER": {
+          "ALLOW": "Accorde le rôle Gestionnaire avec accès opérationnel"
+        },
+        "ROLE_USER": {
+          "ALLOW": "Accorde le rôle Utilisateur avec accès en lecture"
+        }
+      },
+      "attributes": {
+        "SHOW_VERSION": "Afficher la version",
+        "SHOW_GENERATE_QR": "Générer un QR Code",
+        "IMPORT_WAITLIST_BADGES": "Importer des badges depuis la liste d'attente",
+        "MANAGE_PERMISSIONS": "Modifier les permissions",
+        "SEE_TECHNICAL": "Voir les informations techniques d'une borne",
+        "PLUG_ERROR": "Permet de voir les détails de l'erreur d'une prise"
+      }
+    },
+    "sections": {
+      "access": "Accès",
+      "management": "Gestion",
+      "assistance": "Assistance",
+      "historic": "Historique",
+      "statistics": "Statistiques",
+      "ships": "Bateaux",
+      "operations": "Opérations"
+    },
+    "buttons": {
+      "cancel": "Annuler",
+      "save": "Enregistrer les modifications",
+      "create": "Créer l'utilisateur",
+      "confirm": "Confirmer",
+      "edit": "Modifier l'utilisateur",
+      "delete": "Supprimer l'utilisateur"
+    },
+    "messages": {
+      "accessDenied": "Accès refusé",
+      "noPermission": "Vous n'avez pas les droits nécessaires pour modifier les permissions",
+      "success": "Succès",
+      "userUpdated": "Utilisateur mis à jour avec succès",
+      "userCreated": "Utilisateur créé avec succès",
+      "userDeleted": "Utilisateur supprimé avec succès",
+      "userSoftDeleted": "Utilisateur marqué pour suppression. Il sera définitivement supprimé dans 30 jours.",
+      "userRestored": "Utilisateur restauré avec succès",
+      "allPermissionsSelected": "Toutes les permissions ont été sélectionnées",
+      "allPermissionsDeselected": "Toutes les permissions ont été désélectionnées",
+      "error": "Erreur",
+      "updateError": "Impossible de mettre à jour l'utilisateur",
+      "createError": "Impossible de créer l'utilisateur",
+      "deleteError": "Impossible de supprimer l'utilisateur",
+      "restoreError": "Impossible de restaurer l'utilisateur",
+      "permissionsCopied": "Permissions copiées dans le presse-papiers",
+      "loadError": "Impossible de charger les utilisateurs",
+      "noUserSelected": "Aucun utilisateur sélectionné",
+      "userPermissionsLoadError": "Impossible de charger les permissions de l'utilisateur",
+      "permissionsCopiedFromUser": "Permissions copiées depuis l'utilisateur {0}",
+      "confirmation": "Confirmation",
+      "deleteConfirmation": "Êtes-vous sûr de vouloir supprimer l'utilisateur {{name}} ?",
+      "softDeleteConfirmation": "Êtes-vous sûr de vouloir supprimer l'utilisateur {{name}} ? Il sera marqué pour suppression et définitivement supprimé dans 30 jours.",
+      "restoreConfirmation": "Êtes-vous sûr de vouloir restaurer l'utilisateur {{name}} ?",
+      "warning": "Attention",
+      "alreadyActivated": "Ce compte est déjà activé",
+      "resendConfirmationEmailConfirmation": "Êtes-vous sûr de vouloir renvoyer l'email de confirmation à {{email}} ?",
+      "confirmationEmailSent": "Email de confirmation envoyé avec succès",
+      "resendError": "Impossible d'envoyer l'email de confirmation",
+      "tooManyRequests": "Trop de demandes, veuillez réessayer dans quelques minutes",
+      "userNotFound": "Utilisateur non trouvé",
+      "invalidEmail": "Format d'email invalide",
+      "deletePermissionDenied": "Vous n'avez pas la permission de supprimer cet utilisateur",
+      "deleteConflict": "Cet utilisateur ne peut pas être supprimé car il est lié à d'autres ressources",
+      "restorePermissionDenied": "Vous n'avez pas la permission de restaurer cet utilisateur",
+      "restoreConflict": "Cet utilisateur ne peut pas être restauré. Vérifiez son statut actuel",
+      "emailExists": "Cet email est déjà utilisé par un autre utilisateur",
+      "serverError": "Erreur serveur. Veuillez réessayer dans quelques instants",
+      "networkError": "Erreur réseau. Vérifiez votre connexion internet et réessayez"
+    },
+    "userDialog": {
+      "title": "Sélectionner un utilisateur pour copier les permissions",
+      "info": "Sélectionnez un utilisateur dans la liste ci-dessous pour copier ses permissions vers l'utilisateur actuel.",
+      "search": "Rechercher un utilisateur...",
+      "table": {
+        "id": "ID",
+        "name": "Nom",
+        "email": "Email",
+        "entity": "Entité"
+      },
+      "loading": "Chargement des utilisateurs...",
+      "noUsers": "Aucun utilisateur trouvé",
+      "noResults": "Aucun résultat pour cette recherche",
+      "buttons": {
+        "cancel": "Annuler",
+        "copy": "Copier les permissions"
+      }
+    }
+  }
+}

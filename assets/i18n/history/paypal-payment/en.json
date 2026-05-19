@@ -1,0 +1,14 @@
+{
+	"title": "PayPal Payment History",
+	"table": {
+		"id": "#",
+		"paymentId": "Payment ID",
+		"authorizedAmount": "Authorized Amount",
+		"payedAmount": "Amount Paid",
+		"fee": "Fee",
+		"authorizedTimestamp": "Authorization Date",
+		"paiementTimestamp": "Payment Date",
+		"terminalName": "Terminal",
+		"connectorNumber": "Connector No."
+	}
+}

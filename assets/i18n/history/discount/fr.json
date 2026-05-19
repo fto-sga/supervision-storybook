@@ -1,0 +1,12 @@
+{
+	"title": "Historique des telecollectes",
+	"table": {
+		"id": "#",
+		"collectionNum": "Numéro de remise",
+		"total": "Montant",
+		"nbPayments": "Nombre de paiements",
+		"sendTimestamp": "Date de remise",
+		"merchantContract": "Contrat marchand",
+		"terminalName": "Borne"
+	}
+}

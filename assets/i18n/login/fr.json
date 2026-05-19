@@ -1,0 +1,63 @@
+{
+  "languageSwitcher": {
+    "tooltip": "Changer de langue"
+  },
+  "title": "Connexion",
+  "noAccount": "Vous n'avez pas encore de compte ?",
+  "contactUs": "Contactez-nous",
+  "email": "Email",
+  "emailRequired": "Veuillez entrer votre email",
+  "emailInvalid": "Veuillez entrer un email valide",
+  "password": "Mot de passe",
+  "passwordRequired": "Veuillez entrer votre mot de passe",
+  "forgotPassword": "Mot de passe oublié ?",
+  "rememberMe": "Se souvenir de moi",
+  "login": "Se connecter",
+  "emailConfirmation": {
+    "title": "Vérifiez votre email pour valider la connexion"
+  },
+  "passwordForgot": {
+    "title": "Mot de passe oublié ?",
+    "subtitle": "Entrez votre adresse email pour recevoir un lien de réinitialisation",
+    "email": "Adresse email",
+    "emailPlaceholder": "votre.email@example.com",
+    "emailRequired": "L'adresse email est requise",
+    "emailInvalid": "Veuillez entrer une adresse email valide",
+    "sendButton": "Envoyer le lien de réinitialisation",
+    "backToLogin": "Retour à la connexion",
+    "successTitle": "Email envoyé !",
+    "successMessage": "Si cette adresse email existe dans notre système, vous recevrez un lien de réinitialisation sous quelques instants. Vérifiez également vos spams."
+  },
+  "passwordReset": {
+    "title": "Réinitialisation du mot de passe",
+    "instructions": "Veuillez entrer votre nouveau mot de passe ci-dessous.",
+    "newPassword": "Nouveau mot de passe",
+    "confirmPassword": "Confirmer le mot de passe",
+    "passwordRequired": "Le mot de passe est requis",
+    "passwordMinLength": "Le mot de passe doit contenir au moins 12 caractères",
+    "confirmPasswordRequired": "Veuillez confirmer votre mot de passe",
+    "passwordsMismatch": "Les mots de passe ne correspondent pas",
+    "validatingToken": "Validation du lien en cours...",
+    "submit": "Réinitialiser le mot de passe",
+    "returnToLogin": "Retour à la connexion",
+    "loginLink": "Connexion."
+  },
+  "errors": {
+    "required": "Ce champ est obligatoire.",
+    "email": "Veuillez entrer une adresse email valide.",
+    "invalid": "Champ invalide."
+  },
+  "success": {
+    "passwordReset": "Un email de réinitialisation de mot de passe vous a été envoyé."
+  },
+  "errorSummary": {
+    "unexpected": "Une erreur inattendue s'est produite.",
+    "invalidCredentials": "Le compte n'existe pas ou le mot de passe est invalide.",
+    "reset": "Impossible d'initier la réinitialisation du mot de passe.",
+    "resetRequest": "Une erreur s'est produite lors de la demande de réinitialisation."
+  },
+  "labels": {
+    "success": "Succès",
+    "error": "Erreur"
+  }
+}

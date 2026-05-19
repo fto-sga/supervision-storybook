@@ -1,0 +1,43 @@
+{
+  "title": "Create Opening Schedule",
+  "form": {
+    "name": "Name",
+    "nameMaxLength": "Name must not exceed 50 characters",
+    "nameMaxLengthHint": "(50 characters max)",
+    "entity": "Entity",
+    "entityPlaceholder": "Choose an entity"
+  },
+  "entity": {
+    "yourEntity": "Your entity",
+    "noPermission": "You don't have permission to select an entity. Your entity will be used."
+  },
+  "weeklySchedule": "Weekly Schedule",
+  "table": {
+    "day": "Day",
+    "timeSlots": "Time Slots",
+    "actions": "Actions"
+  },
+  "actions": {
+    "copyToAllDays": "Copy to all days",
+    "clearTimeSlots": "Clear time slots"
+  },
+  "buttons": {
+    "cancel": "Cancel",
+    "save": "Save"
+  },
+  "messages": {
+    "success": "Success",
+    "error": "Error",
+    "createSuccess": "Opening schedule created successfully",
+    "createError": "Unable to create opening schedule"
+  },
+  "days": {
+    "monday": "Monday",
+    "tuesday": "Tuesday",
+    "wednesday": "Wednesday",
+    "thursday": "Thursday",
+    "friday": "Friday",
+    "saturday": "Saturday",
+    "sunday": "Sunday"
+  }
+}

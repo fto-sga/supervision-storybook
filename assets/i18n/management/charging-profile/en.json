@@ -1,0 +1,100 @@
+{
+	"title": "Charging Profiles",
+	"create-btn": "Create a Charging Profile",
+	"filters": "Filters",
+	"global_search": "Global search",
+	"name": "Name",
+	"no_data": "No data available",
+	"table": {
+		"id": "#",
+		"stack_level": "Importance Index",
+		"charging_profile_purpose": "Charging Profile Purpose",
+		"charging_profile_kind": "Charging Profile Type",
+		"name": "Charging Profile Name",
+		"created_at": "Creation Date",
+		"valid_from": "Valid From",
+		"valid_to": "Valid To"
+	},
+	"actions": {
+		"edit": "Edit",
+		"delete": "Delete",
+		"download": "Download"
+	},
+	"mobile": {
+		"name": "Name",
+		"stack_level": "Stack Level",
+		"purpose": "Purpose",
+		"kind": "Type",
+		"created_at": "Created on",
+		"valid_from": "Valid from",
+		"valid_to": "Valid until"
+	},
+	"create-update": {
+		"title": {
+			"add": "Create Charging Profile",
+			"edit": "Edit Charging Profile"
+		},
+		"subtitle": {
+			"add": "Fill in the information below to create a charging profile",
+			"edit": "Fill in the information below to edit a charging profile"
+		},
+		"back": "Back",
+		"form": {
+			"information": "Information",
+			"name": "Profile Name",
+			"stackLevel": "Stack Level",
+			"validFrom": "Valid From",
+			"validTo": "Valid To",
+			"selectDate": "Select a date",
+			"chargingProfilePurpose": "Charging Profile Purpose",
+			"selectPurpose": "Select a purpose",
+			"chargingProfileKind": "Charging Profile Type",
+			"selectKind": "Select a type",
+			"recurrencyKind": "Recurrence",
+			"selectRecurrency": "Select a recurrence",
+			"chargingPeriods": "Charging Periods",
+			"period": "Period",
+			"startSchedule": "Start of Period",
+			"duration": "Period Duration",
+			"chargingRateUnit": "Charging Rate Unit",
+			"selectUnit": "Select a unit",
+			"minChargingRate": "Minimum Charging Rate",
+			"periodDetails": "Period Details",
+			"startPeriod": "Start of Period",
+			"limit": "Power Limit (kW)",
+			"numberPhases": "Number of Phases",
+			"addPeriod": "Add Period",
+			"removePeriod": "Remove Period",
+			"buttons": {
+				"create": "Create Charging Profile",
+				"edit": "Edit Charging Profile"
+			}
+		},
+		"recurrencyKind": {
+			"daily": "Daily",
+			"weekly": "Weekly"
+		},
+		"chargingProfilePurpose": {
+			"txProfile": "For a Transaction",
+			"chargePointMaxProfile": "To Define Maximum Amperage of a Charging Point",
+			"txDefaultProfile": "Default Profile"
+		},
+		"chargingProfileKind": {
+			"absolute": "For a fixed point in time, defined in the charging profile calendar",
+			"recurring": "Applies periodically according to the calendar periods",
+			"relative": "Applies specifically to an event, determined by the charging point (e.g., start of charge)"
+		},
+		"errors": {
+			"error": "Error",
+			"success": "Success",
+			"profileCreated": "Profile created successfully",
+			"profileUpdated": "Profile updated successfully",
+			"formError": "An error occurred while submitting the form.",
+			"forbidden": "You don't have the necessary permission.",
+			"notFound": "The profile was not found.",
+			"badRequest": "Invalid data.",
+			"serverError": "An internal error occurred.",
+			"unexpectedError": "An unexpected error occurred."
+		}
+	}
+}

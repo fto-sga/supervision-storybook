@@ -1,0 +1,22 @@
+{
+	"title": {
+		"add": "Obtenir un horaire composite"
+	},
+	"subtitle": {
+		"add": "Obtenir un horaire composite pour une borne et un point de charge"
+	},
+	"stations": "Borne(s)",
+	"chargePoint": "Point de charge",
+	"duration": "Durée (secondes)",
+	"submit": "Obtenir le planning",
+	"error": "Une erreur est survenue lors de la récupération des données",
+	"durationError": "La durée est requise et doit être supérieure à 0",
+	"durationPlaceholder": "Sélectionner une durée (secondes)",
+	"stationsPlaceholder": "Sélectionner une ou plusieurs bornes",
+	"chargePointPlaceholder": "Sélectionner un point de charge",
+	"stationsEmpty": "Aucune borne sélectionnée",
+	"chargePointEmpty": "Aucun point de charge sélectionné",
+	"stationsRequired": "Veuillez sélectionner au moins une borne",
+	"chargePointRequired": "Veuillez sélectionner un point de charge",
+	"durationRequired": "Veuillez sélectionner une durée"
+}

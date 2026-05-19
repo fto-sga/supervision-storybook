@@ -1,0 +1,43 @@
+{
+  "languageSwitcher": {
+    "tooltip": "Change language"
+  },
+  "title": "Login",
+  "noAccount": "Don't have an account yet?",
+  "contactUs": "Contact us",
+  "email": "Email",
+  "emailRequired": "Please enter your email",
+  "emailInvalid": "Please enter a valid email",
+  "password": "Password",
+  "passwordRequired": "Please enter your password",
+  "forgotPassword": "Forgot password?",
+  "rememberMe": "Remember me",
+  "login": "Login",
+  "emailConfirmation": {
+    "title": "Check your email to validate the connection"
+  },
+  "passwordReset": {
+    "title": "Forgot password",
+    "submit": "Send",
+    "returnToLogin": "Want to return to the login page?",
+    "loginLink": "Login."
+  },
+  "errors": {
+    "required": "This field is required.",
+    "email": "Please enter a valid email address.",
+    "invalid": "Invalid field."
+  },
+  "success": {
+    "passwordReset": "A password reset email has been sent to you."
+  },
+  "errorSummary": {
+    "unexpected": "An unexpected error occurred.",
+    "invalidCredentials": "The account does not exist or the password is invalid.",
+    "reset": "Failed to initiate password reset.",
+    "resetRequest": "An error occurred during the reset request."
+  },
+  "labels": {
+    "success": "Success",
+    "error": "Error"
+  }
+}

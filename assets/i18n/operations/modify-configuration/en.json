@@ -1,0 +1,28 @@
+{
+  "title": {
+    "add": "Modify Configuration"
+  },
+  "subtitle": {
+    "add": "Modify the configuration of the selected terminals"
+  },
+  "terminals": "Terminals",
+  "stationsPlaceholder": "Select one or more terminals",
+  "stationsRequired": "Please select at least one terminal",
+  "key": "Key",
+  "keyPlaceholder": "Select a key",
+  "keyRequired": "Please select a key",
+  "keyValue": "Value",
+  "keyValuePlaceholder": "Select a value",
+  "keyValueRequired": "Please select a value",
+  "customKey": "Custom key",
+  "customKeyRequired": "Please enter a custom key",
+  "customKeyPlaceholder": "Select a custom key",
+  "stationsEmpty": "No terminal selected",
+  "submit": "Execute",
+  "success": "Configuration modified",
+  "successDetail": "The configuration has been modified on terminal '{terminalName}'",
+  "error": "Error",
+  "errorDetail": "The configuration has not been modified on terminal '{terminalName}'",
+  "rebootRequired": "Reboot required",
+  "rebootRequiredDetail": "The configuration has been modified on terminal '{terminalName}', but a reboot is required to apply the changes"
+}

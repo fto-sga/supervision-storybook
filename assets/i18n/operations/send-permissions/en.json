@@ -1,0 +1,27 @@
+{
+	"title": {
+		"add": "Send permissions"
+	},
+	"subtitle": {
+		"add": "Send permissions to one or more terminals"
+	},
+	"stations": "Terminals",
+	"rfid": "RFID(s)",
+	"maxBadge": "Nb max of badges",
+	"noStations": "No terminal online",
+	"searchStations": "Search a terminal or multiple terminals...",
+	"addBadge": "Press Enter to add a badge authorized on the terminal",
+	"rfidPlaceholder": "Enter a RFID and press Enter",
+	"submit": "Execute",
+	"name": "Name of the terminal",
+	"status": "Status",
+	"loading": "Loading...",
+	"stationsRequired": "Please select at least one terminal",
+	"rfidRequired": "Please enter at least one RFID",
+	"maxBadgeRequired": "Please enter a number of badges",
+	"success": "Permissions sent successfully",
+	"pending": "Message sent, awaiting response",
+	"error": "An error occurred while sending permissions",
+	"badRequest": "Invalid request. Please check the entered data.",
+	"notSupported": "This operation is not supported by the terminal."
+}

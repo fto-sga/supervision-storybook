@@ -1,0 +1,22 @@
+{
+  "title": "Déplacer la borne",
+  "description": "Déplacer la borne '{{terminalName}}' de la station {{poolName}}",
+  "selectStation": "Sélectionnez la nouvelle station de recharge",
+  "placeholder": "Sélectionner une station",
+  "note": "Note: Les coordonnées GPS seront réinitialisées pour prendre celles de la charging pool.",
+  "buttons": {
+    "cancel": "Annuler",
+    "move": "Déplacer"
+  },
+  "messages": {
+    "success": {
+      "title": "Déplacement réussi",
+      "detail": "Terminal déplacé avec succès"
+    },
+    "error": {
+      "title": "Erreur",
+      "detail": "Erreur lors du déplacement du terminal",
+      "selection": "Veuillez sélectionner un terminal et une station"
+    }
+  }
+}

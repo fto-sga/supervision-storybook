@@ -1,0 +1,13 @@
+{
+	"title": {
+		"add": "Close Socket"
+	},
+	"subtitle": {
+		"add": "Close Socket of the terminal"
+	},
+	"terminal": "Terminal",
+	"search": "Search Terminal",
+	"execute": "Execute",
+	"terminalEmpty": "No terminal found",
+	"terminalRequired": "Please select a terminal"
+}

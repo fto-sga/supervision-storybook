@@ -1,0 +1,293 @@
+{
+	"title": "Profile",
+	"subtitle": "Manage your name, password, and account settings.",
+	"tabs": {
+		"account": "My Account",
+		"notifications": "Notifications"
+	},
+	"notifications": {
+		"email-disabled-warning": "Emails cannot be modified at the moment. This option will be enabled later.",
+		"toast": {
+			"toggle-label": "Show pop-up notifications",
+			"toggle-description": "Enable or disable toast messages that briefly appear at the bottom of the screen to inform you about an event. Disable this option if you find these messages too intrusive."
+		},
+		"title": "Notification Settings",
+		"description": "Manage how you receive notifications from the system.",
+		"settings_title": "Notification Settings",
+		"loading": "Loading notification settings...",
+		"disable_all_button": "Disable All Notifications",
+		"terminal_only": "Configurable only per charging station",
+		"not_globally_enabled": "This option is not global. You need to activate it directly on the charging station you want.",
+		"view": {
+			"settings": "Settings",
+			"history": "History"
+		},
+		"toggle": {
+			"receive": "Receive",
+			"email": "By email",
+			"supervision": "In interface"
+		},
+		"table": {
+			"type": "Notification Type",
+			"receive": "Receive",
+			"email": "Email",
+			"supervision": "Supervision"
+		},
+		"save_button": "Save Settings",
+		"fetch_error": {
+			"title": "Error",
+			"message": "Failed to load notification settings. Please try again."
+		},
+		"save_success": {
+			"title": "Success",
+			"message": "Notification settings saved successfully."
+		},
+		"save_error": {
+			"title": "Error",
+			"message": "Failed to save notification settings. Please try again."
+		},
+		"history": {
+			"loading": "Loading notifications...",
+			"no_notifications": "No notifications found.",
+			"retention_policy": "Notifications are automatically deleted after 30 days unless they are archived or manually deleted.",
+			"refresh": "Refresh",
+			"filters": {
+				"title": "Filters",
+				"date_range": "Date range",
+				"start_date": "Start date",
+				"end_date": "End date",
+				"type": "Notification type",
+				"select_types": "Select types",
+				"reset": "Reset",
+				"apply": "Apply"
+			},
+			"actions": {
+				"archive": "Archive",
+				"unarchive": "Unarchive",
+				"delete": "Delete",
+				"confirm_delete": "Are you sure you want to delete this notification?",
+				"confirm_archive": "Are you sure you want to archive this notification?",
+				"confirm_unarchive": "Are you sure you want to unarchive this notification?",
+				"archive_success": "Notification archived successfully",
+				"unarchive_success": "Notification unarchived successfully",
+				"delete_success": "Notification deleted successfully",
+				"archive_error": "Error archiving notification",
+				"unarchive_error": "Error unarchiving notification",
+				"delete_error": "Error deleting notification"
+			},
+			"table": {
+				"title": "Title",
+				"content": "Content",
+				"type": "Type",
+				"status": "Status",
+				"date": "Date",
+				"actions": "Actions"
+			},
+			"status": {
+				"read": "Read",
+				"unread": "Unread",
+				"archived": "Archived"
+			},
+			"messages": {
+				"archive_success": "Notification archived successfully",
+				"unarchive_success": "Notification unarchived successfully",
+				"delete_success": "Notification deleted successfully",
+				"archive_error": "Error archiving notification",
+				"unarchive_error": "Error unarchiving notification",
+				"delete_error": "Error deleting notification",
+				"mark_all_read_success": "All notifications have been marked as read successfully",
+				"mark_all_read_error": "Error while marking all notifications as read"
+			},
+			"delete_all_button": "Delete all notifications",
+			"mark_all_read_button": "Mark all as read",
+			"dialog": {
+				"delete_all_title": "Delete all notifications",
+				"delete_all_description": "This action will delete all your notifications. This operation cannot be undone.",
+				"include_archived": "Include archived notifications",
+				"cancel": "Cancel",
+				"confirm": "Confirm deletion"
+			}
+		},
+		"history_fetch_error": {
+			"title": "Error",
+			"message": "Failed to load notification history. Please try again."
+		},
+		"json_dialog": {
+			"title": "Connector Error Summary",
+			"close_button": "Close",
+			"view_button": "View Details",
+			"terminals": "Terminals",
+			"connectors": "Connectors",
+			"errors": "Errors",
+			"connector_number": "Connector #",
+			"connector": "Connector",
+			"status": "Status",
+			"error_code": "Error Code",
+			"error_info": "Error Info",
+			"show_raw_json": "Show Raw JSON",
+			"error_title": "Error",
+			"no_data": "No data available for this notification.",
+			"parse_error": "Failed to parse JSON data."
+		},
+		"types": {
+			"BOOT_NOTIFICATION": {
+				"title": "Terminal Connection",
+				"description": "Notification when a terminal connects to the system"
+			},
+			"DOOR_OPENED": {
+				"title": "Door Opened",
+				"description": "Notification when a terminal door is successfully opened"
+			},
+			"CHARGE_STARTED": {
+				"title": "Charge Started",
+				"description": "Notification when a transaction starts"
+			},
+			"CONNECTOR_ERROR_SUMMARY": {
+				"title": "Connector Error Summary",
+				"description": "Daily summary listing connectors in error"
+			},
+			"CONNECTOR_STATUS_CHANGED": {
+				"title": "Connector Status Changed",
+				"description": "Notification when a connector status changes"
+			},
+			"CONNECTOR_RESERVATION_CANCELLED": {
+				"title": "Connector Reservation Cancelled",
+				"description": "Notification when a connector reservation is cancelled"
+			},
+			"CONNECTOR_RESERVED": {
+				"title": "Connector Reserved",
+				"description": "Notification when a connector is reserved"
+			},
+			"TERMINAL_OFFLINE": {
+				"title": "Terminal Offline",
+				"description": "Notification when a terminal has been offline for at least 4 hours"
+			}
+		}
+	},
+	"personal_info": {
+		"title": "My Account",
+		"name": {
+			"label": "Name",
+			"required": "Name is required."
+		},
+		"email": {
+			"label": "Email",
+			"required": "Email is required.",
+			"invalid": "Please enter a valid email.",
+			"change_notice": "A confirmation message will be sent to your previous email address. If you no longer have access to this mailbox, please contact either your organization's account administrator or the SGA service directly."
+		},
+		"save_button": "Save Changes",
+		"cancel_button": "Cancel",
+		"email_verification": "Check your email to modify your account"
+	},
+	"password": {
+		"title": "Change password",
+		"current": {
+			"label": "Current password",
+			"placeholder": "Current password",
+			"required": "Current password is required."
+		},
+		"new": {
+			"label": "New Password",
+			"placeholder": "New Password",
+			"required": "New password is required.",
+			"min_length": "Password must be at least 12 characters long."
+		},
+		"confirm": {
+			"label": "Confirm New Password",
+			"placeholder": "Confirm Password",
+			"required": "Please confirm your new password.",
+			"mismatch": "Passwords do not match."
+		},
+		"update_button": "Update Password"
+	},
+	"entity": {
+		"title": "My entity",
+		"name": "Entity"
+	},
+	"permissions": {
+		"title": "My permissions"
+	},
+	"tickets": {
+		"title": "Support tickets",
+		"unread_count": "{{count}} unread tickets",
+		"unread_count_singular": "1 unread ticket",
+		"view_tickets": "View my tickets"
+	},
+	"devices": {
+		"title": "Identified Devices (MAX 5)",
+		"unknown_device": "Unknown Device",
+		"smartphone": "Smartphone",
+		"pc": "PC",
+		"unknown_system": "Unknown System",
+		"block_button": "Block",
+		"unblock_button": "Unblock",
+		"disconnect_button": "Disconnect",
+		"status": {
+			"blocked": "Blocked",
+			"current": "Current Session",
+			"active": "Active"
+		},
+		"last_login": "Last Login:",
+		"browser": "Browser:",
+		"filter_placeholder": "Filter by status",
+		"sort_button": "Sort by date",
+		"sort_newest_first": "Newest first",
+		"sort_oldest_first": "Oldest first",
+		"search_placeholder": "Search by device, browser, OS or IP...",
+		"disconnect_all_button": "Disconnect all others",
+		"disconnect_dialog": {
+			"title": "Disconnect confirmation",
+			"message": "Do you want to disconnect this device?",
+			"cancel_button": "Cancel",
+			"confirm_button": "Confirm"
+		},
+		"disconnect_all_dialog": {
+			"title": "Disconnect all other devices",
+			"message": "This action will disconnect {{count}} device(s). Are you sure?",
+			"cancel_button": "Cancel",
+			"confirm_button": "Confirm"
+		},
+		"details_dialog": {
+			"title": "Session details",
+			"device_info": "Device information",
+			"device": "Device",
+			"os": "Operating system",
+			"browser": "Browser",
+			"ip": "IP address",
+			"connection_info": "Connection information",
+			"last_login": "Last login",
+			"status": "Status",
+			"blocked_at": "Blocked at",
+			"close_button": "Close"
+		}
+	},
+	"session": {
+		"title": "Session"
+	},
+	"account_deletion": {
+		"title": "Delete Account",
+		"warning_title": "⚠️ Warning: This action is irreversible",
+		"warning_1": "This action is irreversible",
+		"warning_2": "All your data will be permanently deleted",
+		"warning_3": "Your active sessions will be closed immediately",
+		"warning_4": "You will not be able to recover your account",
+		"logout_button": "Logout",
+		"delete_button": "Permanently delete my account",
+		"dialog": {
+			"title": "Confirm account deletion",
+			"password": {
+				"label": "Password",
+				"required": "Please enter your password"
+			},
+			"confirm_password": {
+				"label": "Confirm password",
+				"required": "Please confirm your password"
+			},
+			"confirm_checkbox": "I understand that this action is irreversible and that all my data will be permanently deleted",
+			"confirm_checkbox_required": "You must confirm that you understand the consequences",
+			"cancel_button": "Cancel",
+			"delete_button": "Confirm deletion"
+		}
+	}
+}

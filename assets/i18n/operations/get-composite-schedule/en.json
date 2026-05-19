@@ -1,0 +1,22 @@
+{
+	"title": {
+		"add": "Get Composite Schedule"
+	},
+	"subtitle": {
+		"add": "Get a composite schedule for a terminal and a charge point"
+	},
+	"stations": "Stations",
+	"chargePoint": "Charge Point",
+	"duration": "Duration (seconds)",
+	"submit": "Get Schedule",
+	"error": "An error occurred while fetching the data",
+	"durationError": "Duration is required and must be greater than 0",
+	"durationPlaceholder": "Select a duration (seconds)",
+	"stationsPlaceholder": "Select one or more stations",
+	"chargePointPlaceholder": "Select a charge point",
+	"stationsEmpty": "No station selected",
+	"chargePointEmpty": "No charge point selected",
+	"stationsRequired": "Please select at least one station",
+	"chargePointRequired": "Please select a charge point",
+	"durationRequired": "Please select a duration"
+}

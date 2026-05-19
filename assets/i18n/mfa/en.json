@@ -1,0 +1,57 @@
+{
+  "trusted-devices": {
+    "title": "🔐 My Trusted Devices",
+    "subtitle": "Manage devices authorized to access your account. You can have up to <strong>5 trusted devices</strong>.",
+    "loading": "Loading devices...",
+    "empty": {
+      "title": "No registered devices",
+      "subtitle": "Log in from a new device to add it to your list."
+    },
+    "table": {
+      "header": {
+        "device": "Device",
+        "status": "Status",
+        "lastUsed": "Last use",
+        "firstUsed": "First use",
+        "actions": "Actions"
+      },
+      "device": {
+        "unknown": "Unknown device",
+        "browserUnknown": "Unknown browser",
+        "osUnknown": "Unknown OS",
+        "typeUnknown": "Unknown type"
+      },
+      "status": {
+        "verified": "Verified",
+        "pending": "Pending"
+      },
+      "actions": {
+        "resendEmail": "Resend verification email",
+        "delete": "Delete this device"
+      }
+    },
+    "limit": {
+      "title": "Device limit",
+      "count": "You have <strong>{{current}}/{{max}}</strong> device(s) registered.",
+      "reached": "You must delete an existing device to add a new one."
+    },
+    "buttons": {
+      "back": "Back",
+      "refresh": "Refresh"
+    },
+    "messages": {
+      "loadError": "Unable to load the device list.",
+      "generalError": "An error occurred.",
+      "resendSuccess": "A verification email has been sent for \"{{deviceName}}\".",
+      "resendError": "Unable to resend email.",
+      "deleteSuccess": "Device \"{{deviceName}}\" has been deleted.",
+      "deleteError": "Unable to delete device."
+    },
+    "confirmDelete": {
+      "header": "Delete device",
+      "message": "Are you sure you want to delete \"{{deviceName}}\"?<br><br><strong>You will need to verify this device again upon your next login.</strong>",
+      "accept": "Delete",
+      "reject": "Cancel"
+    }
+  }
+}

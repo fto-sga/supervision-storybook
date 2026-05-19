@@ -1,0 +1,24 @@
+{
+	"title": {
+		"add": "Réserver un connecteur"
+	},
+	"subtitle": {
+		"add": "Sélectionnez une borne et un connecteur pour le réserver"
+	},
+	"terminal": "Borne",
+	"search": "Rechercher une borne...",
+	"terminalRequired": "Veuillez sélectionner une borne",
+	"noTerminal": "Aucune borne sélectionnée",
+	"connector": "Connecteur",
+	"selectChargePoint": "Sélectionner un connecteur",
+	"chargePointRequired": "Veuillez sélectionner un connecteur",
+	"noChargePoint": "Aucun connecteur disponible",
+	"expiryDate": "Date d'expiration",
+	"expiryDateRequired": "Veuillez sélectionner une date d'expiration",
+	"expiryDateInPast": "La date d'expiration doit être dans le futur",
+	"badge": "Badge",
+	"badgeRequired": "Veuillez sélectionner un badge",
+	"searchBadge": "Rechercher un badge...",
+	"noBadge": "Aucun badge trouvé",
+	"execute": "Exécuter"
+}

@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>403 — Accès Refusé</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      display: block;
+      width: 100%;
+      height: 100vh;
+    }
+
+    .page {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      background: radial-gradient(ellipse 90% 80% at 50% 0%, #dff5f7 0%, #f2f8f9 55%, #ffffff 100%);
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      overflow: hidden;
+    }
+
+    /* Animated background blobs */
+    .blob {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(100px);
+      opacity: 0.22;
+      pointer-events: none;
+    }
+    .b1 {
+      width: 640px; height: 640px;
+      background: #007781;
+      top: -270px; right: -220px;
+      animation: blobMove 15s ease-in-out infinite;
+    }
+    .b2 {
+      width: 480px; height: 480px;
+      background: #00a8b5;
+      bottom: -200px; left: -170px;
+      animation: blobMove 18s ease-in-out infinite reverse;
+    }
+    .b3 {
+      width: 280px; height: 280px;
+      background: #005a63;
+      bottom: 90px; right: 8%;
+      animation: blobMove 12s ease-in-out 3s infinite;
+    }
+    @keyframes blobMove {
+      0%,100% { transform: translate(0,0) scale(1); }
+      33%      { transform: translate(20px,-14px) scale(1.04); }
+      66%      { transform: translate(-12px, 20px) scale(0.96); }
+    }
+
+    /* Glass card */
+    .card {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      padding: 2.75rem 3.5rem 2.5rem;
+      background: rgba(255, 255, 255, 0.82);
+      backdrop-filter: blur(28px);
+      -webkit-backdrop-filter: blur(28px);
+      border: 1px solid rgba(0, 119, 129, 0.14);
+      border-radius: 1.75rem;
+      box-shadow:
+        0 1px 2px rgba(0,119,129,0.04),
+        0 8px 32px rgba(0,119,129,0.10),
+        0 40px 80px rgba(0,0,0,0.09);
+      max-width: 460px;
+      width: 90%;
+      animation: cardIn 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+    @keyframes cardIn {
+      from { opacity: 0; transform: translateY(36px) scale(0.95); }
+      to   { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+    .illus { margin-bottom: 0.75rem; }
+
+    /* Error code */
+    .code {
+      font-size: 7rem;
+      font-weight: 900;
+      line-height: 1;
+      letter-spacing: -0.055em;
+      background: linear-gradient(135deg, #007781 0%, #00c8d8 50%, #004f58 100%);
+      background-size: 200% auto;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      animation: shimmer 5s linear infinite;
+      margin-bottom: 0.15rem;
+    }
+    @keyframes shimmer {
+      0%   { background-position: 0% center; }
+      100% { background-position: 200% center; }
+    }
+
+    /* Divider */
+    .divider {
+      width: 38px; height: 3px;
+      background: linear-gradient(90deg, #007781, #00a8b5);
+      border-radius: 999px;
+      margin: 0.55rem auto 0.95rem;
+    }
+
+    .title {
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: #1a2332;
+      margin: 0 0 0.5rem;
+      letter-spacing: -0.025em;
+    }
+    .desc {
+      font-size: 0.9375rem;
+      color: #64748b;
+      line-height: 1.65;
+      margin: 0 0 1.75rem;
+      max-width: 340px;
+    }
+
+    /* CTA */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.675rem 1.5rem;
+      background: #007781;
+      color: #fff;
+      font-family: inherit;
+      font-size: 0.9375rem;
+      font-weight: 600;
+      border: none;
+      border-radius: 0.6rem;
+      cursor: pointer;
+      transition: background 0.18s ease, transform 0.18s ease, box-shadow 0.18s ease;
+      box-shadow: 0 4px 18px rgba(0,119,129,0.38);
+      text-decoration: none;
+    }
+    .btn:hover  { background: #005a63; transform: translateY(-2px); box-shadow: 0 8px 28px rgba(0,119,129,0.48); }
+    .btn:active { transform: translateY(0); }
+
+    /* Badge */
+    .badge {
+      display: inline-block;
+      margin-top: 1.5rem;
+      padding: 0.2rem 0.6rem;
+      font-size: 0.6875rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #007781;
+      background: rgba(0,119,129,0.07);
+      border-radius: 999px;
+      border: 1px solid rgba(0,119,129,0.16);
+    }
+
+    /* Ripple rings */
+    .ripple {
+      transform-box: fill-box;
+      transform-origin: center;
+      fill: none;
+      stroke: #007781;
+      stroke-width: 1.5;
+    }
+    .r1 { animation: rippleOut 3s ease-out infinite; }
+    .r2 { animation: rippleOut 3s ease-out 1.5s infinite; }
+    @keyframes rippleOut {
+      0%   { transform: scale(0.35); opacity: 0.8; }
+      100% { transform: scale(2.1);  opacity: 0; }
+    }
+
+    /* Shield group: shakes once after draw completes */
+    .shield-grp {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: shieldShake 0.55s cubic-bezier(.36,.07,.19,.97) 1.6s both;
+    }
+    @keyframes shieldShake {
+      10%,90% { transform: translateX(-2px) rotate(-1deg); }
+      20%,80% { transform: translateX( 3px) rotate( 1deg); }
+      30%,50%,70% { transform: translateX(-3px) rotate(-1deg); }
+      40%,60% { transform: translateX( 3px) rotate( 1deg); }
+      100%    { transform: translateX(0)   rotate(0); }
+    }
+
+    /* Shield outline draws itself */
+    .shield-draw {
+      stroke-dasharray: 300;
+      stroke-dashoffset: 300;
+      animation: drawPath 1.3s ease-out 0.25s forwards;
+    }
+    @keyframes drawPath {
+      to { stroke-dashoffset: 0; }
+    }
+
+    /* Lock pops in after draw */
+    .lock-grp {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: lockPop 0.45s cubic-bezier(0.34, 1.56, 0.64, 1) 1.25s both;
+    }
+    @keyframes lockPop {
+      from { opacity: 0; transform: scale(0.4); }
+      to   { opacity: 1; transform: scale(1); }
+    }
+
+    /* Keyhole pulse */
+    .keyhole {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: keyholePulse 2.5s ease-in-out 2s infinite;
+    }
+    @keyframes keyholePulse {
+      0%,100% { opacity: 1; }
+      50%     { opacity: 0.45; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <div class="blob b1"></div>
+    <div class="blob b2"></div>
+    <div class="blob b3"></div>
+
+    <div class="card">
+      <!-- Shield SVG illustration -->
+      <div class="illus">
+        <svg width="148" height="148" viewBox="0 0 140 140" fill="none"
+             xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <defs>
+            <linearGradient id="sg403" x1="34" y1="20" x2="106" y2="122"
+                            gradientUnits="userSpaceOnUse">
+              <stop offset="0%"   stop-color="#00b4c5"/>
+              <stop offset="100%" stop-color="#004f58"/>
+            </linearGradient>
+            <filter id="glow403" x="-30%" y="-30%" width="160%" height="160%">
+              <feGaussianBlur stdDeviation="5" result="blur"/>
+              <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+            </filter>
+          </defs>
+
+          <!-- Ripple rings (behind shield) -->
+          <circle class="ripple r1" cx="70" cy="74" r="46"/>
+          <circle class="ripple r2" cx="70" cy="74" r="46"/>
+
+          <!-- Shield soft glow -->
+          <path d="M70 20 L106 34 L106 70 Q106 102 70 122 Q34 102 34 70 L34 34 Z"
+                fill="rgba(0,119,129,0.18)" filter="url(#glow403)"/>
+
+          <!-- Main shield group (shakes once) -->
+          <g class="shield-grp">
+            <path d="M70 20 L106 34 L106 70 Q106 102 70 122 Q34 102 34 70 L34 34 Z"
+                  fill="url(#sg403)"/>
+            <path d="M70 28 L98 39 L98 68 Q98 94 70 112 Q42 94 42 68 L42 39 Z"
+                  fill="rgba(255,255,255,0.09)"/>
+            <path class="shield-draw"
+                  d="M70 20 L106 34 L106 70 Q106 102 70 122 Q34 102 34 70 L34 34 Z"
+                  stroke="rgba(255,255,255,0.55)" stroke-width="2.5" fill="none"
+                  stroke-linecap="round" stroke-linejoin="round"/>
+            <g class="lock-grp">
+              <path d="M58 72 V60 Q58 47 70 47 Q82 47 82 60 V72"
+                    stroke="white" stroke-width="5.5" stroke-linecap="round" fill="none"/>
+              <rect x="51" y="70" width="38" height="28" rx="5" fill="white"/>
+              <g class="keyhole">
+                <circle cx="70" cy="80.5" r="5.5" fill="#007781"/>
+                <rect x="68" y="82" width="4" height="9" rx="2" fill="#007781"/>
+              </g>
+            </g>
+          </g>
+        </svg>
+      </div>
+
+      <div class="code">403</div>
+      <div class="divider"></div>
+      <h1 class="title">Accès Refusé</h1>
+      <p class="desc">
+        Vous n'avez pas les permissions nécessaires<br>pour accéder à cette ressource.
+      </p>
+
+      <a href="/" class="btn">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none"
+             stroke="currentColor" stroke-width="2.5"
+             stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M19 12H5M12 5l-7 7 7 7"/>
+        </svg>
+        Retour à l'accueil
+      </a>
+
+      <span class="badge">Code d'erreur · 403</span>
+    </div>
+  </div>
+</body>
+</html>

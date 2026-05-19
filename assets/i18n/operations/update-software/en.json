@@ -1,0 +1,17 @@
+{
+	"title": "Update software",
+	"description": "Update software of a terminal",
+	"station": "Terminal",
+	"stationPlaceholder": "Search a terminal...",
+	"execute": "Execute",
+	"URLError": "Invalid URL",
+	"URL": "URL",
+	"triesNumber": "Number of tries",
+	"triesNumberError": "The number of tries must be greater than or equal to 1",
+	"dayDelay": "Delay between each try",
+	"dayDelayError": "The delay must be greater than or equal to 0",
+	"dateUpdate": "Date of update",
+	"dateUpdateError": "The date of update is required",
+	"stationEmpty": "No terminal found",
+	"stationError": "Please select a terminal"
+}

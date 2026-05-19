@@ -1,0 +1,43 @@
+{
+  "title": "Créer un horaire d'ouverture",
+  "form": {
+    "name": "Nom",
+    "nameMaxLength": "Le nom ne doit pas dépasser 50 caractères",
+    "nameMaxLengthHint": "(50 caractères max)",
+    "entity": "Entité",
+    "entityPlaceholder": "Choisir une entité"
+  },
+  "entity": {
+    "yourEntity": "Votre entité",
+    "noPermission": "Vous n'avez pas la permission de sélectionner une entité. Votre entité sera utilisée."
+  },
+  "weeklySchedule": "Planning hebdomadaire",
+  "table": {
+    "day": "Jour",
+    "timeSlots": "Créneaux horaires",
+    "actions": "Actions"
+  },
+  "actions": {
+    "copyToAllDays": "Copier sur tous les jours",
+    "clearTimeSlots": "Effacer les créneaux"
+  },
+  "buttons": {
+    "cancel": "Annuler",
+    "save": "Enregistrer"
+  },
+  "messages": {
+    "success": "Succès",
+    "error": "Erreur",
+    "createSuccess": "Horaires d'ouverture créés avec succès",
+    "createError": "Impossible de créer les horaires d'ouverture"
+  },
+  "days": {
+    "monday": "Lundi",
+    "tuesday": "Mardi",
+    "wednesday": "Mercredi",
+    "thursday": "Jeudi",
+    "friday": "Vendredi",
+    "saturday": "Samedi",
+    "sunday": "Dimanche"
+  }
+}

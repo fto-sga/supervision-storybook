@@ -1,0 +1,82 @@
+{
+	"navigation": {
+		"title": "Navigation",
+		"stations": "Charging Stations",
+		"stats": {
+			"favorites": "Favorites",
+			"connectors": "Connectors",
+			"badges": "Badges",
+			"cb": "CB Payments",
+			"transactions": "Transactions",
+			"lyra": "Lyra Payments",
+			"admin": "ES Administration"
+		},
+		"history": {
+			"title": "History",
+			"transaction": "Transactions",
+			"discount": "Telecollection",
+			"cbPayment": "CB Payment",
+			"paypalPayment": "Paypal Payment",
+			"lyraPayment": "Lyra Payment",
+			"rapprochement": "Bank Reconciliation"
+		},
+		"tags": "Badges",
+		"suctionVehicles": "Illegally Parked Cars",
+		"tickets": "Tickets"
+	},
+	"ocpi": {
+		"title": "OCPI",
+		"credentials": "Credentials"
+	},
+	"administration": {
+		"title": "Administration",
+		"users": "Users",
+		"management": {
+			"title": "Management",
+			"models": "Models",
+			"tariffs": "Tariffs",
+			"entities": "Entities",
+			"cpo": "CPO",
+			"reservations": "Reservations",
+			"chargingProfiles": "Charging Profiles"
+		},
+		"assistance": {
+			"title": "Assistance",
+			"travels": "Travels",
+			"incidents": "Incidents"
+		},
+		"operations": {
+			"title": "Remote Operations",
+			"changeAvailability": "Change Availability",
+			"modifyConfiguration": "Modify Configuration",
+			"retrieveConfiguration": "Retrieve Configuration",
+			"sendPermissions": "Send Permissions",
+			"dataTransfer": "Data Transfer",
+			"restart": "Restart",
+			"releaseConnector": "Release Connector",
+			"remoteStartNew": "Start Distribution",
+			"startDistribution": "Start Distribution",
+			"stopDistribution": "Stop Distribution",
+			"reserveConnector": "Reserve Connector",
+			"cancelReservation": "Cancel Reservation",
+			"clearCache": "Clear Cache",
+			"updateSoftware": "Update Software",
+			"getCompositeSchedule": "Get Composite Schedule",
+			"setCompositeSchedule": "Set Composite Schedule",
+			"clearChargingProfile": "Clear Charging Profile",
+			"getDiagnostics": "Get Diagnostics",
+			"setChargingProfile": "Set Charging Profile",
+			"closeSocket": "Close Socket",
+			"triggerMessage": "Send Trigger Message"
+		}
+	},
+	"boats": {
+		"title": "Boats",
+		"boats": "Boats",
+		"shipowners": "Shipowners"
+	},
+	"supervision": {
+		"title": "Supervision",
+		"apiKeys": "API Keys"
+	}
+}

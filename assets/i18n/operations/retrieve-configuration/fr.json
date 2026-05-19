@@ -1,0 +1,23 @@
+{
+	"title": {
+		"add": "Récupérer la configuration"
+	},
+	"subtitle": {
+		"add": "Sélectionnez les bornes et le type de récupération à effectuer"
+	},
+	"stations": "Sélectionnez les bornes",
+	"placeholder": "Sélectionnez les bornes",
+	"keysPlaceholder": "Sélectionnez une clé",
+	"keys": "Clé(s)",
+	"customKeyPlaceholder": "Sélectionner une clé personnalisée",
+	"customKey": "Nom de la clé personnalisée",
+	"submit": "Récupérer",
+	"results": "Résultats des configurations",
+	"loading": "Chargement...",
+	"terminalResponseSuccess": "Configuration récupérée avec succès",
+	"terminalResponseError": "Erreur lors de la récupération de la configuration",
+	"noTerminal": "Aucune borne sélectionnée",
+	"noKey": "Aucune clé sélectionnée",
+	"stationsRequired": "Veuillez sélectionner au moins une borne",
+	"keysRequired": "Veuillez sélectionner au moins une clé"
+}

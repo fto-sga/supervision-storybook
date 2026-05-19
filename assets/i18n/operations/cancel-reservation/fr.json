@@ -1,0 +1,13 @@
+{
+	"title": {
+		"add": "Annuler une réservation"
+	},
+	"subtitle": {
+		"add": "Annule une réservation en cours"
+	},
+	"reservations": "Réservations",
+	"reservationsPlaceholder": "Sélectionnez une ou plusieurs réservations",
+	"reservationsEmpty": "Aucune réservation trouvée",
+	"execute": "Exécuter",
+	"reservationsRequired": "Veuillez sélectionner au moins une réservation"
+}

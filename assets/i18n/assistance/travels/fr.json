@@ -1,0 +1,122 @@
+{
+  "title": "Liste des déplacements",
+  "create-btn": "Ajouter un déplacement",
+  "table": {
+    "id": "#",
+    "date": "Date de déplacement",
+    "createdAt": "Date de création",
+    "updatedAt": "Date de mise à jour",
+    "technician": "Technicien",
+    "details": "Détails",
+    "incidentCount": "Nombre d'incidents"
+  },
+  "actions": {
+    "edit": "Modifier",
+    "delete": "Supprimer",
+    "download": "Télécharger",
+    "viewIncident": "Voir les incidents",
+    "viewReports": "Voir les rapports"
+  },
+  "create-update": {
+    "title": {
+      "add": "Ajouter un déplacement",
+      "edit": "Modifier un déplacement"
+    },
+    "subtitle": {
+      "add": "Remplissez les informations ci-dessous pour créer un déplacement",
+      "edit": "Remplissez les informations ci-dessous pour modifier un déplacement"
+    },
+    "back": "Retour",
+    "form": {
+      "technician": {
+        "label": "Technicien",
+        "placeholder": "Sélectionner un technicien",
+        "emptyFilter": "Aucun résultat trouvé",
+        "emptyMessage": "Commencez à taper pour rechercher",
+        "filterPlaceholder": "Rechercher un technicien",
+        "required": "Le technicien est requis"
+      },
+      "date": {
+        "label": "Date de déplacement",
+        "required": "La date est requise"
+      },
+      "details": {
+        "label": "Détails"
+      },
+      "submit": "Exécuter"
+    },
+    "map": {
+      "show": "Afficher la carte",
+      "hide": "Masquer la carte"
+    },
+    "search": {
+      "global": "Recherche globale",
+      "simple": "Recherche"
+    },
+    "urgency": {
+      "notUrgent": "Non Urgent",
+      "urgent": "Urgent",
+      "veryUrgent": "Très Urgent",
+      "placeholder": "Sélectionnez l'urgence",
+      "all": "Toutes les urgences"
+    },
+    "status": {
+      "placeholder": "Sélectionner le statut de suivi",
+      "resolved": "Résolu",
+      "unresolved": "Non résolu",
+      "all": "Sélectionner le statut de suivi",
+      "INTERVENTION_A_PREVOIR": "Intervention à prévoir",
+      "A_SURVEILLER": "À surveiller",
+      "VERIFICATION_BE_DEMANDEE": "Vérification BE demandée",
+      "RESOLUTION_AUTOMATIQUE": "Résolution automatique",
+      "MAINTENEUR_A_PREVENIR": "Mainteneur à prévenir",
+      "MAINTENEUR_PREVENU": "Mainteneur prévenu",
+      "EN_ATTENTE_DEVIS_SIGNE": "En attente devis signé",
+      "EN_ATTENTE_PIECES": "En attente pièces",
+      "DEPLACEMENT_SGA_IMPOSSIBLE": "Déplacement SGA impossible",
+      "DEPLACEMENT_SGA_NON_POSSIBLE": "Déplacement SGA non possible"
+    },
+    "table": {
+      "todo": "À faire",
+      "urgency": "Urgence/Suivi de statut",
+      "date": "Date",
+      "terminal": "Borne",
+      "address": "Adresse",
+      "description": "Description",
+      "resolved": "Résolu",
+      "yes": "Oui",
+      "no": "Non",
+      "noIncidents": "Aucun incident disponible",
+      "terminalProblem": "Description du problème de la borne"
+    },
+    "incidents": "Incidents",
+    "exportModal": {
+      "header": "Export du rapport par station",
+      "headers": "Exports des rapports par stations",
+      "title": "Rapports pour le déplacement du",
+      "technician": "Technicien",
+      "chargingPool": "Station concernée",
+      "chargingPools": "Stations concernées",
+      "exportAll": "Tout exporter",
+      "export": "Exporter",
+      "name": "Nom",
+      "address": "Adresse",
+      "noIncidents": "Aucun incident de résolu sur cet intervention",
+      "close": "Fermer",
+      "noTravelData": "Données du déplacement introuvables."
+    },
+    "errors": {
+      "loadIncidents": "Impossible de charger les incidents",
+      "loadTravelDetails": "Impossible de charger les détails du déplacement",
+      "loadUsers": "Impossible de charger les utilisateurs",
+      "selectTechnicianAndDate": "Veuillez sélectionner un technicien et une date",
+      "error": "Erreur",
+      "success": "Succès",
+      "travelCreated": "Déplacement créé avec succès",
+      "travelUpdated": "Déplacement modifié avec succès",
+      "travelNotFound": "Déplacement introuvable.",
+      "createFailed": "Échec de la création du déplacement.",
+      "updateFailed": "Échec de la modification du déplacement."
+    }
+  }
+}

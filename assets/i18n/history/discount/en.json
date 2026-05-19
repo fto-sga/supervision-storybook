@@ -1,0 +1,12 @@
+{
+	"title": "Settlements History",
+	"table": {
+		"id": "#",
+		"collectionNum": "Settlement Number",
+		"total": "Amount",
+		"nbPayments": "Number of payments",
+		"sendTimestamp": "Settlement Date",
+		"merchantContract": "Merchant Contract",
+		"terminalName": "Terminal"
+	}
+}

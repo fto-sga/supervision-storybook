@@ -1,0 +1,23 @@
+{
+  "title": "Restart Terminal",
+  "instruction": "Please choose the type of restart to perform:",
+  "buttons": {
+    "soft": "Software Restart",
+    "hard": "Hardware Restart",
+    "cancel": "Cancel"
+  },
+  "messages": {
+    "success": {
+      "title": "Success",
+      "detail": "The restart request has been sent successfully."
+    },
+    "error": {
+      "title": "Error",
+      "detail": "An error occurred while requesting the restart."
+    },
+    "offline": {
+      "title": "Terminal offline",
+      "detail": "The terminal is offline. Unable to restart."
+    }
+  }
+}

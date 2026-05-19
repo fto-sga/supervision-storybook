@@ -1,0 +1,23 @@
+{
+	"title": {
+		"add": "Retrieve Configuration"
+	},
+	"subtitle": {
+		"add": "Select the stations and the type of retrieval to perform"
+	},
+	"stations": "Stations",
+	"placeholder": "Select Stations",
+	"keysPlaceholder": "Select a key",
+	"keys": "Key(s)",
+	"customKeyPlaceholder": "Select a custom key",
+	"customKey": "Custom key",
+	"submit": "Retrieve",
+	"results": "Results",
+	"loading": "Loading...",
+	"terminalResponseSuccess": "Configuration retrieved successfully",
+	"terminalResponseError": "Error while retrieving configuration",
+	"noTerminal": "No terminal selected",
+	"noKey": "No key selected",
+	"stationsRequired": "Please select at least one station",
+	"keysRequired": "Please select at least one key"
+}

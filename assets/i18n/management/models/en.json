@@ -1,0 +1,124 @@
+{
+	"title": "Models",
+	"create-btn": "Create a model",
+	"table": {
+		"id": "#",
+		"name": "Name",
+		"description": "Description",
+		"manufacturer": "Manufacturer",
+		"forBoats": "For boats",
+		"forCars": "For cars",
+		"hatchPresent": "Hatch present",
+		"isHaropa": "Is Haropa"
+	},
+	"actions": {
+		"edit": "Edit",
+		"delete": "Delete",
+		"delete_confirmation": "Are you sure you want to delete the model '{{name}}'?",
+		"delete_confirmation_header": "Delete Entity",
+		"delete_accept": "Delete",
+		"delete_reject": "Cancel"
+	},
+	"create-update": {
+		"title": {
+			"add": "Create Model",
+			"edit": "Edit Model"
+		},
+		"subtitle": {
+			"add": "Fill in the information below to create a model",
+			"edit": "Fill in the information below to edit a model"
+		},
+		"back": "Back",
+		"form": {
+			"basic": {
+				"title": "Information",
+				"name": {
+					"label": "Model Name",
+					"error": {
+						"minlength": "Name must contain at least 3 characters"
+					}
+				},
+				"manufacturer": {
+					"label": "Manufacturer",
+					"error": {
+						"minlength": "Manufacturer must contain at least 2 characters"
+					}
+				},
+				"description": {
+					"label": "Description",
+					"error": {
+						"required": "Description is required",
+						"minlength": "Description must contain at least 10 characters"
+					}
+				}
+			},
+			"features": {
+				"title": "Features",
+				"isHaropa": "Is HAROPA",
+				"hatchPresent": "Is lockable",
+				"forCars": "For cars",
+				"forBoats": "For boats",
+				"yes": "Yes",
+				"no": "No"
+			},
+			"chargingPoints": {
+				"title": "Charging Points",
+				"point": "Charging Point",
+				"addPoint": "Add charging point",
+				"removePoint": "Remove point",
+				"pointsCount": "charging points",
+				"pointCount": "charging point",
+				"connectors": {
+					"title": "Available Connectors",
+					"addConnector": "Add connector",
+					"connectorsCount": "connectors available",
+					"connectorCount": "connector available",
+					"removeConnector": "Remove connector",
+					"type": {
+						"label": "Connector Type",
+						"placeholder": "Select a type",
+						"error": {
+							"required": "Connector type is required"
+						}
+					},
+					"position": {
+						"label": "Position",
+						"placeholder": "Select a position",
+						"left": "Left",
+						"right": "Right",
+						"center": "Center"
+					}
+				}
+			},
+			"buttons": {
+				"cancel": "Cancel",
+				"save": "Save"
+			}
+		},
+		"errors": {
+			"error": "Error",
+			"success": "Success",
+			"modelCreated": "Model created successfully",
+			"modelUpdated": "Model updated successfully",
+			"modelDeleted": "Model deleted successfully",
+			"modelNotFound": "Model not found.",
+			"modelNotFoundWithName": "The model '{{name}}' was not found.",
+			"createFailed": "Failed to create model.",
+			"updateFailed": "Failed to update model.",
+			"deleteFailed": "Unable to delete the model",
+			"deleteFailedHeader": "Deletion not possible",
+			"loadConnectorTypes": "Unable to load connector types",
+			"forbidden": "You don't have the necessary permission.",
+			"forbiddenDelete": "You don't have permission to delete this model.",
+			"notFound": "The model was not found.",
+			"badRequest": "Invalid data.",
+			"serverError": "An internal error occurred.",
+			"deleteError": "An error occurred while deleting the model.",
+			"unexpectedError": "An unexpected error occurred."
+		}
+	},
+	"mobile": {
+		"name": "Name",
+		"description": "Description"
+	}
+}

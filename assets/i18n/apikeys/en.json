@@ -1,0 +1,32 @@
+{
+	"title": "API Keys List",
+	"filters": "Filters",
+	"global_search": "Global search",
+	"no_data": "No data available",
+	"table": {
+		"id": "#",
+		"apiKey": "API Key",
+		"owner": "Owner",
+		"ownerEmail": "Owner Email",
+		"enabled": "Enabled",
+		"expiresAt": "Expiration",
+		"createdAt": "Creation Date",
+		"updatedAt": "Last Modified"
+	},
+	"actions": {
+		"enableDisable": "Enable/Disable"
+	},
+	"mobile": {
+		"apiKey": "API Key",
+		"owner": "Owner",
+		"email": "Email",
+		"expiresAt": "Expires on",
+		"createdAt": "Created on",
+		"updatedAt": "Updated on",
+		"status": "Status",
+		"enabled": "Enabled",
+		"disabled": "Disabled",
+		"enable": "Enable",
+		"disable": "Disable"
+	}
+}

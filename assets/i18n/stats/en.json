@@ -1,0 +1,144 @@
+{
+  "period": {
+    "select": "Select a period",
+    "year": "Year",
+    "month": "Month",
+    "week": "Week",
+    "day": "Day"
+  },
+  "connectors": {
+    "status": {
+      "title": "Connector Status",
+      "available": "Available",
+      "occupied": "Occupied",
+      "error": "Error",
+      "unknown": "Unknown"
+    },
+    "sessionsByType": {
+      "title": "Sessions by Connector Type"
+    },
+    "mostUsed": {
+      "title": "Most Used Connectors",
+      "terminal": "Terminal",
+      "connectorNumber": "Connector #",
+      "type": "Type",
+      "transactions": "Transactions"
+    },
+    "mostConsumption": {
+      "title": "Connectors with Highest Consumption",
+      "terminal": "Terminal",
+      "connectorNumber": "Connector #",
+      "type": "Type",
+      "consumption": "Consumption (kWh)"
+    },
+    "leastUsed": {
+      "title": "Least Used Connectors",
+      "terminal": "Terminal",
+      "connectorNumber": "Connector #",
+      "type": "Type",
+      "transactions": "Transactions"
+    },
+    "other": "Other"
+  },
+  "tags": {
+    "mostUsed": {
+      "title": "Most Used Badges",
+      "name": "Badge Name",
+      "identifier": "Identifier",
+      "transactions": "Transactions"
+    },
+    "leastUsed": {
+      "title": "Least Used Badges",
+      "name": "Badge Name",
+      "identifier": "Identifier",
+      "transactions": "Transactions"
+    },
+    "typeDistribution": {
+      "title": "Badge Type Distribution"
+    }
+  },
+  "badge": {
+    "other": "Other"
+  },
+  "payments": {
+    "count": {
+      "title": "Number of Payments",
+      "label": "Number of Payments"
+    },
+    "total": {
+      "title": "Total Payment Amount",
+      "label": "Total Amount (€)"
+    },
+    "average": {
+      "title": "Average Payment Amount",
+      "label": "Average Amount (€)"
+    }
+  },
+  "lyra": {
+    "count": {
+      "title": "Number of Lyra Payments",
+      "label": "Number of Payments"
+    },
+    "total": {
+      "title": "Total Lyra Payment Amount",
+      "label": "Total Amount (€)"
+    },
+    "average": {
+      "title": "Average Lyra Payment Amount",
+      "label": "Average Amount (€)"
+    }
+  },
+  "transactions": {
+    "count": {
+      "title": "Number of Transactions",
+      "completed": "Completed Transactions",
+      "failed": "Failed Transactions",
+      "ongoing": "Ongoing Transactions",
+      "zeroValue": "Zero Value Transactions"
+    },
+    "energy": {
+      "title": "Total Energy Consumption",
+      "label": "Total Energy (kWh)"
+    },
+    "consumption": {
+      "title": "Average Energy Consumption",
+      "average": "Average Consumption (kWh)",
+      "averageWithZeros": "Average Consumption (with zeros) (kWh)"
+    }
+  },
+  "water": {
+    "count": {
+      "title": "Number of Water Transactions",
+      "completed": "Completed Water Transactions",
+      "ongoing": "Ongoing Water Transactions",
+      "zeroValue": "Zero Value Water Transactions"
+    },
+    "consumption": {
+      "title": "Average Water Consumption",
+      "average": "Average Water Consumption (L)",
+      "averageWithZeros": "Average Water Consumption (with zeros) (L)"
+    }
+  },
+  "dateFormat": {
+    "month": {
+      "jan": "Jan",
+      "feb": "Feb",
+      "mar": "Mar",
+      "apr": "Apr",
+      "may": "May",
+      "jun": "Jun",
+      "jul": "Jul",
+      "aug": "Aug",
+      "sep": "Sep",
+      "oct": "Oct",
+      "nov": "Nov",
+      "dec": "Dec"
+    },
+    "week": "Week {{week}}, {{year}}",
+    "day": "{{day}}/{{month}}"
+  },
+  "favorites": {
+    "noFavorites": "No favorites",
+    "markAsFavorites": "Mark charts as favorites to see them here."
+  }
+}

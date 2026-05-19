@@ -1,0 +1,161 @@
+{
+	"title": "Liste des incidents",
+	"create-btn": "Ajouter un incident",
+	"tasks-btn": "Gérer les tâches",
+	"table": {
+		"id": "#",
+		"status": "Statut",
+		"terminal": "Borne",
+		"description": "Description",
+		"emergencyFollowUp": "Urgence / Suivi",
+		"emergency": "Urgence",
+		"followUp": "Suivi de statut",
+		"solution": "Solution",
+		"reportedAt": "Signalé le",
+		"createdAt": "Date de création",
+		"updatedAt": "Date de mise à jour",
+		"nbCalls": "Nb. appels"
+	},
+	"actions": {
+		"edit": "Modifier",
+		"delete": "Supprimer",
+		"resolve": "Résoudre",
+		"delete_confirmation": "Êtes-vous sûr de vouloir supprimer l'incident #{{id}} ?",
+		"delete_confirmation_header": "Confirmation de suppression"
+	},
+	"create-update": {
+		"title": {
+			"add": "Déclaration d'un incident",
+			"edit": "Modification d'un incident"
+		},
+		"subtitle": {
+			"add": "Remplissez les informations ci-dessous pour créer un incident.",
+			"edit": "Remplissez les informations ci-dessous pour modifier un incident."
+		},
+		"back": "Retour",
+		"form": {
+			"terminal": {
+				"label": "Borne",
+				"placeholder": "Sélectionner une borne",
+				"error": "La borne est requise.",
+				"filterPlaceholder": "Rechercher une borne"
+			},
+			"declarationDate": {
+				"label": "Date et Heure de la déclaration",
+				"error": "La date et l'heure sont requises."
+			},
+			"urgency": {
+				"label": "Urgence",
+				"placeholder": "Sélectionner le niveau d'urgence",
+				"error": "Le niveau d'urgence est requis.",
+				"levels": {
+					"low": "Basse",
+					"medium": "Moyenne",
+					"high": "Haute"
+				}
+			},
+			"followUpStatus": {
+				"label": "Statut de suivi",
+				"placeholder": "Sélectionner le statut de suivi",
+				"error": "Le statut de suivi est requis."
+			},
+			"description": {
+				"label": "Description du problème",
+				"error": {
+					"required": "La description est requise.",
+					"minlength": "La description doit contenir au moins 10 caractères."
+				}
+			},
+			"isInternal": "Incident interne",
+			"isResolved": "Incident résolu",
+			"resolution": {
+				"title": "Détails de l'incident résolu",
+				"label": "Description de la résolution",
+				"placeholder": "Décrire comment l'incident a été résolu",
+				"error": {
+					"required": "La description de la résolution est requise.",
+					"minlength": "La description de la résolution doit contenir au moins 10 caractères."
+				}
+			},
+			"tasks": {
+				"title": "Tâches effectués pour résoudre l'incident",
+				"search": {
+					"add": "Ajouter une tâche",
+					"label": "Rechercher ou créer une tâche",
+					"placeholder": "Rechercher ou saisir une nouvelle tâche...",
+					"button": "Ajouter cette tâche",
+					"noMatch": "Aucune tâche prédéfinie ne correspond. Cliquez sur \"Ajouter cette tâche\" pour créer une nouvelle tâche.",
+					"noPredefined": "Aucune tâche prédéfinie disponible."
+				},
+				"selected": {
+					"title": "Tâches effectuées",
+					"deleteAll": "Tout supprimer",
+					"delete": "Supprimer",
+					"none": "Aucune tâche sélectionnée. Utilisez le champ de recherche ci-dessus pour ajouter des tâches."
+				}
+			},
+			"buttons": {
+				"create": "Créer l'incident",
+				"edit": "Modifier l'incident"
+			}
+		},
+		"errors": {
+			"loadTasks": "Impossible de charger les tâches prédéfinies.",
+			"loadTerminals": "Impossible de charger les bornes.",
+			"loadIncident": "Impossible de charger l'incident.",
+			"emptyTerminals": "La liste des terminaux est vide. Impossible de pré-remplir le formulaire.",
+			"loadError": "Une erreur est survenue lors du chargement de l'incident.",
+			"createError": "Impossible de créer l'incident",
+			"updateError": "Impossible de modifier l'incident",
+			"taskExists": "Tâche existante",
+			"taskExistsDetail": "Cette tâche existe déjà dans la liste.",
+			"success": "Succès",
+			"createSuccess": "Incident créé avec succès",
+			"updateSuccess": "Incident modifié avec succès"
+		}
+	},
+	"status": {
+		"resolved": "Résolu le ",
+		"unresolved": "Non résolu",
+		"movement": "Déplacement le {{date}}"
+	},
+	"mobile": {
+		"status": "Statut",
+		"resolved": "Résolu",
+		"unresolved": "Non résolu",
+		"terminal": "Borne",
+		"description": "Description",
+		"see_more": "Voir plus",
+		"see_less": "Voir moins",
+		"emergency": "Urgence",
+		"low": "Basse",
+		"medium": "Moyenne",
+		"high": "Haute",
+		"created_at": "Créé le",
+		"calls": "Appels"
+	},
+	"messages": {
+		"error": "Erreur",
+		"success": "Succès",
+		"internal_error": "Erreur interne",
+		"incident_not_found": "L'incident n'a pas été trouvé.",
+		"incident_not_found_with_id": "L'incident '{id}' n'a pas été trouvé.",
+		"no_permission_delete": "Vous n'avez pas la permission de supprimer cet incident.",
+		"no_permission_resolve": "Vous n'avez pas la permission de résoudre cet incident.",
+		"delete_error": "Une erreur s'est produite lors de la suppression de l'incident.",
+		"resolve_error": "Une erreur s'est produite lors de la résolution de l'incident.",
+		"delete_success": "Incident supprimé avec succès",
+		"resolve_success": "Incident résolu avec succès"
+	},
+	"followUpStatus": {
+		"INTERVENTION_A_PREVOIR": "Intervention à prévoir",
+		"A_SURVEILLER": "À surveiller",
+		"VERIFICATION_BE_DEMANDEE": "Vérification BE demandée",
+		"AUTO": "Résolution automatique",
+		"MAINTENEUR_A_PREVENIR": "Mainteneur à prévenir",
+		"MAINTENEUR_PREVENU": "Mainteneur prévenu",
+		"EN_ATTENTE_DEVIS_SIGNE": "En attente devis signé",
+		"EN_ATTENTE_PIECES": "En attente pièces",
+		"DEPLACEMENT_SGA_NON_POSSIBLE": "Déplacement SGA impossible"
+	}
+}

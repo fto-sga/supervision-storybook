@@ -1,0 +1,819 @@
+{
+	"title": "Liste des stations de recharge",
+	"create-station-btn": "Créer une station",
+
+	"create": {
+		"back": "Retour",
+		"title": {
+			"add": "Créer une station de recharge",
+			"edit": "Modifier une station de recharge"
+		},
+		"subtitle": {
+			"add": "Remplissez les informations pour créer une nouvelle station de recharge",
+			"edit": "Remplissez les informations pour modifier la station de recharge"
+		},
+		"errors": {
+			"nameRequired": "Le nom est requis",
+			"entityRequired": "L'entité est requise",
+			"addressRequired": "L'adresse est requise",
+			"cityRequired": "La ville est requise",
+			"pdlMaxLength": "Le PDL ne peut pas dépasser 14 caractères",
+			"maxIntensityMin": "L'intensité maximale doit être supérieure ou égale à 0"
+		},
+		"general": {
+			"title": "Informations générales",
+			"name": "Nom",
+			"deploymentStatus": "État du déploiement",
+			"deploymentStatusPlaceholder": "Sélectionner un état",
+			"entity": "Entité",
+			"entityPlaceholder": "Sélectionner une entité",
+			"entitySearch": "Rechercher une entité",
+			"yourEntity": "Votre entité",
+			"noPermissionSelect": "Vous n'avez pas la permission de sélectionner une entité. Votre entité sera utilisée.",
+			"description": "Description"
+		},
+		"location": {
+			"title": "Localisation",
+			"streetNumber": "Numéro de rue",
+			"address": "Adresse",
+			"coordinates": "Coordonnées GPS",
+			"latitude": "Latitude",
+			"longitude": "Longitude",
+			"selectOnMap": "Sélectionner sur la carte",
+			"citySearch": "Rechercher une ville",
+			"citySearchPlaceholder": "Recherchez par ville ou code postal"
+		},
+		"configuration": {
+			"title": "Configuration",
+			"chargeBalancing": "Répartition de charge",
+			"parkingType": "Type de parking",
+			"parkingTypePlaceholder": "Sélectionnez un type",
+			"implantation": "Type d'implantation",
+			"implantationPlaceholder": "Sélectionnez le type d'implantation",
+			"accessibility": "Accessibilité PMR",
+			"accessibilityTooltip": "PMR : Personne à Mobilité Réduite",
+			"accessibilityPlaceholder": "Sélectionnez le type d'accessibilité",
+			"restriction": "Restriction de gabarit",
+			"isChargingWhenClosed": "Charge lors de la fermeture"
+		},
+		"pricing": {
+			"title": "Tarification et horaires",
+			"pdl": "PDL",
+			"facilities": "Avantage(s)",
+			"facilitiesPlaceholder": "Sélectionnez les avantages",
+			"schedules": "Horaires",
+			"schedulesPlaceholder": "Sélectionnez un horaire",
+			"addSchedule": "Ajouter un nouvel horaire",
+			"priceCosts": "Prix coûtant",
+			"priceCostsPlaceholder": "Sélectionnez un tarif",
+			"noPricePermission": "Sélection de prix non disponible",
+			"noPricePermissionSelect": "Vous n'avez pas la permission de sélectionner un prix."
+		},
+		"ocpi": {
+			"title": "Configuration OCPI",
+			"cpo": "CPO",
+			"cpoPlaceholder": "Sélectionner un CPO",
+			"maxIntensity": "Intensité Max",
+			"noCpoPermission": "Sélection de CPO non disponible",
+			"noCpoPermissionSelect": "Vous n'avez pas la permission de sélectionner un CPO."
+		},
+		"buttons": {
+			"cancel": "Annuler",
+			"save": "Enregistrer"
+		},
+		"messages": {
+			"success": "La création de la borne de recharge a été effectuée avec succès",
+			"error": "La création de la borne de recharge a échoué",
+			"validationError": "Erreur de validation",
+			"checkFields": "Veuillez vérifier les champs du formulaire",
+			"serverError": "Erreur serveur",
+			"activateChargeBalancing" : "Assurez-vous d'avoir bien rempli TOUT les champs d'ampérage maximal et que vos bornes sont en ligne pour activer la répartition de charge.",
+			"successChargeBalancing": "La répartition de charge a été activée avec succès",
+			"errorChargeBalancing": "La répartition de charge n'a pas pu être activée"
+		},
+		"options": {
+			"deployment": {
+				"future": "En installation",
+				"inService": "En service",
+				"outOfService": "Hors service",
+				"deleted": "Supprimé"
+			},
+			"capabilities":{
+				"creditCardPayable": "Paiement par carte de crédit",
+				"pedTerminal": "Terminal de paiement",
+				"rfidReader": "Lecteur de badge RFID",
+				"chargingProfileCapable": "Compatible profil de charge",
+				"contactlessCardSupport": "Paiement sans contact",
+				"chipCardSupport": "Paiement par carte à puce",
+				"debitCardPayable": "Paiement par carte bancaire",
+				"startSessionConnectorRequired": "Branchement avant lancement de charge obligatoire",
+				"unlockCapable": "Contient des moteurs de verrouillage pouvant être dévérouillé"
+			},
+			"chargePointStatus": {
+				"available": "Disponible",
+				"charging": "En charge",
+				"faulted": "En défaut",
+				"maintenance": "En maintenance",
+				"unavailable": "Indisponible",
+				"unknown": "Inconnu"
+			},
+			"accessibility": {
+				"reservedForDisabled": "Réservé PMR",
+				"accessibleNotReserved": "Accessible mais non réservé PMR",
+				"notAccessible": "Non accessible",
+				"unknownAccessibility": "Accessibilité inconnue"
+			},
+			"parkingType": {
+				"onStreet": "Sur voirie",
+				"parkingGarage": "Parking couvert",
+				"undergroundGarage": "Parking souterrain",
+				"parkingLot": "Parking extérieur",
+				"unknown": "Inconnu"
+			},
+			"facilities": {
+				"hotel": "Hôtel",
+				"restaurant": "Restaurant",
+				"cafe": "Café",
+				"mall": "Galerie marchande",
+				"supermarket": "Supermarché",
+				"sport": "Salle de sport",
+				"recreationArea": "Zone de loisirs",
+				"nature": "Parc",
+				"museum": "Musée",
+				"bikeSharing": "Vélo en libre-service",
+				"busStop": "Arrêt de bus",
+				"taxiStand": "Taxi",
+				"tramStop": "Tram",
+				"metroStation": "Métro",
+				"trainStation": "Train",
+				"airport": "Aéroport",
+				"parkingLot": "Parking",
+				"carpoolParking": "Station de carpooling",
+				"fuelStation": "Station de décharge",
+				"wifi": "Wifi"
+			},
+			"implantation": {
+				"street": "Voirie",
+				"publicParking": "Parking Public",
+				"privateWithPublicAccess": "Parking privé avec accès public",
+				"privateForCustomers": "Parking privé réservé clients",
+				"dedicatedFastCharging": "Station dédiée recharge rapide"
+			},
+			"currentType": {
+				"ac1Phase": "Monophasé",
+				"ac2Phase": "Biphasé",
+				"ac2PhaseSplit": "Split Phase",
+				"ac3Phase": "Triphasé",
+				"dc": "Continue"
+			},
+			"format": {
+				"socket": "Prise",
+				"cable": "Câble attaché"
+			},
+			"position": {
+				"left": "Gauche",
+				"center": "Centre",
+				"right": "Droite"
+			}
+		}
+	},
+	"terminal-create": "Créer une borne",
+	"export": "Exporter",
+	"table": {
+		"name": "Nom",
+		"state": "État",
+		"address": "Adresse",
+		"entity": "Entité",
+		"status": "Statut",
+		"actions": "Actions",
+		"refresh": "Rafraîchir les données",
+		"refreshShortcut": "Raccourci:",
+		"refreshShortcutKey": "Ctrl droit",
+		"loadMore": "Charger plus",
+		"underTable": {
+			"status": "État",
+			"terminalName": "Numéro de série/Surnom",
+			"connectionStatus": "Connexion",
+			"actions": "Actions",
+			"terminalStatus": "Statut",
+			"version": "Version",
+			"future": "En installation",
+			"inService": "En service",
+			"deleted": "Supprimé",
+			"unknown": "Inconnu",
+			"noTerminal": "Aucune borne n'est affichée ?",
+			"addTerminal": "Click ici pour en ajouter une borne",
+			"noStationFound": "Aucune station de recharge trouvée",
+			"noStationFoundText": "Essayez de modifier vos filtres de recherche",
+			"lastDisconnected": "Déconnectée le {{date}} à {{time}}",
+			"neverConnected": "Jamais connectée",
+			"connected": "Connectée"
+		}
+	},
+	"actions": {
+		"locate": "Localiser",
+		"add": "Ajouter une borne",
+		"edit": "Éditer",
+		"delete": "Supprimer",
+		"details": "Voir les détails",
+		"transactions": "Voir les transactions",
+		"move": "Déplacer"
+	},
+	"createUpdate": {
+		"askLink": "Vous n'avez aucune borne, Cliquez ici pour en ajouter"
+	},
+	"map": {
+		"hideMap": "Masquer la carte",
+		"showMap": "Afficher la carte"
+	},
+	"filter": {
+		"search": {
+			"label": "Rechercher :",
+			"placeholder": "Rechercher par un nom, une adresse ou un nom d'entité"
+		},
+		"terminalConnection": {
+			"placeholder": "Connexion de la borne",
+			"allConnexion": "Toutes les connexions",
+			"connected": "Connecté",
+			"disconnected": "Déconnecté"
+		},
+		"deployed": {
+			"placeholder": "Statut de la station",
+			"allDeployed": "Tous les déploiements",
+			"future": "En installation",
+			"outOfService": "Hors service",
+			"inService": "En service",
+			"deleted": "Supprimé"
+		},
+		"terminalStatus": {
+			"placeholder": "Statut de la borne",
+			"allStatus": "Tous les statuts",
+			"delete": "Supprimé",
+			"inService": "En service",
+			"future": "En installation"
+		},
+		"connectorStatus": {
+			"placeholder": "Statut des prises",
+			"available": "Disponible",
+			"faulted": "En défaut",
+			"charging": "En charge",
+			"preparing": "En préparation",
+			"finishing": "Terminé",
+			"reserved": "Réservé",
+			"unavailable": "Indisponible",
+			"unknown": "Inconnu"
+		},
+		"entity": {
+			"placeholder": "Entités",
+			"allEntities": "Toutes les entités"
+		},
+		"moreFilters": "Plus de filtres",
+		"version": "Version",
+		"model": "Modèle",
+		"allModels": "Tous les modèles",
+		"faultedConnectors": "Bornes avec prises en erreur"
+	},
+	"legend": {
+		"availableCP": "PdC (Point de charge) disponible",
+		"unavailableCP": "PdC en charge",
+		"faultedCP": "PdC en erreur / indisponible",
+		"unknownCP": "PdC inconnu"
+	},
+	"confirmations": {
+		"deleteStation": {
+			"message": "Êtes-vous sûr de vouloir supprimer cette station de recharge ?",
+			"header": "Confirmation de suppression"
+		},
+		"deleteTerminal": {
+			"message": "Êtes-vous sûr de vouloir supprimer cette borne ?",
+			"header": "Confirmation de suppression",
+			"accept": "Supprimer",
+			"reject": "Annuler"
+		}
+	},
+	"messages": {
+		"success": "Succès",
+		"error": "Erreur",
+		"stationDeleted": "La station de recharge a bien été supprimée avec succès",
+		"stationDeleteError": "La station de recharge n'a pas pu être supprimée",
+		"terminalDeleted": "La borne a été supprimée avec succès",
+		"terminalDeleteError": "La borne n'a pas pu être supprimée"
+	},
+	"qrCode": {
+		"title": "Génération de QR Codes",
+		"terminal": "Borne(s)",
+		"selectTerminals": "Sélectionner une ou plusieurs bornes",
+		"ticketsUsed": "Nombre de tickets déjà utilisé",
+		"ticketsPlaceholder": "Nombre de tickets",
+		"cancel": "Annuler",
+		"create": "Créer le QR Code"
+	},
+	"terminal-details": {
+		"deleted-warning": "La borne a été supprimée. Vous ne pourrez faire aucune action de modification !",
+		"ground-resistance-warning": "Attention : La résistance de terre de cette borne dépasse 100 ohms. Vérifiez l'installation.",
+		"status": {
+			"connected": "Connecté",
+			"disconnected": "Déconnecté",
+			"public": "Public",
+			"gireve": "Gireve"
+		},
+		"details": {
+			"title": "Détails",
+			"name": "Nom",
+			"nickname": "Surnom",
+			"entity": "Entité",
+			"model": "Modèle",
+			"protocol": "Protocole",
+			"version": "Version",
+			"ground-resistance": "Terre (ohm)",
+			"max-intensity": "Intensité Max",
+			"intensity-error": "L'intensité doit être supérieure à 0",
+			"intensity-exceeded": "Un ou plusieurs points de charge ont une intensité supérieure à l'intensité maximale de la borne",
+			"sim": "SIM",
+			"sim-max-length": "Le SIM ne peut pas dépasser 22 caractères",
+			"tpe": "TPE",
+			"tpe-max-length": "Le TPE ne peut pas dépasser 12 caractères",
+			"ip": "IP",
+			"port": "Port",
+			"price-group": "Groupe de prix",
+			"price-group-placeholder": "Sélectionner un groupe de prix",
+			"no-price-group": "Aucun groupe de prix",
+			"unknown-price-group": "Groupe de prix inconnu",
+			"view-price-group": "Voir les détails du groupe de prix",
+			"parking-type": "Type de parking",
+			"parking-type-placeholder": "Sélectionner un type de parking",
+			"parking-type": {
+				"along_motorway": "Le long d'une autoroute",
+				"parking_garage": "Parking couvert",
+				"parking_lot": "Parking extérieur",
+				"on_driveway": "Sur allée",
+				"on_street": "Sur voirie",
+				"underground_garage": "Parking souterrain",
+				"unknown": "Inconnu"
+			},
+			"floor-level": "Étage"
+		},
+		"location": {
+			"title": "Localisation",
+			"address": "Adresse",
+			"coordinates": "Localisation",
+			"select-on-map": "Sélectionner sur la carte"
+		},
+		"technical": {
+			"title": "Informations techniques",
+			"ip": "IP",
+			"port": "Port",
+			"firmware-last-update": "Dernière mise à jour du firmware",
+			"charge-box-serial-number": "Numéro de série du boîtier",
+			"charge-point-model": "Modèle du point de charge",
+			"charge-point-serial-number": "Numéro de série du point de charge",
+			"charge-point-vendor": "Fabricant du point de charge",
+			"meter-serial-number": "Numéro de série du compteur",
+			"iccid": "ICCID",
+			"imsi": "IMSI"
+		},
+		"buttons": {
+			"cancel": "Annuler",
+			"save": "Enregistrer",
+			"refresh": "Rafraîchir"
+		},
+		"tabs": {
+			"summary": "Récapitulatif",
+			"configuration": "Configuration",
+			"statistics": "Statistiques",
+			"notifications": "Notifications",
+			"events": "Événements"
+		},
+		"notifications": {
+			"title": "Paramètres de notifications",
+			"description": "Voici les paramètres de notifications configurés pour cette borne.",
+			"no-settings": "Aucun paramètre de notification trouvé pour cette borne.",
+			"no-notifications": "Aucune notification trouvée pour cette borne.",
+			"info": "Ces paramètres sont en lecture seule. Pour les modifier, veuillez vous rendre dans votre profil.",
+			"history-title": "Historique des notifications",
+			"managed-globally": "Cette notification est gérée globalement dans votre profil.",
+			"retention_policy": "Les notifications sont automatiquement supprimées après 30 jours, sauf si elles sont archivées ou supprimées manuellement.",
+				"table": {
+					"type": "Type",
+					"receive": "Recevoir",
+					"email": "Email",
+					"supervision": "Supervision"
+				},
+				"types": {
+					"BOOT_NOTIFICATION": {
+						"title": "Connexion du terminal",
+						"description": "Notification lorsqu'un terminal se connecte au système"
+					},
+					"DOOR_OPENED": {
+						"title": "Porte ouverte",
+						"description": "Notification lorsqu'une porte de borne est ouverte avec succès"
+					},
+					"CHARGE_STARTED": {
+						"title": "Charge démarrée",
+						"description": "Notification lorsqu'une transaction démarre"
+					},
+					"CONNECTOR_ERROR_SUMMARY": {
+						"title": "Récapitulatif des connecteurs en erreur",
+						"description": "Notification quotidienne récapitulant les connecteurs en erreur"
+					},
+					"CONNECTOR_STATUS_CHANGED": {
+						"title": "Changement de statut de connecteur",
+						"description": "Notification lorsque le statut d'un connecteur change"
+					},
+					"CONNECTOR_RESERVATION_CANCELLED": {
+						"title": "Annulation de réservation de prise",
+						"description": "Notification lorsqu'une réservation de prise est annulée"
+					},
+					"CONNECTOR_RESERVED": {
+						"title": "Réservation de prise",
+						"description": "Notification lorsqu'une prise est réservée"
+					},
+					"TERMINAL_OFFLINE": {
+						"title": "Terminal hors ligne",
+						"description": "Notification lorsqu'une borne est hors ligne depuis au moins 4 heures"
+					}
+				},
+				"filters": {
+				"all": "Toutes",
+				"unread": "Non lues",
+				"read": "Lues",
+				"active": "Actives",
+				"archived": "Archivées"
+			},
+			"history": {
+				"table": {
+					"title": "Titre",
+					"content": "Contenu",
+					"type": "Type",
+					"status": "Statut",
+					"date": "Date",
+					"actions": "Actions"
+				},
+				"status": {
+					"read": "Lu",
+					"unread": "Non lu",
+					"archived": "Archivé"
+				},
+				"actions": {
+					"mark-read": "Marquer comme lu",
+					"archive": "Archiver",
+					"unarchive": "Désarchiver"
+				}
+			}
+		},
+		"charge-point": {
+			"title": "Point de charge",
+			"max-intensity": "Intensité Max du point",
+			"intensity-error": "L'intensité doit être supérieure à 0",
+			"intensity-exceeded": "L'intensité de ce point de charge dépasse l'intensité maximale de la borne",
+			"vip": "Priorité (VIP)",
+			"vip-label": "Point de charge prioritaire",
+			"vip-tooltip": "Ce point de charge est prioritaire sur la gestion de charge",
+			"yes": "Oui",
+			"no": "Non",
+			"connector-intensity-exceeded": "Un ou plusieurs connecteurs ont une intensité supérieure à l'intensité maximale du point de charge"
+		},
+		"connector": {
+			"title": "Connecteur",
+			"type": "Type",
+			"position": "Position",
+			"phases": "Type de Courant",
+			"max-voltage": "Tension Max",
+      "max-intensity": "Intensité Max",
+      "max-electric-power": "Puissance Max",
+			"intensity-error": "L'intensité doit être supérieure à 0",
+			"intensity-exceeded": "L'intensité ne peut pas dépasser {{max}} A (limite du point de charge)",
+			"format": "Format",
+			"format-socket": "Prise",
+			"format-cable": "Câble attaché"
+		},
+		"configuration": {
+			"select-menu": "Sélectionnez un menu pour afficher sa configuration",
+			"internal": "Configuration interne",
+			"search-placeholder": "Rechercher par nom de clé...",
+			"notifications": "Notifications",
+			"terminal-not-found": "Terminal introuvable. Il semble que la borne se soit déconnectée.",
+			"meter-values": "Sélectionner les valeurs de mesure",
+			"meter-value-options": {
+				"current-export": "Courant Exporté",
+				"current-import": "Courant Importé",
+				"current-offered": "Courant Offert",
+				"energy-active-export-register": "Registre d'Exportation d'Énergie Active",
+				"energy-active-import-register": "Registre d'Importation d'Énergie Active",
+				"energy-reactive-export-register": "Registre d'Exportation d'Énergie Réactive",
+				"energy-reactive-import-register": "Registre d'Importation d'Énergie Réactive",
+				"energy-active-export-interval": "Intervalle d'Exportation d'Énergie Active",
+				"energy-active-import-interval": "Intervalle d'Importation d'Énergie Active",
+				"energy-reactive-export-interval": "Intervalle d'Exportation d'Énergie Réactive",
+				"energy-reactive-import-interval": "Intervalle d'Importation d'Énergie Réactive",
+				"frequency": "Fréquence",
+				"power-active-export": "Puissance Active Exportée",
+				"power-active-import": "Puissance Active Importée",
+				"power-factor": "Facteur de Puissance",
+				"power-offered": "Puissance Offerte",
+				"power-reactive-export": "Puissance Réactive Exportée",
+				"power-reactive-import": "Puissance Réactive Importée",
+				"rpm": "RPM",
+				"soc": "État de Charge",
+				"temperature": "Température",
+				"voltage": "Tension"
+			},
+			"restart-terminal": "Redémarrer la borne",
+			"restart-confirm": {
+				"header": "Confirmation de redémarrage",
+				"message": "Êtes-vous sûr de vouloir redémarrer cette borne ? Cela interrompra toutes les sessions de charge en cours.",
+				"accept": "Redémarrer",
+				"reject": "Annuler"
+			}
+		},
+		"statistics": {
+			"sessions": "Sessions Démarrées",
+			"average-duration": "Temps de charge Moyen",
+			"total-revenue": "Recettes Totales",
+			"connector-usage": "Utilisation par connecteur",
+			"no-data": "Aucune donnée disponible",
+			"sessions-summary": "Récapitulatif des sessions"
+		},
+		"events": {
+			"title": "Événements de la borne",
+			"filter-by-type": "Filtrer par type",
+			"filter-by-type-search": "Rechercher un type...",
+			"filter-by-category": "Filtrer par catégorie",
+			"filter-by-category-search": "Rechercher une catégorie...",
+			"clear-filters": "Effacer les filtres",
+			"filters": "Filtres",
+			"close-filters": "Fermer les filtres",
+			"id": "ID",
+			"event-type": "Type d'événement",
+			"category": "Catégorie",
+			"event-data": "Données",
+			"event-information": "Liste des événements",
+			"created-at": "Date de création",
+			"no-events": "Aucun événement trouvé pour cette borne",
+			"last-reload": "Dernière actualisation",
+			"reload": "Actualiser les événements",
+			"auto-reload-on": "Actualisation auto. ACTIVÉE",
+			"auto-reload-off": "Actualisation auto. DÉSACTIVÉE",
+			"auto-reload-on-tooltip": "L'actualisation automatique est activée (toutes les 10s)",
+			"auto-reload-off-tooltip": "L'actualisation automatique est désactivée",
+			"categories": {
+				"SYSTEM": "Système",
+				"REMOTE_ACTION": "Action à distance",
+				"USAGE": "Utilisation"
+			},
+			"types": {
+				"BOOT_NOTIFICATION": "Notification de démarrage",
+				"CONNECTOR_STATUS_CHANGED": "Changement de statut du connecteur",
+				"TERMINAL_DISCONNECTED": "Borne déconnectée",
+				"DOOR_OPENED": "Porte ouverte",
+				"CHARGE_STARTED": "Charge démarrée",
+				"CHARGE_COMPLETED": "Charge terminée",
+				"BADGE_PASS_ERROR": "Erreur de badge",
+				"REMOTE_CHARGE_STARTED": "Charge démarrée à distance",
+				"REMOTE_CHARGE_COMPLETED": "Charge terminée à distance",
+				"SEND_LOCAL_LIST": "Envoi de liste locale",
+				"SEND_LOCAL_LIST_FAILED": "Échec de l'envoi de liste locale",
+				"REMOTE_CONNECTOR_AVAILABILITY_CHANGED": "Disponibilité du connecteur modifiée à distance",
+				"REMOTE_SOCKET_CLOSED": "Socket fermé à distance",
+				"REMOTE_RESET": "Réinitialisation à distance",
+				"DATA_TRANSFER": "Transfert de données",
+				"RESERVATION": "Réservation",
+				"REMOTE_CLEAR_CACHE": "Vidage du cache à distance",
+				"REMOTE_CANCEL_RESERVATION": "Annulation de réservation à distance",
+				"CHARGING_PROFILE_SET": "Profil de charge défini",
+				"CONNECTOR_UNLOCKED": "Connecteur déverrouillé",
+				"CONNECTOR_UNLOCK_FAILED": "Échec du déverrouillage du connecteur",
+				"CONNECTOR_UNLOCK_NOT_SUPPORTED": "Déverrouillage du connecteur non supporté",
+				"CONNECTOR_UNLOCK_UNKNOWN_STATUS": "Statut de déverrouillage du connecteur inconnu",
+				"CONNECTOR_UNLOCK_INVALID_RESPONSE": "Réponse invalide au déverrouillage du connecteur",
+				"CONNECTOR_UNLOCK_NO_RESPONSE": "Pas de réponse au déverrouillage du connecteur",
+				"OTHER": "Autre"
+			},
+			"status": {
+				"success": "Succès",
+				"rejected": "Rejeté",
+				"not_supported": "Non supporté",
+				"message_sent": "Message envoyé",
+				"accepted": "Accepté",
+				"refused": "Refusé",
+				"scheduled": "Planifié",
+				"unknown": "Inconnu",
+				"pending": "En attente",
+				"on_going_reservation": "Réservation en cours",
+				"ongoing_reservation": "Réservation en cours",
+				"not_implemented": "Non implémenté",
+				"no_response": "Pas de réponse"
+			},
+			"availability": {
+				"Operative": "Opérationnel",
+				"Inoperative": "Non opérationnel"
+			},
+			"labels": {
+				"data": "Données",
+				"data-hidden": "Données trop longues — cliquer pour afficher",
+				"status": "Statut",
+				"connector": "Connecteur",
+				"availability": "Disponibilité",
+				"date-time": "Date et heure",
+				"previous-connection-time": "Heure de connexion",
+				"firmware-version": "Version du firmware",
+				"opened-by": "Ouvert par",
+				"started-by": "Démarré par",
+				"closed-by": "Fermé par",
+				"cancelled-by": "Annulé par",
+				"requested-by": "Demandé par",
+				"sent-by": "Envoyé par",
+				"message-id": "ID du message",
+				"transaction": "Transaction",
+				"badge": "Badge",
+				"duration": "Durée",
+				"type": "Type",
+				"error": "Erreur",
+				"disconnection-time": "Date et heure de déconnexion",
+				"erroneous-transaction": "Transaction erronée"
+			},
+			"reset-type": {
+				"Soft": "Soft (Logiciel)",
+				"Hard": "Hard (Matériel)"
+			},
+			"charging-profile": {
+				"kind": {
+					"Absolute": "Absolu",
+					"Recurring": "Récurrent",
+					"Relative": "Relatif"
+				},
+				"purpose": {
+					"TxProfile": "Transaction",
+					"ChargePointMaxProfile": "Point de charge max",
+					"TxDefaultProfile": "Transaction par défaut"
+				},
+				"labels": {
+					"profile-type": "Type de profil",
+					"profile-purpose": "Objectif du profil",
+					"connector": "Connecteur",
+					"stack-level": "Niveau de pile",
+					"valid-from": "Valide à partir de",
+					"valid-to": "Valide jusqu'à",
+					"defined-by": "Défini par",
+					"terminal-id": "ID du terminal"
+				}
+			},
+			"click-to-see-data": "Voir les données",
+			"data-tooltip": "Données complètes"
+		}
+	},
+	"global-events": {
+		"title": "Événements",
+		"search-by-terminal": "Rechercher par nom de borne",
+		"event-information": "Liste des événements"
+	},
+	"update": {
+		"title": "Modification d'une pool de recharge",
+		"subtitle": "Modifiez les informations ci-dessous pour mettre à jour la pool",
+		"backButton": "Retour",
+		"loading": "Chargement...",
+		"errors": {
+			"nameRequired": "Le nom est requis",
+			"entityRequired": "L'entité est requise",
+			"addressRequired": "L'adresse est requise",
+			"cityRequired": "La ville est requise",
+			"pdlMaxLength": "Le PDL ne peut pas dépasser 14 caractères",
+			"maxIntensityMin": "L'intensité maximale doit être supérieure ou égale à 0",
+			"emi3Pattern": "Le format du code EMI3 est invalide",
+			"amperageMin": "L'ampérage doit être supérieur ou égal à 0",
+			"floorRequired": "L'étage est requis pour les parkings souterrains"
+		},
+		"general": {
+			"title": "Informations générales",
+			"name": "Nom",
+			"deploymentStatus": "État du déploiement",
+			"deploymentStatusPlaceholder": "Sélectionner un état",
+			"entity": "Entité",
+			"entityPlaceholder": "Sélectionner une entité",
+			"entitySearch": "Rechercher une entité",
+			"entityOfPool": "Entité de la station",
+			"noPermissionChange": "Vous n'avez pas la permission de modifier l'entité.",
+			"description": "Description"
+		},
+		"location": {
+			"title": "Localisation",
+			"streetNumber": "Numéro de rue",
+			"address": "Adresse",
+			"coordinates": "Coordonnées GPS",
+			"latitude": "Latitude",
+			"longitude": "Longitude",
+			"selectOnMap": "Sélectionner sur la carte",
+			"applyToAllTerminals": "Appliquer les coordonnées à toutes les bornes",
+			"citySearch": "Rechercher une ville",
+			"citySearchPlaceholder": "Recherchez par ville ou code postal",
+			"citySearchInfo": "Saisissez au moins 3 caractères pour lancer la recherche"
+		},
+		"gireve": {
+			"title": "Gireve",
+			"publish": "Publier sur Gireve",
+			"emi3": "Code EMI3",
+			"generateEmi3": "Générer les codes EMI3",
+			"emi3Format": "Format: XX*YYY*[P|S|E]0ZZZZZ (ex: FR*S27*P1SGA900044)"
+		},
+		"configuration": {
+			"title": "Configuration",
+			"parkingType": "Type de parking",
+			"parkingTypePlaceholder": "Sélectionnez un type",
+			"implantation": "Type d'implantation",
+			"implantationPlaceholder": "Sélectionnez le type d'implantation",
+			"accessibility": "Accessibilité PMR",
+			"accessibilityPlaceholder": "Sélectionnez le type d'accessibilité",
+			"restriction": "Restriction de gabarit",
+			"isChargingWhenClosed": "Charge lors de la fermeture",
+			"capabilitiesPlaceholder": "Sélectionnez les capacités",
+			"capabilities": "Capacités de la borne",
+			"chargeBalancing": "Activer la répartition de charge",
+			"defaultLimit": "Limite d'ampérage par défaut pour la répartition de charge"
+		},
+		"pricing": {
+			"title": "Tarification et horaires",
+			"pdl": "PDL",
+			"facilities": "Avantage(s)",
+			"facilitiesPlaceholder": "Sélectionnez les avantages",
+			"schedules": "Horaires",
+			"schedulesPlaceholder": "Sélectionnez un horaire",
+			"addSchedule": "Ajouter un nouvel horaire",
+			"priceCosts": "Prix coûtant",
+			"priceCostsPlaceholder": "Sélectionnez un tarif",
+			"priceGroup": "Tarification",
+			"priceGroupPlaceholder": "Sélectionnez une tarification",
+			"noPriceGroup": "Aucune tarification",
+			"noPrice": "Aucun prix",
+			"unknownPrice": "Prix inconnu",
+			"originalPrice": "Prix original",
+			"noPermissionChange": "Vous n'avez pas la permission de modifier le prix.",
+			"noSchedule": "Aucun horaire"
+		},
+		"ocpi": {
+			"title": "Configuration OCPI",
+			"cpo": "CPO",
+			"cpoPlaceholder": "Sélectionner un CPO",
+			"maxIntensity": "Intensité Max",
+			"noCpo": "Aucun CPO",
+			"unknownCpo": "CPO inconnu",
+			"noPermissionChange": "Vous n'avez pas la permission de modifier le CPO."
+		},
+		"terminals": {
+			"title": "Bornes de recharge",
+			"noTerminals": "Aucune borne associée à cette pool",
+			"infoText": "Les bornes associées à cette pool de recharge. Seuls les coordonnées GPS et le code EMI3 peuvent être modifiés.",
+			"coordinates": "Coordonnées GPS",
+			"emi3": "Code EMI3",
+			"emi3Format": "Format: XX*YYY*[P|S|E]0ZZZZZ (ex: FR*S27*P1SGA900044*01)",
+			"latitude": "Latitude",
+			"longitude": "Longitude",
+			"selectOnMap": "Sélectionner sur la carte",
+			"status-title": "Statut",
+			"statusPlaceholder": "Sélectionner un statut",
+			"status": {
+				"future": "En installation",
+				"inService": "En service",
+				"deleted": "Supprimé"
+			},
+			"floor": "Étage",
+			"chargePoints": "Points de charge",
+			"noChargePoints": "Aucun point de charge associé à cette borne",
+			"chargePoint": "Point",
+			"amperageMax": "Intensité Max",
+			"priceGroup": "Groupe de prix",
+			"priceGroupPlaceholder": "Sélectionnez un groupe de prix",
+			"connectors": "Connecteurs",
+			"noConnectors": "Aucun connecteur associé à ce point de charge",
+			"amperage": "Intensité Max",
+			"noPermissionChange": "Vous n'avez pas la permission de modifier cette borne.",
+			"noEmi3PermissionChange": "Vous n'avez pas la permission de modifier le code EMI3."
+		},
+		"buttons": {
+			"cancel": "Annuler",
+			"update": "Mettre à jour"
+		},
+		"messages": {
+			"loadError": "Impossible de charger les données de la pool de recharge",
+			"invalidId": "Identifiant de la pool de recharge invalide",
+			"updateSuccess": "La mise à jour de la pool de recharge a été effectuée avec succès",
+			"updateError": "La mise à jour de la pool de recharge a échoué",
+			"genericError": "Une erreur est survenue lors de la mise à jour",
+			"emi3Success": "Les codes EMI3 ont été générés correctement en tenant compte des index",
+			"emi3TooManyTerminals": "Attention : Plus de 9 bornes détectées. Seules les 9 premières auront un code EMI3 incrémenté (P1 à P9).",
+			"validationError": "Erreur de validation",
+			"checkFields": "Veuillez vérifier les champs du formulaire",
+			"coordinatesApplied": "Les coordonnées de la pool ont été appliquées à toutes les bornes",
+			"noValidCoordinates": "Aucune coordonnée valide trouvée pour la pool",
+			"error": "Erreur",
+			"serverError": "Erreur serveur",
+			"success": "Succès"
+		}
+	},
+	"addTerminal": {
+		"title": "Ajouter une/des bornes",
+		"description": "Assignez une ou plusieurs bornes à la station de recharge",
+		"placeholder": "Numéro de série",
+		"save": "Sauvegarder",
+		"search": "Rechercher"
+	}
+}

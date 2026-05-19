@@ -1,0 +1,304 @@
+{
+	"title": "Profil",
+	"subtitle": "Gérez votre nom, mot de passe et les paramètres de votre compte.",
+	"tabs": {
+		"account": "Mon compte",
+		"notifications": "Notifications"
+	},
+	"notifications": {
+		"email-disabled-warning": "Les emails ne peuvent pas être modifiés pour le moment. Cette option sera activée ultérieurement.",
+		"toast": {
+			"toggle-label": "Afficher les notifications en pop-up",
+			"toggle-description": "Active ou désactive l'affichage des toasts qui apparaissent brièvement en bas de l'écran pour vous informer d'un évènement. Désactivez cette option si vous trouvez ces messages trop intrusifs."
+		},
+		"title": "Paramètres de notifications",
+		"description": "Gérez la façon dont vous recevez les notifications du système.",
+		"loading": "Chargement des paramètres de notifications...",
+		"settings_title": "Paramètres de notifications",
+		"disable_all_button": "Désactiver toutes les notifications",
+		"managed-per-terminal": "Cette notification est gérée individuellement sur chaque borne.",
+		"terminal_only": "Configurable uniquement par borne",
+		"not_globally_enabled": "Cette option n'est pas disponible globalement. Vous devez l'activer directement sur la borne que vous souhaitez.",
+		"terminal_config": {
+			"title": "Configurations personnalisées par borne",
+			"info_message": "Seules les notifications activées sont visibles ici. Pour configurer toutes les notifications d'une borne, accédez à sa page de détails.",
+			"configure_all_button": "Configurer toutes les notifications",
+			"configure_button": "Voir la configuration complète",
+			"no_config": "Aucune configuration personnalisée détectée."
+		},
+		"view": {
+			"settings": "Paramétrage",
+			"history": "Historique"
+		},
+		"table": {
+			"type": "Type de notification",
+			"receive": "Recevoir",
+			"enabled": "Activé",
+			"email": "Email",
+			"supervision": "Supervision",
+			"push": "Push"
+		},
+		"save_button": "Enregistrer les paramètres",
+		"fetch_error": {
+			"title": "Erreur",
+			"message": "Impossible de charger les paramètres de notifications. Veuillez réessayer."
+		},
+		"save_success": {
+			"title": "Succès",
+			"message": "Paramètres de notifications enregistrés avec succès."
+		},
+		"save_error": {
+			"title": "Erreur",
+			"message": "Impossible d'enregistrer les paramètres de notifications. Veuillez réessayer."
+		},
+		"history": {
+			"loading": "Chargement des notifications...",
+			"no_notifications": "Aucune notification trouvée.",
+			"retention_policy": "Les notifications sont automatiquement supprimées après 30 jours, sauf si elles sont archivées ou supprimées manuellement.",
+			"refresh": "Rafraîchir",
+			"filters": {
+				"title": "Filtres",
+				"date_range": "Plage de dates",
+				"start_date": "Date de début",
+				"end_date": "Date de fin",
+				"type": "Type de notification",
+				"select_types": "Sélectionner des types",
+				"reset": "Réinitialiser",
+				"apply": "Appliquer"
+			},
+			"actions": {
+				"archive": "Archiver",
+				"unarchive": "Désarchiver",
+				"delete": "Supprimer",
+				"confirm_delete": "Êtes-vous sûr de vouloir supprimer cette notification ?",
+				"confirm_archive": "Êtes-vous sûr de vouloir archiver cette notification ?",
+				"confirm_unarchive": "Êtes-vous sûr de vouloir désarchiver cette notification ?",
+				"archive_success": "Notification archivée avec succès",
+				"unarchive_success": "Notification désarchivée avec succès",
+				"delete_success": "Notification supprimée avec succès",
+				"archive_error": "Erreur lors de l'archivage de la notification",
+				"unarchive_error": "Erreur lors du désarchivage de la notification",
+				"delete_error": "Erreur lors de la suppression de la notification"
+			},
+			"table": {
+				"title": "Titre",
+				"content": "Contenu",
+				"type": "Type",
+				"status": "Statut",
+				"date": "Date",
+				"actions": "Actions"
+			},
+			"status": {
+				"read": "Lu",
+				"unread": "Non lu",
+				"archived": "Archivée"
+			},
+			"messages": {
+				"archive_success": "Notification archivée avec succès",
+				"unarchive_success": "Notification désarchivée avec succès",
+				"delete_success": "Notification supprimée avec succès",
+				"archive_error": "Erreur lors de l'archivage de la notification",
+				"unarchive_error": "Erreur lors du désarchivage de la notification",
+				"delete_error": "Erreur lors de la suppression de la notification",
+				"mark_all_read_success": "Toutes les notifications ont été marquées comme lues avec succès",
+				"mark_all_read_error": "Erreur lors du marquage de toutes les notifications comme lues"
+			},
+			"delete_all_button": "Supprimer toutes les notifications",
+			"mark_all_read_button": "Tout marquer comme lu",
+			"dialog": {
+				"delete_all_title": "Supprimer toutes les notifications",
+				"delete_all_description": "Cette action supprimera toutes vos notifications. Cette opération est irréversible.",
+				"include_archived": "Inclure les notifications archivées",
+				"cancel": "Annuler",
+				"confirm": "Confirmer la suppression"
+			}
+		},
+		"history_fetch_error": {
+			"title": "Erreur",
+			"message": "Impossible de charger l'historique des notifications. Veuillez réessayer."
+		},
+		"json_dialog": {
+			"title": "Récapitulatif des connecteurs en erreur",
+			"close_button": "Fermer",
+			"view_button": "Voir les détails",
+			"terminals": "Bornes",
+			"connectors": "Connecteurs",
+			"errors": "Erreurs",
+			"connector_number": "Connecteur n°",
+			"connector": "Connecteur",
+			"status": "Statut",
+			"error_code": "Code d'erreur",
+			"error_info": "Informations d'erreur",
+			"show_raw_json": "Afficher le JSON brut",
+			"error_title": "Erreur",
+			"no_data": "Aucune donnée disponible pour cette notification.",
+			"parse_error": "Impossible d'analyser les données JSON."
+		},
+		"types": {
+			"BOOT_NOTIFICATION": {
+				"title": "Connexion du terminal",
+				"description": "Notification lorsqu'un terminal se connecte au système"
+			},
+			"DOOR_OPENED": {
+				"title": "Porte ouverte",
+				"description": "Notification lorsqu'une porte de borne est ouverte avec succès"
+			},
+			"CHARGE_STARTED": {
+				"title": "Charge démarrée",
+				"description": "Notification lorsqu'une transaction démarre"
+			},
+			"CONNECTOR_ERROR_SUMMARY": {
+				"title": "Récapitulatif des connecteurs en erreur",
+				"description": "Notification quotidienne récapitulant les connecteurs en erreur"
+			},
+			"CONNECTOR_STATUS_CHANGED": {
+				"title": "Changement de statut de connecteur",
+				"description": "Notification lorsque le statut d'un connecteur change"
+			},
+			"CONNECTOR_RESERVATION_CANCELLED": {
+				"title": "Annulation de réservation de prise",
+				"description": "Notification lorsqu'une réservation de prise est annulée"
+			},
+			"CONNECTOR_RESERVED": {
+				"title": "Réservation de prise",
+				"description": "Notification lorsqu'une prise est réservée"
+			},
+			"TERMINAL_OFFLINE": {
+				"title": "Terminal hors ligne",
+				"description": "Notification lorsqu'une borne est hors ligne depuis au moins 4 heures"
+			}
+		}
+	},
+	"personal_info": {
+		"title": "Mon compte",
+		"name": {
+			"label": "Nom",
+			"required": "Le nom est requis."
+		},
+		"email": {
+			"label": "Email",
+			"required": "L'email est requis.",
+			"invalid": "Veuillez entrer un email valide.",
+			"change_notice": "Un message de confirmation sera envoyé à votre ancienne adresse email. Si vous n'avez plus accès à cette boîte mail, veuillez contacter soit l'administrateur de comptes de votre organisation, soit le service SGA directement"
+		},
+		"current_password": {
+			"label": "Mot de passe actuel",
+			"placeholder": "Saisissez votre mot de passe actuel",
+			"required": "Le mot de passe actuel est requis pour modifier votre profil.",
+			"help": "Pour des raisons de sécurité, vous devez confirmer votre identité avant toute modification."
+		},
+		"save_button": "Enregistrer les modifications",
+		"cancel_button": "Annuler",
+		"email_verification": "Vérifiez votre email pour modifier votre compte"
+	},
+	"password": {
+		"title": "Changement de mot de passe",
+		"current": {
+			"label": "Mot de passe actuel",
+			"placeholder": "Mot de passe actuel",
+			"required": "Le mot de passe actuel est requis."
+		},
+		"new": {
+			"label": "Nouveau mot de passe",
+			"placeholder": "Nouveau mot de passe",
+			"required": "Le nouveau mot de passe est requis.",
+			"min_length": "Le mot de passe doit contenir au moins 12 caractères."
+		},
+		"confirm": {
+			"label": "Confirmer le nouveau mot de passe",
+			"placeholder": "Confirmer le mot de passe",
+			"required": "Veuillez confirmer votre nouveau mot de passe.",
+			"mismatch": "Les mots de passe ne correspondent pas."
+		},
+		"update_button": "Modifier le mot de passe"
+	},
+	"entity": {
+		"title": "Mon entité",
+		"name": "Entité"
+	},
+	"permissions": {
+		"title": "Mes permissions"
+	},
+	"tickets": {
+		"title": "Tickets de support",
+		"unread_count": "{{count}} tickets non lus",
+		"unread_count_singular": "1 ticket non lu",
+		"view_tickets": "Voir mes tickets"
+	},
+	"devices": {
+		"title": "Appareils identifés (MAX 5)",
+		"unknown_device": "Matériel inconnu",
+		"smartphone": "Smartphone",
+		"pc": "PC",
+		"unknown_system": "Système inconnu",
+		"block_button": "Bloquer",
+		"unblock_button": "Débloquer",
+		"disconnect_button": "Déconnecter",
+		"status": {
+			"blocked": "Bloqué",
+			"current": "Session en cours",
+			"active": "Actif"
+		},
+		"last_login": "Dernière connexion :",
+		"browser": "Navigateur :",
+		"filter_placeholder": "Filtrer par statut",
+		"sort_button": "Trier par date",
+		"sort_newest_first": "Plus récentes en premier",
+		"sort_oldest_first": "Plus anciennes en premier",
+		"search_placeholder": "Rechercher par appareil, navigateur, OS ou IP...",
+		"disconnect_all_button": "Déconnecter tous les autres",
+		"disconnect_dialog": {
+			"title": "Confirmation de déconnexion",
+			"message": "Voulez-vous déconnecter cet appareil ?",
+			"cancel_button": "Annuler",
+			"confirm_button": "Confirmer"
+		},
+		"disconnect_all_dialog": {
+			"title": "Déconnecter tous les autres appareils",
+			"message": "Cette action déconnectera {{count}} appareil(s). Êtes-vous sûr ?",
+			"cancel_button": "Annuler",
+			"confirm_button": "Confirmer"
+		},
+		"details_dialog": {
+			"title": "Détails de la session",
+			"device_info": "Informations de l'appareil",
+			"device": "Appareil",
+			"os": "Système d'exploitation",
+			"browser": "Navigateur",
+			"ip": "Adresse IP",
+			"connection_info": "Informations de connexion",
+			"last_login": "Dernière connexion",
+			"status": "Statut",
+			"blocked_at": "Bloqué le",
+			"close_button": "Fermer"
+		}
+	},
+	"session": {
+		"title": "Session"
+	},
+	"account_deletion": {
+		"title": "Suppression du compte",
+		"warning_title": "⚠️ Attention : Cette action est irréversible",
+		"warning_1": "Cette action est irréversible",
+		"warning_2": "Toutes vos données seront définitivement supprimées",
+		"warning_3": "Vos sessions actives seront immédiatement fermées",
+		"warning_4": "Vous ne pourrez pas récupérer votre compte",
+		"logout_button": "Déconnexion",
+		"delete_button": "Supprimer définitivement mon compte",
+		"dialog": {
+			"title": "Confirmation de suppression du compte",
+			"password": {
+				"label": "Mot de passe",
+				"required": "Veuillez entrer votre mot de passe"
+			},
+			"confirm_password": {
+				"label": "Confirmer le mot de passe",
+				"required": "Veuillez confirmer votre mot de passe"
+			},
+			"confirm_checkbox": "Je comprends que cette action est irréversible et que toutes mes données seront définitivement supprimées",
+			"confirm_checkbox_required": "Vous devez confirmer que vous comprenez les conséquences",
+			"cancel_button": "Annuler",
+			"delete_button": "Confirmer la suppression"
+		}
+	}
+}

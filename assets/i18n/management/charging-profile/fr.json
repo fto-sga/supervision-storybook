@@ -1,0 +1,101 @@
+{
+	"title": "Profils de charge",
+	"create-btn": "Créer un profil de charge",
+	"filters": "Filtres",
+	"global_search": "Recherche globale",
+	"name": "Nom",
+	"no_data": "Aucune donnée disponible",
+	"table": {
+		"id": "#",
+		"stack_level": "Indice d'importance",
+		"charging_profile_purpose": "Objectif du profil de charge",
+		"charging_profile_kind": "Type de profil de charge",
+		"name": "Nom du profil de charge",
+		"created_at": "Date de création",
+		"valid_from": "Valide à partir de",
+		"valid_to": "Valide jusqu'à"
+	},
+	"actions": {
+		"edit": "Modifier",
+		"delete": "Supprimer",
+		"details": "Détails",
+		"download": "Télécharger"
+	},
+	"mobile": {
+		"name": "Nom",
+		"stack_level": "Niveau de pile",
+		"purpose": "Objectif",
+		"kind": "Type",
+		"created_at": "Créé le",
+		"valid_from": "Valide du",
+		"valid_to": "Valide jusqu'au"
+	},
+	"create-update": {
+		"title": {
+			"add": "Création d'un profil de charge",
+			"edit": "Modification d'un profil de charge"
+		},
+		"subtitle": {
+			"add": "Remplissez les informations ci-dessous pour créer un profil de charge",
+			"edit": "Remplissez les informations ci-dessous pour modifier un profil de charge"
+		},
+		"back": "Retour",
+		"form": {
+			"information": "Informations",
+			"name": "Nom du profil",
+			"stackLevel": "Indice d'importance",
+			"validFrom": "Valide à partir du",
+			"validTo": "Valide jusqu'au",
+			"selectDate": "Sélectionner une date",
+			"chargingProfilePurpose": "Objectif du profil de charge",
+			"selectPurpose": "Sélectionner un objectif",
+			"chargingProfileKind": "Type du profil de charge",
+			"selectKind": "Sélectionner un type",
+			"recurrencyKind": "Récurrence",
+			"selectRecurrency": "Sélectionner une récurrence",
+			"chargingPeriods": "Périodes de charge",
+			"period": "Période",
+			"startSchedule": "Début de la période",
+			"duration": "Durée de la période",
+			"chargingRateUnit": "Unité de taux de charge",
+			"selectUnit": "Sélectionner une unité",
+			"minChargingRate": "Taux de charge minimum",
+			"periodDetails": "Détail de la période",
+			"startPeriod": "Début de la période",
+			"limit": "Limite de puissance",
+			"numberPhases": "Nombre de phases",
+			"addPeriod": "Ajouter une période",
+			"removePeriod": "Supprimer la période",
+			"buttons": {
+				"create": "Créer le profil de charge",
+				"edit": "Modifier le profil de charge"
+			}
+		},
+		"recurrencyKind": {
+			"daily": "Journalier",
+			"weekly": "Hebdomadaire"
+		},
+		"chargingProfilePurpose": {
+			"txProfile": "Pour une transaction",
+			"chargePointMaxProfile": "Pour définir l'ampérage maximum d'un point de charge",
+			"txDefaultProfile": "Profil par défaut"
+		},
+		"chargingProfileKind": {
+			"absolute": "Pour un point fixe dans temps, définis par dans le calendrier du profil de charge",
+			"recurring": "S'applique de façon périodique en fonction des périodes du calendrier",
+			"relative": "S'applique spécifiquement à un évènement, déterminé par le point de charge (ex: début de charge)"
+		},
+		"errors": {
+			"error": "Erreur",
+			"success": "Succès",
+			"profileCreated": "Profil créé avec succès",
+			"profileUpdated": "Profil modifié avec succès",
+			"formError": "Une erreur s'est produite lors de la soumission du formulaire.",
+			"forbidden": "Vous n'avez pas la permission nécessaire.",
+			"notFound": "Le profil n'a pas été trouvé.",
+			"badRequest": "Données invalides.",
+			"serverError": "Une erreur interne s'est produite.",
+			"unexpectedError": "Une erreur inattendue s'est produite."
+		}
+	}
+}

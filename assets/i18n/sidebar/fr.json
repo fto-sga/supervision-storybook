@@ -1,0 +1,83 @@
+{
+	"navigation": {
+		"title": "Navigation",
+		"stations": "Stations de recharge",
+		"statistics": "Statistiques",
+		"stats": {
+			"favorites": "Favoris",
+			"connectors": "Connecteurs",
+			"badges": "Badges",
+			"cb": "Paiements CB",
+			"transactions": "Transactions",
+			"lyra": "Paiements Lyra",
+			"admin": "Administration ES"
+		},
+		"history": {
+			"title": "Historique",
+			"transaction": "Transactions",
+			"discount": "Telecollecte",
+			"cbPayment": "Paiement CB",
+			"paypalPayment": "Paiement Paypal",
+			"lyraPayment": "Paiement Lyra",
+			"rapprochement": "Rapprochement bancaire"
+		},
+		"tags": "Badges",
+		"suctionVehicles": "Véhicules Ventouses",
+		"tickets": "Tickets"
+	},
+	"ocpi": {
+		"title": "OCPI",
+		"credentials": "Credentials"
+	},
+	"administration": {
+		"title": "Administration",
+		"users": "Utilisateur",
+		"management": {
+			"title": "Gestion",
+			"models": "Modèles",
+			"tariffs": "Tarifications",
+			"entities": "Entités",
+			"cpo": "CPO",
+			"reservations": "Reservations",
+			"chargingProfiles": "Profils de charge"
+		},
+		"assistance": {
+			"title": "Assistance",
+			"travels": "Déplacements",
+			"incidents": "Incidents"
+		},
+		"operations": {
+			"title": "Opérations à distance",
+			"changeAvailability": "Modifier la disponibilité",
+			"modifyConfiguration": "Modifier la configuration",
+			"retrieveConfiguration": "Récupérer la configuration",
+			"sendPermissions": "Envoyer les autorisations",
+			"dataTransfer": "Data Transfer",
+			"restart": "Redémarrage",
+			"releaseConnector": "Libérer un connecteur",
+			"remoteStartNew": "Démarrer une distribution",
+			"startDistribution": "Démarrer une distribution",
+			"stopDistribution": "Arrêter une distribution",
+			"reserveConnector": "Reserver un connecteur",
+			"cancelReservation": "Annuler une réservation",
+			"clearCache": "Nettoyer le cache",
+			"updateSoftware": "Mettre à jour du logiciel",
+			"getCompositeSchedule": "Obtenir un horaire composite",
+			"setCompositeSchedule": "Configurer un horaire composite",
+			"clearChargingProfile": "Effacer le profil de charge",
+			"getDiagnostics": "Obtenir des diagnostics",
+			"setChargingProfile": "Configurer un profil de charge",
+			"closeSocket": "Fermer le socket",
+			"triggerMessage": "Envoyer un message de déclenchement"
+		}
+	},
+	"boats": {
+		"title": "Bateaux",
+		"boats": "Bateaux",
+		"shipowners": "Armateurs"
+	},
+	"supervision": {
+		"title": "Supervision",
+		"apiKeys": "API Keys"
+	}
+}

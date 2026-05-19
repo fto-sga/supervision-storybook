@@ -1,0 +1,23 @@
+{
+  "startCharge": "Start a charge",
+  "stopCharge": "Stop a charge",
+  "changeState": "Change state",
+  "adjustCharge": "Adjust charge",
+  "openTrap": "Open trap",
+  "noAction": "No action available",
+  "missingAmperageConfig": "Missing amperage configuration. Please configure the terminal's amperage.",
+  "errorCodes": {
+    "OtherError": "An error has occurred",
+    "NoError": "No error",
+    "ConnectorLockFailure": "The connector cannot be locked or unlocked",
+    "EVCommunicationError": "Communication error with the vehicle",
+    "GroundFailure": "The ground fault circuit interrupter has been activated",
+    "HighTemperature": "The temperature in the charging station is too high",
+    "InternalError": "Error in internal hardware or software component",
+    "OverCurrentFailure": "Overcurrent protection device has tripped",
+    "OverVoltage": "The voltage has risen above an acceptable level",
+    "UnderVoltage": "The voltage has dropped below an acceptable level",
+    "PowerMeterFailure": "Error reading from energy meter",
+    "WeakSignal": "Station reports a weak signal (WLAN, LAN, etc.)"
+  }
+}

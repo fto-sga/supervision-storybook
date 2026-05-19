@@ -1,0 +1,84 @@
+{
+  "title": "Boats List",
+  "create-btn": "Add a boat",
+  "table": {
+    "id": "#",
+    "name": "Name",
+    "eni": "ENI",
+    "email": "Email",
+    "phone": "Phone",
+    "pathToCertificat": "Certificate Path",
+    "pathToTva": "VAT Path",
+    "certificat": "Certificate",
+    "tva": "Proof of VAT exemption",
+    "clientName": "Client",
+    "badgeValue": "Password",
+    "createTimeStamp": "Creation Date",
+    "deleteTimestamp": "Deletion Date",
+    "transactionCount": "Transaction Count"
+  },
+  "actions": {
+    "viewTransactions": "View transactions",
+    "edit": "Edit",
+    "delete": "Delete",
+    "viewCertificateMobile": "Certi.",
+    "viewTvaMobile": "VAT"
+  },
+  "mobile": {
+    "id": "ID",
+    "eni": "ENI",
+    "email": "Email",
+    "phone": "Phone",
+    "client": "Client",
+    "creation_date": "Creation Date"
+  },
+  "create-update": {
+    "back": "Back",
+    "title": {
+      "add": "Add a boat",
+      "edit": "Edit a boat"
+    },
+    "subtitle": {
+      "add": "Fill in the fields below to create a new boat",
+      "edit": "Fill in the fields below to edit the boat"
+    },
+    "name-required": "The boat name is required",
+    "eni-required": "The ENI is required",
+    "email-required": "The billing email is required",
+    "phone-required": "The phone is required",
+    "client-required": "The client is required",
+    "optional": "Optional",
+    "name": "Boat Name",
+    "eni": "ENI",
+    "email": "Billing Email",
+    "phone": "Phone",
+    "client": "Client",
+    "select-client": "Select a client",
+    "certificate": "Certificate",
+    "choose-file": "Choose a file",
+    "tva": "VAT (optional)",
+    "create-button": "Create the boat",
+    "update-button": "Update the boat"
+  },
+  "document-modal": {
+    "error": "Unable to load document",
+    "download": "Download",
+    "close": "Close",
+    "view": "View"
+  },
+  "messages": {
+    "success": {
+      "title": "Success",
+      "create": "Ship created successfully",
+      "update": "Ship updated successfully"
+    },
+    "error": {
+      "title": "Error",
+      "clients-load": "An error occurred while loading clients",
+      "ship-load": "An error occurred while loading the ship",
+      "create": "An error occurred while creating the ship",
+      "update": "An error occurred while updating the ship",
+      "eni-conflict": "A ship with this ENI already exists"
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+	"title": "Liste des CPO",
+	"create-btn": "Ajouter un CPO",
+	"table": {
+		"id": "#",
+		"name": "Nom",
+		"emi3": "EMI3",
+		"sendHeartbeat": "Envoi Heartbeat"
+	},
+	"actions": {
+		"edit": "Editer",
+		"delete": "Supprimer"
+	},
+	"delete-confirmation": {
+		"message": "Êtes-vous sûr de vouloir supprimer le CPO: {{name}}",
+		"accept": "Oui",
+		"reject": "Non"
+	},
+	"notifications": {
+		"delete-error-summary": "Impossible de supprimer",
+		"delete-error-detail": "Impossible de supprimer le CPO {{name}}"
+	},
+	"create-edit": {
+		"title": {
+			"add": "Création d'un CPO",
+			"edit": "Modifier le CPO"
+		},
+		"subtitle": {
+			"add": "Entrez les informations du CPO",
+			"edit": "Modifier les informations du CPO"
+		},
+		"back": "Retour",
+		"form": {
+			"name": {
+				"label": "Nom",
+				"placeholder": "Entrez le nom du CPO",
+				"placeholder-edit": "Modifier le nom du CPO",
+				"minLength": "Le nom doit contenir au moins 5 caractères",
+				"required": "Le nom est requis"
+			},
+			"emi3": {
+				"label": "EMI3",
+				"placeholder": "EMI3",
+				"help": "L'emi3 est constitué: (Anagramme du pays)*(Trois lettres)",
+				"length": "L'emi3 doit être composé de 6 caractères",
+				"required": "L'emi3 est requis"
+			},
+			"sendHeartbeat": {
+				"label": "Envoi Heartbeat"
+			},
+			"submit": {
+				"label": "Créer le CPO",
+				"label-edit": "Mettre à jour le CPO"
+			}
+		}
+	},
+	"mobile": {
+		"name": "Nom",
+		"emi3": "EMI3",
+		"heartbeat": "Heartbeat",
+		"active": "Actif",
+		"inactive": "Inactif"
+	}
+}

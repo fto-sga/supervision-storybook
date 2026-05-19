@@ -1,0 +1,64 @@
+{
+	"title": "CPO List",
+	"create-btn": "Add a CPO",
+	"table": {
+		"id": "#",
+		"name": "Name",
+		"emi3": "EMI3",
+		"sendHeartbeat": "Send Heartbeat"
+	},
+	"actions": {
+		"edit": "Edit",
+		"delete": "Delete"
+	},
+	"delete-confirmation": {
+		"message": "Are you sure you want to delete the CPO: {{name}}",
+		"accept": "Yes",
+		"reject": "No"
+	},
+	"notifications": {
+		"delete-error-summary": "Unable to delete",
+		"delete-error-detail": "Unable to delete CPO {{name}}"
+	},
+	"create-edit": {
+		"title": {
+			"add": "Create a CPO",
+			"edit": "Edit CPO"
+		},
+		"subtitle": {
+			"add": "Enter the CPO information",
+			"edit": "Edit the CPO information"
+		},
+		"back": "Back",
+		"form": {
+			"name": {
+				"label": "Name",
+				"placeholder": "Enter the CPO name",
+				"placeholder-edit": "Edit CPO Name",
+				"minLength": "Name must be at least 5 characters long",
+				"required": "Name is required"
+			},
+			"emi3": {
+				"label": "EMI3",
+				"placeholder": "EMI3",
+				"help": "The EMI3 consists of: (Country anagram)*(Three letters)",
+				"length": "EMI3 must contain exactly 6 characters",
+				"required": "EMI3 is required"
+			},
+			"sendHeartbeat": {
+				"label": "Send Heartbeat"
+			},
+			"submit": {
+				"label": "Create CPO",
+				"label-edit": "Update CPO"
+			}
+		}
+	},
+	"mobile": {
+		"name": "Name",
+		"emi3": "EMI3",
+		"heartbeat": "Heartbeat",
+		"active": "Active",
+		"inactive": "Inactive"
+	}
+}

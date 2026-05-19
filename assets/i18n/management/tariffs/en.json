@@ -1,0 +1,169 @@
+{
+	"title": "Price List",
+	"create-btn": "Add Price",
+	"table": {
+		"id": "#",
+		"title": "Title",
+		"ocpiTariffId": "OCPI Tariff ID",
+		"nbTerminals": "No. Terminals"
+	},
+	"actions": {
+		"details": "Details",
+		"edit": "Edit",
+		"delete": "Delete"
+	},
+	"delete-confirmation": {
+		"message": "Are you sure you want to delete the price group '{{title}}' ?",
+		"header": "Delete Price Group",
+		"accept": "Delete",
+		"reject": "Cancel"
+	},
+	"notifications": {
+		"success": "Success",
+		"error": "Error",
+		"delete-success": "Price group successfully deleted",
+		"delete-error": "Unable to delete price group",
+		"delete-not-found": "Unable to delete price group. This price group does not exist or no longer exists."
+	},
+	"create-update": {
+		"title": {
+			"add": "Create Tariff",
+			"edit": "Edit Tariff"
+		},
+		"subtitle": {
+			"add": "Fill in the information below to create a tariff",
+			"edit": "Fill in the information below to edit a tariff"
+		},
+		"back": "Back",
+		"steps": {
+			"general": "General Information",
+			"configuration": "Tariff Configuration",
+			"summary": "Summary"
+		},
+		"form": {
+			"title": {
+				"label": "Tariff Title",
+				"placeholder": "Enter the tariff title",
+				"required": "The tariff title is required"
+			},
+			"expired": "Expired",
+			"current": "Current Price",
+			"future": "Future Price",
+			"ocpiTariffId": {
+				"label": "OCPI Tariff ID",
+				"description": "Tariff identifier for OCPI interoperability (optional)",
+				"placeholder": "Enter the ocpi tariff id"
+			},
+			"addRow": "Add Tariff Line",
+			"tariffNumber": "Price #",
+			"type": "Type",
+			"typePlaceholder": "Select the tariff type",
+			"connectorNumber": "Connector No.",
+			"amount": "Amount HT",
+			"tva": "VAT (%)",
+			"quantity": {
+				"default": "Quantity (Wh)",
+				"session": "Quantity (connection)",
+				"minute": "Quantity (min)",
+				"conso": "Quantity (Wh)"
+			},
+			"quantitySuffix": {
+				"default": " Wh",
+				"session": " connection",
+				"minute": " min",
+				"conso": " Wh"
+			},
+			"validityPeriod": "Validity Period",
+			"startDate": "Start",
+			"endDate": "End (optional)",
+			"endDateDescription": "If the end date is not specified, the tariff will be valid indefinitely",
+			"minQuantity": "Min Quantity",
+			"maxQuantity": "Max Quantity",
+      "startHour": "Between...",
+      "endHour": "And...",
+      "hour": " hour",
+			"submit": {
+				"create": "Create Tariff",
+				"edit": "Update Tariff"
+			}
+		},
+		"errors": {
+			"notFound": "Not Found",
+			"tariffNotFound": "The tariff with the specified ID cannot be found.",
+			"error": "Error",
+			"loadError": "An error occurred while retrieving tariff details.",
+			"success": "Success",
+			"createSuccess": "Tariff details have been saved successfully.",
+			"updateSuccess": "Tariff details have been updated successfully.",
+			"saveError": "An error occurred while saving tariff details."
+		}
+	},
+	"mobile": {
+		"title": "Title",
+		"nbTerminals": "No. Terminals"
+	},
+	"details": {
+		"title": "Tariff Details",
+		"back": "Back to List",
+		"basicInfo": "Basic Information",
+		"id": "ID",
+		"ocpiTariffId": "OCPI Tariff ID",
+		"nbTerminals": "No. Terminals",
+		"priceDetails": "Price Details",
+		"noPriceDetails": "No price details available",
+		"simulator": {
+			"title": "Price Simulator",
+			"startDate": "Start Date",
+			"endDate": "End Date",
+			"consumption": "Consumption",
+			"connector": "Connector",
+			"withTva": "Include VAT",
+			"calculating": "Calculating...",
+			"result": "Estimated Price:"
+		},
+		"table": {
+			"type": "Type",
+			"connector": "Connector No.",
+			"price": "Price excl. VAT",
+			"priceWithTax": "Price incl. VAT",
+			"tax": "VAT",
+			"quantity": "Quantity",
+			"minQuantity": "Min",
+			"maxQuantity": "Max",
+			"startHour": "Start Hour",
+			"endHour": "End Hour",
+			"startDate": "Start Date",
+			"endDate": "End Date",
+			"status": "Status"
+		},
+		"types": {
+			"session": "Session",
+			"minute": "Minute",
+			"conso": "Consumption"
+		},
+		"quantity": {
+			"default": "Quantity",
+			"session": "Session",
+			"minute": "Minutes",
+			"conso": "Consumption"
+		},
+		"quantitySuffix": {
+			"default": "",
+			"session": "connection",
+			"minute": "min",
+			"conso": "Wh"
+		},
+		"status": {
+			"current": "Current",
+			"future": "Future",
+			"expired": "Expired"
+		},
+		"errors": {
+			"notFound": "Not Found",
+			"tariffNotFound": "The tariff with the specified ID cannot be found.",
+			"error": "Error",
+			"loadError": "An error occurred while retrieving tariff details.",
+			"priceCalculationError": "An error occurred while calculating the price."
+		}
+	}
+}

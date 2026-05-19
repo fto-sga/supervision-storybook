@@ -1,0 +1,185 @@
+{
+  "title": "Historique des transactions",
+  "table": {
+    "id": "#",
+    "startStopTransaction": "Transaction Début/Fin",
+    "locationInfo": "Localisation",
+    "conso": "Conso",
+    "terminalName": "Borne",
+    "terminalNickname": "Surnom de la borne",
+    "stopTimestamp": "Statut",
+    "connector": "Connecteur",
+    "connectorNum": "Numéro de connecteur",
+    "connectorType": "Type de connecteur",
+    "powerType": "Type de puissance",
+    "badgeOwner": "Badge / Valeur",
+    "badgeOwnerLabel": "Badge",
+    "badgeValue": "Valeur",
+    "badgeType": "Type de badge",
+    "selectedDuration": "Durée Selec.",
+    "amount": "Montant",
+    "startValue": "Durée",
+    "shipName": "Nom du bateau",
+    "shipEni": "ENI du bateau",
+    "shipInfo": "Informations du bateau"
+  },
+  "filters": {
+    "title": "Filtres",
+    "globalSearch": "Recherche globale",
+    "terminal": "Nom de la borne",
+    "status": "Statut",
+    "excludeZero": "Exclure les consommations à 0",
+    "excludeZeroConsumption": "Exclure les consommations à 0"
+  },
+  "editTransaction": {
+    "title": "Modifier la transaction",
+    "startDate": "Date de début",
+    "endDate": "Date de fin",
+    "editPrice": "Modifier le prix",
+    "consumption": "Puissance consommée à la fin de charge (Wh)",
+    "startValue": "Valeur de début",
+    "minValueError": "La valeur doit être supérieure ou égale à",
+    "minimumValue": "Valeur minimale : {{0}}",
+    "cancel": "Annuler",
+    "save": "Enregistrer"
+  },
+  "cpo": {
+    "label": "CPO",
+    "placeholder": "Sélectionner un CPO"
+  },
+  "status": {
+    "finished": "Terminé",
+    "ingoing": "En cours",
+    "charging": "En charge"
+  },
+  "actions": {
+    "view": "Visualiser",
+    "downloadMetrics": "Télécharger les métriques",
+    "edit": "Modifier",
+    "importCsv": "Export Gireve",
+    "adjustCharge": "Ajuster la charge",
+    "stopCharge": "Arrêter la charge",
+    "export": "Exporter"
+  },
+  "csvUpload": {
+    "title": "Importer un fichier CSV",
+    "description": "Sélectionnez un fichier CSV contenant les données de transaction à importer. Le fichier doit contenir une ligne d'en-tête avec les noms des colonnes.",
+    "cpo": "CPO",
+    "selectCpo": "Sélectionner un CPO",
+    "startDate": "Date de début",
+    "endDate": "Date de fin",
+    "chooseFile": "Choisir un fichier CSV",
+    "dragDrop": "Glissez et déposez votre fichier ici ou cliquez pour parcourir",
+    "supportedFormats": "Format supporté: .csv",
+    "import": "Importer",
+    "loading": "Traitement en cours..."
+  },
+  "messages": {
+    "success": {
+      "title": "Succès",
+      "transactionUpdated": "Transaction mise à jour avec succès",
+      "csvImported": "Données CSV importées avec succès"
+    },
+    "error": {
+      "title": "Erreur",
+      "formSubmission": "Erreur lors de la soumission du formulaire",
+      "noFile": "Aucun fichier sélectionné",
+      "readFailed": "Erreur lors de la lecture du fichier",
+      "processFailed": "Erreur lors du traitement du fichier",
+      "invalidCsvFormat": "Format de fichier CSV invalide",
+      "headerNotFound": "En-tête du fichier CSV non trouvé",
+      "importFailed": "Erreur lors de l'importation des données"
+    },
+    "info": {
+      "noValidData": "Aucune donnée valide à importer"
+    }
+  },
+  "payment": {
+    "lyra": "Paiement CB",
+    "paypal": "Paiement PayPal",
+    "gireve": "Gireve"
+  },
+  "badgeType": {
+    "carte_bancaire": "Carte bancaire",
+    "paiement_lyra": "Paiement Lyra",
+    "libre_service": "Libre service",
+    "badge_gireve": "Badge Gireve",
+    "badge_prepayes": "Badge prépayé",
+    "badge_avec_reservations": "Badge avec réservations",
+    "badge_sga": "Badge SGA",
+    "badge_communautaire": "Badge communautaire"
+  },
+  "stationDetails": {
+    "details": {
+      "defaultTitle": "Détails de la station",
+      "idLabel": "ID",
+      "statusLabel": "Statut",
+      "unknownStatus": "Inconnu",
+      "connectorOccupationChart": "Occupation des connecteurs",
+      "currentDistributionChart": "Répartition du courant (Ampères)",
+      "errorMessage": "Une erreur est survenue. Veuillez nous excuser.",
+      "noTransactionMessage": "Aucune transaction n'est en cours.",
+      "setAmperageMaxMessage": "Veuillez renseigner l'ampérage maximal du parc de recharge en allant dans",
+      "setAmperageMaxMessageLink": "Stations de recharge",
+      "setAmperageMaxMessageEnd": ", cliquez sur les boutons d'actions → éditer → puis renseignez tous les champs 'Intensité Max'",
+      "deletedTerminalAlert": "Attention : Une ou plusieurs bornes sont supprimées",
+      "offlineTerminalAlert": "Attention : Une ou plusieurs bornes sont hors ligne",
+      "recentTransactions": "Transactions en cours",
+      "excludeZeroConsumption": "Exclure les consommations à 0",
+      "chargingPoints": "Bornes de recharge",
+      "exportTerminals": "Exporter les bornes",
+      "connectorStatusTitle": "Statut des connecteurs",
+      "fullCapacity": "Pleine capacité",
+      "reducedCharge": "Charge réduite",
+      "suspended": "Suspendue",
+      "errorStatus": "En erreur",
+      "offline": "Hors ligne",
+      "reserved": "Réservé",
+      "finished": "Terminé",
+      "preparing": "En préparation",
+      "connectorLabel": "Connecteur",
+      "lastInstruction": "Dernière consigne",
+      "currentDistribution": {
+        "measuredConsumption": "Consommation mesurée",
+        "unknownCharges": "Charges inconnues",
+        "available": "Disponible",
+        "totalInstructions": "— Somme des dernières consignes : {{value}} A"
+      },
+      "segments": {
+        "inCharge": "En charge",
+        "suspended": "Suspendu",
+        "available": "Disponible",
+        "reserved": "Réservé",
+        "finished": "Terminé",
+        "offline": "Hors ligne",
+        "error": "En erreur"
+      },
+      "connectorStatus": {
+        "charging": "En charge",
+        "waiting": "En attente",
+        "suspended": "Suspendu",
+        "suspendedEvse": "Suspendu EVSE",
+        "suspendedEv": "Suspendu EV",
+        "available": "Disponible",
+        "reserved": "Réservé",
+        "finishing": "Terminé",
+        "preparing": "En préparation",
+        "unavailable": "Indisponible",
+        "offline": "Hors ligne",
+        "optimalCharge": "Charge en pleine capacité",
+        "error": "En erreur",
+        "connectorStatusLabels": {
+          "available": "Disponible",
+          "charging": "En charge",
+          "faulted": "En erreur",
+          "unavailable": "Indisponible",
+          "preparing": "En préparation",
+          "finishing": "Terminé",
+          "reserved": "Réservé",
+          "suspendedEv": "Suspendu EV",
+          "suspendedEvse": "Suspendu EVSE"
+        }
+      }
+    }
+  }
+}

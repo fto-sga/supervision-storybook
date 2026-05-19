@@ -1,0 +1,50 @@
+{
+	"title": "Historique des rapprochements",
+	"upload": {
+		"chooseLabel": "Télécharger un fichier Excel",
+		"uploadLabel": "Traiter le fichier",
+		"dragDrop": "Glissez et déposez des fichiers Excel ici ou cliquez pour télécharger",
+		"supportedFormats": "Formats pris en charge : .xls, .xlsx (Taille max : 1Mo)"
+	},
+	"summary": {
+		"totalLines": "Lignes totales",
+		"impossible": "Impossible",
+		"differences": "Différences"
+	},
+	"export": {
+		"button": "Exporter"
+	},
+	"table": {
+		"id": "#",
+		"management": "Gestion",
+		"supervision": "Supervision",
+		"managementPart": "Partie Gestion",
+		"supervisionPart": "Partie Supervision",
+		"result": "Résultat",
+		"date": "Date",
+		"amount": "Montant",
+		"cost": "Frais",
+		"total": "Total",
+		"number": "Numéro",
+		"valueDate": "Date de valeur",
+		"totalAmount": "Montant total",
+		"transactions": "Transactions",
+		"contract": "Contrat",
+		"terminal": "Terminal",
+		"difference": "Différence",
+		"nbTransactions": "Nb Trans.",
+		"contractNumber": "N° de contrat",
+		"terminalName": "Terminal",
+		"noData": "Téléchargez et traitez votre fichier, pour effectuer le rapprochement",
+		"noMatch": "Aucune correspondance de trouvée"
+	},
+	"messages": {
+		"noFile": "Aucun fichier sélectionné",
+		"processFailed": "Échec du traitement du fichier Excel",
+		"readFailed": "Échec de la lecture du fichier",
+		"noValidData": "Aucune donnée valide trouvée dans le fichier téléchargé",
+		"success": "Données de rapprochement traitées avec succès",
+		"noDataReturned": "Aucune donnée retournée par le serveur",
+		"processingFailed": "Échec du traitement des données de rapprochement"
+	}
+}

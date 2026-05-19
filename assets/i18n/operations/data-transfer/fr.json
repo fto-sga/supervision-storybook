@@ -1,0 +1,23 @@
+{
+	"title": {
+		"add": "Transfert de données"
+	},
+	"subtitle": {
+		"add": "Envoyez des données de configuration aux bornes sélectionnées"
+	},
+	"execute": "Exécuter",
+	"description": "Envoyez des données de configuration aux bornes sélectionnées ",
+	"stations": "Stations",
+	"stationsPlaceholder": "Sélectionner une ou plusieurs bornes",
+	"messageId": "Message ID",
+	"messageIdPlaceholder": "Sélectionner un message ID",
+	"key": "Clé",
+	"value": "Valeur",
+	"terminalResponses": "Réponses des bornes",
+	"terminalResponse": "Réponse de la borne",
+	"stationsEmpty": "Aucune borne trouvée",
+	"stationsRequired": "Veuillez sélectionner une borne",
+	"messageIdRequired": "Veuillez sélectionner ou saisir un message ID",
+	"success": "Succès",
+	"pending": "Le message a bien été envoyé à la borne mais celle-ci n'as pas encore été traitée"
+}

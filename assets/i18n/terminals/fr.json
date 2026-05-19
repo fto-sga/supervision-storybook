@@ -1,0 +1,83 @@
+{
+	"terminal": {
+		"create": {
+			"title": "Création d'une borne",
+			"description": "Remplissez les informations pour créer une borne. Cette borne sera ajoutée dans la liste des bornes \"Atelier\".",
+			"form": {
+				"name": {
+					"label": "Nom",
+					"error": "Le nom est requis"
+				},
+				"model": {
+					"label": "Modèle",
+					"placeholder": "Sélectionner un modèle",
+					"error": "Le modèle est requis"
+				},
+				"tpe": {
+					"label": "Identifiant TPE"
+				},
+				"sim": {
+					"label": "Identifiant SIM",
+					"errorMin": "Le numéro SIM doit contenir au minimum 18 caractères",
+					"errorTpeMax": "Le numéro TPE doit contenir au maximum 12 caractères",
+					"errorMax": "Le numéro SIM doit contenir au maximum 22 caractères"
+				},
+				"actions": {
+					"addTerminal": "Ajouter une borne",
+					"back": "Retour",
+					"submit": "Créer"
+				},
+				"terminalLabel": "Borne"
+			}
+		},
+		"addTerminalPoolModal": {
+			"title": "Ajouter une/des bornes",
+			"description": "Assignez une ou plusieurs borne(s) à la station de recharge '{{poolName}}'",
+			"serialNumber": "Numéro de série",
+			"terminalFound": "Borne(s) trouvé(s) et ajoutée(s) à la liste",
+			"noTerminalFound": "Aucun terminal trouvé avec ce numéro de série",
+			"invalidTerminal": "Terminal invalide ou déjà associé",
+			"terminalsAddedSuccess": "Terminals ajoutés avec succès",
+			"addError": "Erreur lors de l'ajout des terminals"
+		},
+		"modal": {
+			"deleted": "La borne a été supprimée ! Vous ne pouvez plus y faire d'actions mais vous pouvez encore voir les informations de celle-ci.",
+			"restart": "Redémarrer",
+			"openDoor": "Ouvrir la porte",
+			"codesEntered": "Codes entrés",
+			"badges": "Badges",
+			"details": "Détails",
+			"events": "Évènements",
+			"incidents": "Incidents",
+			"transactions": "Transactions",
+			"lastCommunication": "Dernière communication",
+			"never": "Jamais",
+			"lastConnection": "Dernière connexion",
+			"noIncident": "Aucun incident",
+			"autoRefresh": "Actualisation automatique toutes les 10 secondes",
+			"menu": {
+ 			"badges": "Badges",
+				"events": "Évènements",
+				"incidents": "Incidents",
+				"details": "Détails",
+				"transactions": "Transactions",
+				"codesEntered": "Codes entrés"
+			},
+			"errors": {
+				"error": "Erreur",
+				"refreshError": "Erreur lors du rafraîchissement",
+				"loadError": "Erreur lors du chargement des données",
+				"incidentsLoadError": "Erreur lors du chargement des incidents"
+			}
+		}
+	},
+	"tick": {
+		"create-edit": {
+			"form": {
+				"submit": {
+					"label": "Créer"
+				}
+			}
+		}
+	}
+}

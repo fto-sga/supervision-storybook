@@ -1,0 +1,520 @@
+{
+  "title": "User List",
+  "create-btn": "Add User",
+  "filters": {
+    "title": "Filters",
+    "globalSearch": "Global Search",
+    "name": "Name",
+    "email": "Email",
+    "client": "Client",
+    "searchClient": "Search for a client..."
+  },
+  "table": {
+    "id": "#",
+    "name": "Name",
+    "email": "Email",
+    "entityClientName": "Entity / Client",
+    "createdAt": "Creation Date",
+    "last-loginAt": "Last Login",
+    "activated": "Activated"
+  },
+  "actions": {
+    "edit": "Edit",
+    "delete": "Delete",
+    "permissions": "Copy Permissions",
+    "resendConfirmationEmail": "Resend Confirmation Email",
+    "export": "Export"
+  },
+  "create-update": {
+    "title": {
+      "add": "Add User",
+      "edit": "Edit User"
+    },
+    "subtitle": {
+      "add": "Fill in the information below to create a user",
+      "edit": "Fill in the information below to edit a user"
+    },
+    "back": "Back",
+    "userInfo": {
+      "title": "User Information",
+      "name": {
+        "label": "Name",
+        "placeholder": "User name",
+        "required": "Name is required"
+      },
+      "email": {
+        "label": "Email",
+        "placeholder": "email@example.com",
+        "required": "A valid email is required"
+      },
+      "password": {
+        "label": "Password",
+        "prompt": "Enter a password",
+        "weak": "Weak",
+        "medium": "Medium",
+        "strong": "Strong",
+        "keepCurrent": "Leave empty to keep current password"
+      },
+      "entity": {
+        "label": "Entity",
+        "placeholder": "Select an entity",
+        "emptyMessage": "No entity found",
+        "filterPlaceholder": "Search for an entity",
+        "required": "An entity is required",
+        "yourEntity": "Your entity",
+        "entityOfUser": "Entity of the modified user",
+        "noPermissionChange": "You don't have permission to change this user's entity.",
+        "noPermissionSelect": "You don't have permission to select entities. Your entity will be used."
+      }
+    },
+    "resources": {
+      "login": {
+        "label": "Connexion",
+        "groupLabel": "Manage connections",
+        "description": "Allows determining which users outside of supervision have the right to connect"
+      },
+      "tags": {
+        "label": "Badges",
+        "groupLabel": "Badge Management",
+        "description": "Allows managing access badges for charging stations"
+      },
+      "tags_assignments": {
+        "label": "Badge Assignments",
+        "groupLabel": "Assignment Management",
+        "description": "Allows assigning badges to users"
+      },
+      "tickets": {
+        "label": "Tickets",
+        "groupLabel": "Ticket Management",
+        "description": "Allows managing access tickets for charging stations"
+      },
+      "charge_point_operators": {
+        "label": "CPO",
+        "groupLabel": "CPO Management",
+        "description": "Allows managing Charge Point Operators (CPO)"
+      },
+      "ocpi_credentials": {
+        "label": "OCPI Credentials",
+        "groupLabel": "OCPI Credentials Management",
+        "description": "Allows managing credentials for Open Charge Point Interface (OCPI)"
+      },
+      "users": {
+        "label": "Users",
+        "groupLabel": "User Management",
+        "description": "Allows managing platform users and their permissions"
+      },
+      "models": {
+        "label": "Models",
+        "groupLabel": "Model Management",
+        "description": "Allows managing charging station models"
+      },
+      "tariffs": {
+        "label": "Tariffs",
+        "groupLabel": "Tariff Management",
+        "description": "Allows managing tariffs applied to charging stations"
+      },
+      "travels": {
+        "label": "Travels",
+        "groupLabel": "Travel Management",
+        "description": "Allows managing travels related to charging station maintenance"
+      },
+      "incidents": {
+        "label": "Incidents",
+        "groupLabel": "Incident Management",
+        "description": "Allows managing incidents reported on charging stations"
+      },
+      "charging_pools": {
+        "label": "Charging Stations",
+        "groupLabel": "Charging Station Management",
+        "description": "Allows managing charging stations and their configurations"
+      },
+      "transactions": {
+        "label": "Transactions",
+        "groupLabel": "Transaction History",
+        "description": "Allows viewing and downloading transactions made on charging stations"
+      },
+      "entities": {
+        "label": "Entities",
+        "groupLabel": "Entity Management",
+        "description": "Allows creating, modifying, and deleting entities in the platform"
+      },
+      "chargingprofiles": {
+        "label": "Charging Profiles",
+        "groupLabel": "Charging Profile Management",
+        "description": "Allows managing vehicle charging profiles on charging stations"
+      },
+      "ships": {
+        "label": "Boats",
+        "groupLabel": "Boat Management",
+        "description": "Allows managing boats"
+      },
+      "shipowners": {
+        "label": "Shipowners",
+        "groupLabel": "Shipowner Management",
+        "description": "Allows managing shipowners"
+      },
+      "remote_operations": {
+        "label": "Remote Operations",
+        "groupLabel": "Remote Operations",
+        "description": "Possibility of viewing and carrying out operations remotely"
+      },
+      "apikeys": {
+        "label": "API Keys",
+        "groupLabel": "API Key Management",
+        "description": "Allows managing API keys"
+      },
+      "reservations": {
+        "label": "Reservations",
+        "groupLabel": "Reservation Management",
+        "description": "Allows managing reservations"
+      },
+      "terminals": {
+        "label": "Terminals",
+        "groupLabel": "Terminal Management",
+        "description": "Allows managing terminals for charging stations"
+      },
+      "terminal_events": {
+        "label": "Terminal Events",
+        "groupLabel": "Terminal Events",
+        "description": "Allows viewing charging station events"
+      },
+      "charge_balancing": {
+        "label": "Charge Balancing",
+        "groupLabel": "Charging Station Management",
+        "description": "Allows viewing and configuring charge balancing on charging stations"
+      },
+      "illegal_parked_vehicles": {
+        "label": "Suction Vehicles",
+        "groupLabel": "Suction Vehicle Management",
+        "description": "Allows viewing and managing suction vehicles"
+      },
+      "stats_favorites": {
+        "label": "Statistics - Favorites",
+        "groupLabel": "Favorites Statistics",
+        "description": "Allows viewing favorite stations statistics"
+      },
+      "stats_connectors": {
+        "label": "Statistics - Connectors",
+        "groupLabel": "Connector Statistics",
+        "description": "Allows viewing connector usage statistics"
+      },
+      "stats_badges": {
+        "label": "Statistics - Badges",
+        "groupLabel": "Badge Statistics",
+        "description": "Allows viewing badge usage statistics"
+      },
+      "stats_cb": {
+        "label": "Statistics - Credit Cards",
+        "groupLabel": "Credit Card Payment Statistics",
+        "description": "Allows viewing credit card payment statistics"
+      },
+      "stats_transactions": {
+        "label": "Statistics - Transactions",
+        "groupLabel": "Transaction Statistics",
+        "description": "Allows viewing charging transaction statistics"
+      },
+      "stats_lyra": {
+        "label": "Statistics - Lyra",
+        "groupLabel": "Lyra Payment Statistics",
+        "description": "Allows viewing Lyra payment statistics"
+      },
+      "history_transactions": {
+        "label": "Transaction History",
+        "groupLabel": "Transaction History",
+        "description": "Allows viewing charging transaction history"
+      },
+      "history_cb_payments": {
+        "label": "Credit Card Payment History",
+        "groupLabel": "Credit Card Payment History",
+        "description": "Allows viewing credit card payment history"
+      },
+      "history_paypal_payments": {
+        "label": "PayPal Payment History",
+        "groupLabel": "PayPal Payment History",
+        "description": "Allows viewing PayPal payment history"
+      },
+      "history_lyra_payments": {
+        "label": "Lyra Payment History",
+        "groupLabel": "Lyra Payment History",
+        "description": "Allows viewing Lyra payment history"
+      },
+      "history_discounts": {
+        "label": "Discount History",
+        "groupLabel": "Discount History",
+        "description": "Allows viewing discount history"
+      },
+      "history_rapprochement": {
+        "label": "Reconciliation History",
+        "groupLabel": "Reconciliation History",
+        "description": "Allows viewing reconciliation history"
+      }
+    },
+    "attributes": {
+      "SHOW_VERSION": "Show version",
+      "SHOW_GENERATE_QR": "Generate QR Code",
+      "IMPORT_WAITLIST_BADGES": "Import badges from waitlist",
+      "MANAGE_PERMISSIONS": "Manage permissions"
+    },
+    "permissions": {
+      "title": "Permissions",
+      "subtitle": "Define user access rights",
+      "toggleAll": "Select/Deselect all",
+      "toggleAllTooltip": "Select or deselect all permissions",
+      "copy": "Copy",
+      "copyTooltip": "Copy current permissions",
+      "copyFromUser": "Copy from user",
+      "copyFromUserTooltip": "Copy permissions from another user",
+      "paste": "Paste",
+      "pasteTooltip": "Paste copied permissions",
+      "toggleResourceTooltip": "Select/Deselect all",
+      "actions": {
+        "read": "View",
+        "write": "Create",
+        "update": "Update",
+        "delete": "Delete",
+        "assign": "Assign",
+        "download": "Download",
+        "actions": "Actions"
+      },
+      "descriptions": {
+        "read": "Allows viewing information without being able to modify it",
+        "write": "Allows creating new items in this category",
+        "update": "Allows modifying existing information",
+        "delete": "Allows permanently deleting items",
+        "assign": "Allows assigning or attributing items to other entities or users",
+        "download": "Allows downloading data as files",
+        "actions": "Allow actions (buttons, etc...)"
+      },
+      "resources": {
+        "login": {
+          "ACTIONS": "Allows authorizing private users to connect to the supervision"
+        },
+        "terminals": {
+          "READ": "Allows viewing terminals",
+          "WRITE": "Allows creating new terminals",
+          "UPDATE": "Allows modifying existing terminals",
+          "DELETE": "Allows deleting terminals",
+          "ACTIONS": "Allows performing specific actions on terminals"
+        },
+        "remote_operations": {
+          "READ": "Allows viewing remote operations"
+        },
+        "terminal_events": {
+          "READ": "Allows viewing charging station events"
+        },
+        "reservations": {
+          "READ": "Allows viewing reservations"
+        },
+        "apikeys": {
+          "READ": "Allows viewing API keys"
+        },
+        "charging_pools": {
+          "READ": "Allows viewing charging stations",
+          "WRITE": "Allows creating new charging stations",
+          "UPDATE": "Allows modifying existing charging stations",
+          "DELETE": "Allows deleting charging stations"
+        },
+        "chargingprofiles": {
+          "READ": "Allows viewing charging profiles",
+          "WRITE": "Allows creating new charging profiles",
+          "UPDATE": "Allows modifying existing charging profiles"
+        },
+        "transactions": {
+          "UPDATE": "Allows modifying transactions"
+        },
+        "entities": {
+          "READ": "Allows viewing entities",
+          "WRITE": "Allows creating new entities",
+          "UPDATE": "Allows modifying existing entities",
+          "DELETE": "Allows deleting entities"
+        },
+        "tags": {
+          "READ": "Allows viewing badges",
+          "WRITE": "Allows creating new badges",
+          "UPDATE": "Allows modifying existing badges",
+          "DELETE": "Allows deleting badges",
+          "ACTIONS": "Allows blocking or unblocking a badge"
+        },
+        "tags_assignments": {
+          "DELETE": "Allows removing a badge assignment from a user"
+        },
+        "tickets": {
+          "READ": "Allows viewing tickets",
+          "WRITE": "Allows creating new tickets",
+          "UPDATE": "Allows modifying existing tickets (reserved for administrators)"
+        },
+        "charge_point_operators": {
+          "READ": "Allows viewing Charge Point Operators (CPO)",
+          "WRITE": "Allows creating new Charge Point Operators (CPO)",
+          "UPDATE": "Allows modifying existing Charge Point Operators (CPO)",
+          "DELETE": "Allows deleting Charge Point Operators (CPO)"
+        },
+        "ocpi_credentials": {
+          "READ": "Allows viewing OCPI credentials",
+          "WRITE": "Allows creating new OCPI credentials",
+          "UPDATE": "Allows modifying existing OCPI credentials",
+          "DELETE": "Allows deleting OCPI credentials"
+        },
+        "ships": {
+          "READ": "Allows viewing ships and seeing water statistics in \"Transactions\"",
+          "WRITE": "Allows creating new ships",
+          "UPDATE": "Allows modifying existing ships",
+          "DELETE": "Allows deleting ships"
+        },
+        "users": {
+          "READ": "Allows viewing users",
+          "WRITE": "Allows creating new users",
+          "UPDATE": "Allows modifying existing users",
+          "DELETE": "Allows deleting users"
+        },
+        "models": {
+          "READ": "Allows viewing charging station models",
+          "WRITE": "Allows creating new charging station models",
+          "UPDATE": "Allows modifying existing charging station models",
+          "DELETE": "Allows deleting charging station models"
+        },
+        "tariffs": {
+          "READ": "Allows viewing tariffs",
+          "WRITE": "Allows creating new tariffs",
+          "UPDATE": "Allows modifying existing tariffs",
+          "DELETE": "Allows deleting tariffs"
+        },
+        "travels": {
+          "READ": "Allows viewing travels",
+          "WRITE": "Allows creating new travels",
+          "UPDATE": "Allows modifying existing travels",
+          "DELETE": "Allows deleting travels",
+          "DOWNLOAD": "Allows downloading travel data"
+        },
+        "incidents": {
+          "READ": "Allows viewing incidents",
+          "WRITE": "Allows creating new incidents",
+          "UPDATE": "Allows modifying existing incidents",
+          "DELETE": "Allows deleting incidents"
+        },
+        "boats": {
+          "READ": "Allows viewing boats",
+          "WRITE": "Allows creating new boats",
+          "UPDATE": "Allows modifying existing boats",
+          "DELETE": "Allows deleting boats"
+        },
+        "shipowners": {
+          "READ": "Allows viewing shipowners"
+        },
+        "charge_balancing": {
+          "UPDATE": "Allows viewing and configuring charge balancing on charging stations"
+        },
+        "illegal_parked_vehicles": {
+          "READ": "Allows viewing suction vehicles"
+        },
+        "stats_favorites": {
+          "READ": "Allows viewing favorite stations statistics"
+        },
+        "stats_connectors": {
+          "READ": "Allows viewing connector usage statistics"
+        },
+        "stats_badges": {
+          "READ": "Allows viewing badge usage statistics"
+        },
+        "stats_cb": {
+          "READ": "Allows viewing credit card payment statistics"
+        },
+        "stats_transactions": {
+          "READ": "Allows viewing charging transaction statistics"
+        },
+        "stats_lyra": {
+          "READ": "Allows viewing Lyra payment statistics"
+        },
+        "history_transactions": {
+          "READ": "Allows viewing charging transaction history"
+        },
+        "history_cb_payments": {
+          "READ": "Allows viewing credit card payment history"
+        },
+        "history_paypal_payments": {
+          "READ": "Allows viewing PayPal payment history"
+        },
+        "history_lyra_payments": {
+          "READ": "Allows viewing Lyra payment history"
+        },
+        "history_discounts": {
+          "READ": "Allows viewing discount history"
+        },
+        "history_rapprochement": {
+          "READ": "Allows viewing reconciliation history"
+        }
+      },
+      "attributes": {
+        "SHOW_VERSION": "Show version",
+        "SHOW_GENERATE_QR": "Generate QR Code",
+        "IMPORT_WAITLIST_BADGES": "Import badges from waitlist",
+        "MANAGE_PERMISSIONS": "Manage permissions",
+        "SEE_TECHNICAL": "Allows viewing technical information of a terminal"
+      }
+    },
+    "sections": {
+      "access": "Access",
+      "management": "Management",
+      "assistance": "Assistance",
+      "historic": "History",
+      "statistics": "Statistics",
+      "ships": "Ships",
+      "operations": "Operations"
+    },
+    "buttons": {
+      "cancel": "Cancel",
+      "save": "Save changes",
+      "create": "Create user",
+      "confirm": "Confirm",
+      "edit": "Edit user",
+      "delete": "Delete user"
+    },
+    "messages": {
+      "accessDenied": "Access denied",
+      "noPermission": "You don't have the necessary rights to modify permissions",
+      "success": "Success",
+      "userUpdated": "User updated successfully",
+      "userCreated": "User created successfully",
+      "userDeleted": "User deleted successfully",
+      "allPermissionsSelected": "All permissions have been selected",
+      "allPermissionsDeselected": "All permissions have been deselected",
+      "error": "Error",
+      "updateError": "Unable to update user",
+      "createError": "Unable to create user",
+      "deleteError": "Unable to delete user",
+      "deletePermissionDenied": "You don't have permission to delete this user",
+      "deleteConflict": "This user cannot be deleted because it is linked to other resources",
+      "restorePermissionDenied": "You don't have permission to restore this user",
+      "restoreConflict": "This user cannot be restored. Please check its current status",
+      "emailExists": "This email is already used by another user",
+      "serverError": "Server error. Please try again in a few moments",
+      "networkError": "Network error. Check your internet connection and try again",
+      "userNotFound": "User not found",
+      "permissionsCopied": "Permissions copied to clipboard",
+      "loadError": "Unable to load users",
+      "noUserSelected": "No user selected",
+      "userPermissionsLoadError": "Unable to load user permissions",
+      "permissionsCopiedFromUser": "Permissions copied from user {0}",
+      "confirmation": "Confirmation",
+      "deleteConfirmation": "Are you sure you want to delete user {{name}}?"
+    },
+    "userDialog": {
+      "title": "Select a user to copy permissions",
+      "info": "Select a user from the list below to copy their permissions to the current user.",
+      "search": "Search for a user...",
+      "table": {
+        "id": "ID",
+        "name": "Name",
+        "email": "Email",
+        "entity": "Entity"
+      },
+      "loading": "Loading users...",
+      "noUsers": "No user found",
+      "noResults": "No results for this search",
+      "buttons": {
+        "cancel": "Cancel",
+        "copy": "Copy permissions"
+      }
+    }
+  }
+}

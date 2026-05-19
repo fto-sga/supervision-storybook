@@ -1,0 +1,405 @@
+{
+  "common": {
+    "yes": "Oui",
+    "no": "Non",
+    "cancel": "Annuler",
+    "delete": "Supprimer",
+    "save": "Enregistrer",
+    "close": "Fermer",
+    "search": "Rechercher",
+    "toggle-navigation": "Basculer la navigation",
+    "app-title": "Supervision SGA Mercure",
+    "supervision": "Supervision",
+    "logo": "Logo",
+    "creation": "Création",
+    "modification": "Modification",
+    "details": "Détails",
+    "success": "Succès",
+    "error": "Erreur"
+  },
+  "transactionChart": {
+    "title": "Graphique des transactions",
+    "selectMeasure": "Sélectionner une mesure",
+    "loading": "Chargement des données...",
+    "noData": "Aucune donnée disponible pour ce type de mesure",
+    "dateTime": "Date et heure",
+    "stateOfCharge": "État de charge (%)",
+    "phase": "Phase",
+    "total": "Total",
+    "downloadMetrics": "Télécharger les métriques",
+    "toggleStartValue": "Afficher depuis zéro (masquer compteur de base)",
+    "startValue": "Valeur initiale",
+    "stopValue": "Valeur finale",
+    "measurands": {
+      "powerActiveImport": "Puissance active consommée par le V.E",
+      "energyActiveImportRegister": "Énergie consommée par le V.E",
+      "soc": "% de charge",
+      "voltage": "Tension",
+      "currentImport": "Intensité",
+      "temperature": "Température",
+      "currentOffered": "Courant proposé",
+      "powerOffered": "Puissance proposée"
+    }
+  },
+  "header": {
+    "search": "Rechercher",
+    "notifications": {
+      "title": "Notifications",
+      "coming-soon": "Bientôt disponible",
+      "no-notifications": "Aucune notification",
+      "mark-all-read": "Marquer tout comme lu",
+      "view-all": "Voir tout",
+      "archive": "Archiver la notification",
+      "unarchive": "Désarchiver la notification",
+      "today": "Aujourd'hui",
+      "earlier": "Plus tôt",
+      "unread": "Non lue",
+      "mark-as-unread": "Remettre en non lue",
+      "general": "Général",
+      "archived": "Archivée",
+      "filter": {
+        "inbox": "Récent",
+        "general": "Général",
+        "archived": "Archivée"
+      }
+    },
+    "profile": {
+      "connected-as": "Connecté en tant que",
+      "menu": {
+        "notifications": "Notifications",
+        "my-account": "Mon compte",
+        "logout": "Se déconnecter"
+      }
+    }
+  },
+  "profile": {
+    "notifications": {
+      "title": "Paramètres de notifications",
+      "description": "Gérez vos préférences de notifications et consultez l'historique de vos notifications.",
+      "settings_title": "Paramètres de notifications",
+      "loading": "Chargement des paramètres de notifications...",
+      "save_button": "Enregistrer les préférences",
+      "disable_all_button": "Désactiver toutes les notifications",
+      "email-disabled-warning": "Les emails ne peuvent pas être modifiés pour le moment. Cette option sera activée ultérieurement.",
+      "toast": {
+        "toggle-label": "Afficher les notifications en pop-up",
+        "toggle-description": "Active ou désactive l'affichage des toasts qui apparaissent brièvement en bas de l'écran pour vous informer d'un évènement. Désactivez cette option si vous trouvez ces messages trop intrusifs."
+      },
+      "terminal_only": "Configurable uniquement par borne",
+      "not_globally_enabled": "Cette option n'est pas disponible globalement. Vous devez l'activer directement sur la borne que vous souhaitez.",
+      "fetch_error": {
+        "title": "Erreur",
+        "message": "Impossible de récupérer les paramètres de notifications."
+      },
+      "view": {
+        "settings": "Paramètres",
+        "history": "Historique"
+      },
+      "toggle": {
+        "receive": "Recevoir",
+        "email": "Par email",
+        "supervision": "Dans l'interface"
+      },
+      "table": {
+        "type": "Type",
+        "receive": "Recevoir",
+        "email": "Email",
+        "supervision": "Supervision"
+      },
+      "history": {
+        "loading": "Chargement des notifications...",
+        "no_notifications": "Aucune notification trouvée.",
+        "history_fetch_error": {
+          "title": "Erreur",
+          "message": "Impossible de récupérer l'historique des notifications."
+        },
+        "table": {
+          "title": "Titre",
+          "content": "Contenu",
+          "type": "Type",
+          "status": "Statut",
+          "date": "Date"
+        },
+        "status": {
+          "read": "Lu",
+          "unread": "Non lu",
+          "archived": "Archivé"
+        },
+        "filters": {
+          "title": "Filtres",
+          "date_range": "Période",
+          "start_date": "Date de début",
+          "end_date": "Date de fin",
+          "type": "Type de notification",
+          "select_types": "Sélectionner les types",
+          "reset": "Réinitialiser",
+          "apply": "Appliquer"
+        }
+      }
+    }
+  },
+  "station": {
+    "terminal-details": {
+      "notifications": {
+        "email-disabled-warning": "Les emails ne peuvent pas être modifiés pour le moment. Cette option sera activée ultérieurement."
+      }
+    },
+    "global-events": {
+      "title": "Évènements",
+      "search-by-terminal": "Rechercher par terminal",
+      "event-information": "Informations sur l'événement"
+    }
+  },
+  "sidebar": {
+    "navigation": {
+      "title": "Navigation",
+      "stations": "Stations",
+      "history": {
+        "title": "Historique",
+        "transaction": "Historique des transactions",
+        "discount": "Historique des telecollectes",
+        "cbPayment": "Historique des paiements CB",
+        "paypalPayment": "Historique des paiements PayPal",
+        "lyraPayment": "Historique des paiements Lyra",
+        "rapprochement": "Historique des rapprochements"
+      },
+      "stats": {
+        "favorites": "Favoris",
+        "connectors": "Connecteurs",
+        "badges": "Badges",
+        "cb": "Cartes bancaires",
+        "transactions": "Transactions",
+        "lyra": "Paiements Lyra",
+        "admin": "Administration ES"
+      },
+      "suctionVehicles": "Véhicules Ventouses",
+      "tickets": "Tickets",
+      "tags": "Tags",
+      "global-events": "Évènements globaux"
+    },
+    "administration": {
+      "title": "Administration",
+      "users": "Utilisateurs",
+      "management": {
+        "title": "Gestion",
+        "models": "Modèles",
+        "tariffs": "Tarifs",
+        "entities": "Entités",
+        "cpo": "CPO",
+        "reservations": "Réservations",
+        "chargingProfiles": "Profils de charge"
+      },
+      "assistance": {
+        "title": "Assistance",
+        "travels": "Déplacements",
+        "incidents": "Incidents"
+      },
+      "operations": {
+        "title": "Opérations",
+        "changeAvailability": "Changer l'état",
+        "modifyConfiguration": "Modifier la configuration",
+        "retrieveConfiguration": "Récupérer la configuration",
+        "sendPermissions": "Envoyer les permissions",
+        "dataTransfer": "Transfert de données",
+        "restart": "Redémarrer",
+        "releaseConnector": "Libérer le connecteur",
+        "remoteStartNew": "Démarrage à distance",
+        "startDistribution": "Démarrer la distribution",
+        "stopDistribution": "Arrêter la distribution",
+        "reserveConnector": "Réserver le connecteur",
+        "cancelReservation": "Annuler la réservation",
+        "clearCache": "Vider le cache",
+        "updateSoftware": "Mettre à jour le logiciel",
+        "getCompositeSchedule": "Obtenir le planning composite",
+        "setCompositeSchedule": "Définir le planning composite",
+        "clearChargingProfile": "Effacer le profil de charge",
+        "getDiagnostics": "Obtenir les diagnostics",
+        "setChargingProfile": "Définir le profil de charge",
+        "closeSocket": "Fermer le socket",
+        "triggerMessage": "Déclencher un message"
+      }
+    },
+    "boats": {
+      "title": "Bateaux",
+      "boats": "Bateaux",
+      "shipowners": "Armateurs"
+    },
+    "supervision": {
+      "title": "Supervision",
+      "apiKeys": "Clés API"
+    },
+    "ocpi": {
+      "title": "OCPI"
+    }
+  },
+  "footer": {
+    "tooltip": {
+      "trad": "Changer de langue",
+      "updateNote": "Notes de mise à jour",
+      "Rgpd-Cgu": "RGPD & CGU"
+    }
+  },
+  "permissions": {
+    "actions": {
+      "READ": "Permet de consulter les informations sans pouvoir les modifier",
+      "WRITE": "Permet de créer de nouveaux éléments dans cette catégorie",
+      "UPDATE": "Permet de modifier les informations existantes",
+      "DELETE": "Permet de supprimer définitivement des éléments",
+      "ASSIGN": "Permet d'assigner ou d'attribuer des éléments à d'autres entités ou utilisateurs",
+      "DOWNLOAD": "Permet de télécharger les données sous forme de fichiers",
+      "ACTIONS": "Permet d'effectuer des actions spécifiques sur les ressources"
+    },
+    "attributes": {
+      "SEE_TECHNICAL": "Permet de voir les informations techniques d'une borne",
+      "PLUG_ERROR": "Permet de voir les détails de l'erreur d'une prise"
+    },
+    "resources": {
+      "terminal": {
+        "READ": "Permet de consulter les terminaux",
+        "WRITE": "Permet de créer de nouveaux terminaux",
+        "UPDATE": "Permet de modifier les terminaux existants",
+        "DELETE": "Permet de supprimer des terminaux",
+        "ACTIONS": "Permet d'effectuer des actions spécifiques sur les terminaux"
+      },
+      "remote_operations": {
+        "READ": "Permet de consulter les opérations à distance"
+      },
+      "reservations": {
+        "READ": "Permet de consulter les réservations"
+      },
+      "apikeys": {
+        "READ": "Permet de consulter les clés API"
+      },
+      "charging_pools": {
+        "READ": "Permet de consulter les bornes de recharge",
+        "WRITE": "Permet de créer de nouvelles bornes de recharge",
+        "UPDATE": "Permet de modifier les bornes de recharge existantes",
+        "DELETE": "Permet de supprimer des bornes de recharge"
+      },
+      "chargingprofiles": {
+        "READ": "Permet de consulter les profils de charge",
+        "WRITE": "Permet de créer de nouveaux profils de charge",
+        "UPDATE": "Permet de modifier les profils de charge existants"
+      },
+      "transactions": {
+        "UPDATE": "Permet de modifier les transactions",
+        "ACTIONS": "Permet d'utiliser l'export Girève"
+      },
+      "entities": {
+        "READ": "Permet de consulter les entités",
+        "WRITE": "Permet de créer de nouvelles entités",
+        "UPDATE": "Permet de modifier les entités existantes",
+        "DELETE": "Permet de supprimer des entités"
+      },
+      "tags": {
+        "READ": "Permet de consulter les badges",
+        "WRITE": "Permet de créer de nouveaux badges",
+        "UPDATE": "Permet de modifier les badges existants",
+        "DELETE": "Permet de supprimer des badges",
+        "ACTIONS": "Permet de bloquer ou débloquer un badge"
+      },
+      "tags_assignments": {
+        "DELETE": "Permet de supprimer l'attribution d'un badge à un utilisateur"
+      },
+      "tickets": {
+        "READ": "Permet de consulter les tickets",
+        "WRITE": "Permet de créer de nouveaux tickets",
+        "UPDATE": "Permet de modifier les tickets existants (réservé aux administrateurs)"
+      },
+      "cpo": {
+        "READ": "Permet de consulter les opérateurs de points de charge (CPO)",
+        "WRITE": "Permet de créer de nouveaux opérateurs de points de charge (CPO)",
+        "UPDATE": "Permet de modifier les opérateurs de points de charge (CPO) existants",
+        "DELETE": "Permet de supprimer des opérateurs de points de charge (CPO)"
+      },
+      "ocpi_credentials": {
+        "READ": "Permet de consulter les identifiants OCPI",
+        "WRITE": "Permet de créer de nouveaux identifiants OCPI",
+        "UPDATE": "Permet de modifier les identifiants OCPI existants",
+        "DELETE": "Permet de supprimer des identifiants OCPI"
+      },
+      "users": {
+        "READ": "Permet de consulter les utilisateurs",
+        "WRITE": "Permet de créer de nouveaux utilisateurs",
+        "UPDATE": "Permet de modifier les utilisateurs existants",
+        "DELETE": "Permet de supprimer des utilisateurs"
+      },
+      "models": {
+        "READ": "Permet de consulter les modèles de bornes",
+        "WRITE": "Permet de créer de nouveaux modèles de bornes",
+        "UPDATE": "Permet de modifier les modèles de bornes existants",
+        "DELETE": "Permet de supprimer des modèles de bornes"
+      },
+      "tariffs": {
+        "READ": "Permet de consulter les tarifs",
+        "WRITE": "Permet de créer de nouveaux tarifs",
+        "UPDATE": "Permet de modifier les tarifs existants",
+        "DELETE": "Permet de supprimer des tarifs"
+      },
+      "travels": {
+        "READ": "Permet de consulter les déplacements",
+        "WRITE": "Permet de créer de nouveaux déplacements",
+        "UPDATE": "Permet de modifier les déplacements existants",
+        "DELETE": "Permet de supprimer des déplacements",
+        "DOWNLOAD": "Permet de télécharger les données des déplacements"
+      },
+      "incidents": {
+        "READ": "Permet de consulter les incidents",
+        "WRITE": "Permet de créer de nouveaux incidents",
+        "UPDATE": "Permet de modifier les incidents existants",
+        "DELETE": "Permet de supprimer des incidents"
+      },
+      "boats": {
+        "READ": "Permet de consulter les bateaux et de voir les statistiques d'eau dans \"Transactions\"",
+        "WRITE": "Permet de créer de nouveaux bateaux",
+        "UPDATE": "Permet de modifier les bateaux existants",
+        "DELETE": "Permet de supprimer des bateaux"
+      },
+      "shipowners": {
+        "READ": "Permet de consulter les armateurs"
+      },
+      "charge_balancing": {
+        "UPDATE": "Permet de voir et configurer l'équilibrage de charge sur les bornes de recharge"
+      },
+      "illegal_parked_vehicles": {
+        "READ": "Permet de consulter les véhicules ventouses"
+      },
+      "stats_favorites": {
+        "READ": "Permet de consulter les statistiques des stations favorites"
+      },
+      "stats_connectors": {
+        "READ": "Permet de consulter les statistiques d'utilisation des connecteurs"
+      },
+      "stats_badges": {
+        "READ": "Permet de consulter les statistiques d'utilisation des badges"
+      },
+      "stats_cb": {
+        "READ": "Permet de consulter les statistiques des paiements par carte bancaire"
+      },
+      "stats_transactions": {
+        "READ": "Permet de consulter les statistiques des transactions de recharge"
+      },
+      "stats_lyra": {
+        "READ": "Permet de consulter les statistiques des paiements Lyra"
+      },
+      "history_transactions": {
+        "READ": "Permet de consulter l'historique des transactions de recharge"
+      },
+      "history_cb_payments": {
+        "READ": "Permet de consulter l'historique des paiements par carte bancaire"
+      },
+      "history_paypal_payments": {
+        "READ": "Permet de consulter l'historique des paiements PayPal"
+      },
+      "history_lyra_payments": {
+        "READ": "Permet de consulter l'historique des paiements Lyra"
+      },
+      "history_discounts": {
+        "READ": "Permet de consulter l'historique des telecollectes"
+      },
+      "history_rapprochement": {
+        "READ": "Permet de consulter l'historique des rapprochements bancaires"
+      }
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+	"title": "Select a location",
+	"loading": "Loading map...",
+	"buttons": {
+		"cancel": "Cancel",
+		"confirm": "Confirm"
+	}
+}

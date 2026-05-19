@@ -1,0 +1,79 @@
+{
+	"title": "OCPI Credentials List",
+	"create-btn": "Add a reference",
+	"back-to-list": "Back",
+	"selectCredential": "Select a credential to view",
+	"filters": "Filters",
+	"search": {
+		"placeholder": "Search..."
+	},
+	"noData": "No credentials found",
+	"table": {
+		"id": "#",
+		"name": "Name",
+		"tokenSga": "SGA Token",
+		"tokenOther": "Other Token",
+		"urlVersion": "URL",
+		"createdAt": "Creation Date",
+		"updatedAt": "Update Date"
+	},
+	"actions": {
+		"edit": "Edit",
+		"delete": "Delete"
+	},
+	"ocpi": {
+		"confirmDelete": "Are you sure you want to delete this OCPI credential?",
+		"confirmDeleteTitle": "Delete Confirmation",
+		"confirmDeleteAccept": "Yes",
+		"confirmDeleteReject": "No",
+		"deleteSuccess": {
+			"summary": "Success",
+			"detail": "OCPI Credential '{{name}}' has been deleted"
+		},
+		"deleteError": {
+			"summary": "Error",
+			"detail": "Unable to delete OCPI Credential '{{name}}'"
+		},
+		"deleteNotFoundError": {
+			"summary": "Error",
+			"detail": "Unable to delete OCPI Credential '{{name}}'. This credential does not exist."
+		}
+	},
+	"create-update": {
+		"back": "Back",
+		"title": {
+			"add": "Create OCPI Credentials",
+			"edit": "Edit OCPI Credentials"
+		},
+		"subtitle": {
+			"add": "Fill out the form to create new OCPI credentials",
+			"edit": "Modify OCPI credential information"
+		},
+		"form": {
+			"name": {
+				"label": "Name",
+				"placeholder": "Enter the name of the OCPI",
+				"error": "Name is required and must contain at least 3 characters"
+			},
+			"tokenSga": {
+				"label": "SGA Token",
+				"placeholder": "Enter the SGA token",
+				"error": "SGA token is required"
+			},
+			"authToken": {
+				"label": "Other Token",
+				"placeholder": "Enter the other token",
+				"error": "Other token is required"
+			},
+			"url": {
+				"label": "URL",
+				"placeholder": "Enter the URL",
+				"error": "URL is required"
+			},
+			"btn": {
+				"create": "Create Credentials",
+				"edit": "Update Credentials"
+			}
+		}
+	}
+}

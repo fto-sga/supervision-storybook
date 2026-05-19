@@ -1,0 +1,82 @@
+{
+	"terminal": {
+		"create": {
+			"title": "Create a Terminal",
+			"description": "Fill in the information to create a terminal. This terminal will be added to the \"Workshop\" terminal list.",
+			"form": {
+				"name": {
+					"label": "Name",
+					"error": "Name is required"
+				},
+				"model": {
+					"label": "Model",
+					"placeholder": "Select a model"
+				},
+				"tpe": {
+					"label": "Payment Terminal ID"
+				},
+				"sim": {
+					"label": "SIM ID",
+					"errorMin": "SIM number must contain at least 18 characters",
+					"errorTpeMax": "Tpe number must contain at most 12 characters",
+					"errorMax": "SIM number must contain at most 22 characters"
+				},
+				"actions": {
+					"addTerminal": "Add a terminal",
+					"back": "Back",
+					"submit": "Create"
+				},
+				"terminalLabel": "Terminal"
+			}
+		},
+		"addTerminalPoolModal": {
+			"title": "Add Terminal(s)",
+			"description": "Assign one or more terminals to the charging station '{{poolName}}'",
+			"serialNumber": "Serial Number",
+			"terminalFound": "Terminal(s) found and added to the list",
+			"noTerminalFound": "No terminal found with this serial number",
+			"invalidTerminal": "Invalid terminal or already associated",
+			"terminalsAddedSuccess": "Terminals added successfully",
+			"addError": "Error adding terminals"
+		},
+		"modal": {
+			"deleted": "The terminal has been deleted! You can no longer perform actions on it but you can still view its information.",
+			"restart": "Restart",
+			"openDoor": "Open door",
+			"codesEntered": "Entered codes",
+			"badges": "Badges",
+			"details": "Details",
+			"events": "Events",
+			"incidents": "Incidents",
+			"transactions": "Transactions",
+			"lastCommunication": "Last communication",
+			"never": "Never",
+			"lastConnection": "Last connection",
+			"noIncident": "No incident",
+			"autoRefresh": "Auto-refresh every 10 seconds",
+			"menu": {
+ 			"badges": "Badges",
+				"events": "Events",
+				"incidents": "Incidents",
+				"details": "Details",
+				"transactions": "Transactions",
+				"codesEntered": "Codes entered"
+			},
+			"errors": {
+				"error": "Error",
+				"refreshError": "Error refreshing data",
+				"loadError": "Error loading data",
+				"incidentsLoadError": "Error loading incidents"
+			}
+		}
+	},
+	"tick": {
+		"create-edit": {
+			"form": {
+				"submit": {
+					"label": "Create"
+				}
+			}
+		}
+	}
+}

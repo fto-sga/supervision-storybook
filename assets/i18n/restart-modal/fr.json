@@ -1,0 +1,23 @@
+{
+  "title": "Redémarrer la borne",
+  "instruction": "Veuillez choisir le type de redémarrage à effectuer :",
+  "buttons": {
+    "soft": "Redémarrage logiciel",
+    "hard": "Redémarrage matériel",
+    "cancel": "Annuler"
+  },
+  "messages": {
+    "success": {
+      "title": "Succès",
+      "detail": "La demande de redémarrage a été envoyée avec succès."
+    },
+    "error": {
+      "title": "Erreur",
+      "detail": "Une erreur est survenue lors de la demande de redémarrage."
+    },
+    "offline": {
+      "title": "Borne hors ligne",
+      "detail": "La borne est hors ligne. Impossible de la redémarrer."
+    }
+  }
+}

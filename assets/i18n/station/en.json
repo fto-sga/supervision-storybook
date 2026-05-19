@@ -1,0 +1,810 @@
+{
+	"title": "Charging Stations List",
+	"create-station-btn": "Create Station",
+	"create": {
+		"title": "Create Charging Station",
+		"subtitle": "Fill in the information to create a new charging station",
+		"backButton": "Back",
+		"errors": {
+			"nameRequired": "Name is required",
+			"entityRequired": "Entity is required",
+			"addressRequired": "Address is required",
+			"cityRequired": "City is required",
+			"pdlMaxLength": "PDL cannot exceed 14 characters",
+			"maxIntensityMin": "Maximum intensity must be greater than or equal to 0"
+		},
+		"general": {
+			"title": "General Information",
+			"name": "Name",
+			"deploymentStatus": "Deployment Status",
+			"deploymentStatusPlaceholder": "Select a status",
+			"entity": "Entity",
+			"entityPlaceholder": "Select an entity",
+			"entitySearch": "Search for an entity",
+			"yourEntity": "Your entity",
+			"noPermissionSelect": "You don't have permission to select an entity. Your entity will be used.",
+			"description": "Description"
+		},
+		"location": {
+			"title": "Location",
+			"streetNumber": "Street Number",
+			"address": "Address",
+			"coordinates": "GPS Coordinates",
+			"latitude": "Latitude",
+			"longitude": "Longitude",
+			"selectOnMap": "Select on map",
+			"citySearch": "Search for a city",
+			"citySearchPlaceholder": "Search by city or postal code"
+		},
+		"configuration": {
+			"title": "Configuration",
+			"chargeBalancing": "Charge Balancing",
+			"parkingType": "Parking Type",
+			"parkingTypePlaceholder": "Select a type",
+			"implantation": "Implantation Type",
+			"implantationPlaceholder": "Select implantation type",
+			"accessibility": "Accessibility for PRM",
+			"accessibilityTooltip": "PRM: Person with Reduced Mobility",
+			"accessibilityPlaceholder": "Select accessibility type",
+			"restriction": "Size restriction",
+			"isChargingWhenClosed": "Charging when closed",
+			"capabilitiesPlaceholder": "Select capabilities",
+			"capabilities": "Capabilities of the station"
+		},
+		"pricing": {
+			"title": "Pricing and Hours",
+			"pdl": "PDL",
+			"facilities": "Advantage(s)",
+			"facilitiesPlaceholder": "Select advantages",
+			"schedules": "Hours",
+			"schedulesPlaceholder": "Select hours",
+			"addSchedule": "Add new schedule",
+			"priceCosts": "Cost price",
+			"priceCostsPlaceholder": "Select a price",
+			"noPricePermission": "Price selection not available",
+			"noPricePermissionSelect": "You don't have permission to select a price."
+		},
+		"ocpi": {
+			"title": "OCPI Configuration",
+			"cpo": "CPO",
+			"cpoPlaceholder": "Select a CPO",
+			"maxIntensity": "Max Intensity",
+			"noCpoPermission": "CPO selection not available",
+			"noCpoPermissionSelect": "You don't have permission to select a CPO."
+		},
+		"buttons": {
+			"cancel": "Cancel",
+			"save": "Save"
+		},
+		"messages": {
+			"success": "The charging station has been successfully created",
+			"error": "Failed to create the charging station",
+			"validationError": "Validation Error",
+			"checkFields": "Please check the form fields",
+			"serverError": "Server Error",
+			"activateChargeBalancing" : "Please ensure that ALL fields for maximum amperage are filled out and that your terminals are online to activate charge balancing.",
+			"successChargeBalancing": "Charge balancing has been successfully activated",
+			"errorChargeBalancing": "Charge balancing could not be activated"
+		},
+		"options": {
+			"deployment": {
+				"future": "In Installation",
+				"inService": "In Service",
+				"outOfService": "Out of Service",
+				"deleted": "Deleted"
+			},
+			"capabilities": {
+				"creditCardPayable": "Credit card payment",
+				"pedTerminal": "Payment terminal",
+				"rfidReader": "RFID badge reader",
+				"chargingProfileCapable": "Charging profile compatible",
+				"contactlessCardSupport": "Contactless payment",
+				"chipCardSupport": "Chip card payment",
+				"debitCardPayable": "Debit card payment",
+				"startSessionConnectorRequired": "Plug-in required before starting charge",
+				"unlockCapable": "Contains lock motors that can be unlocked"
+			},
+			"chargePointStatus": {
+				"available": "Available",
+				"charging": "Charging",
+				"faulted": "Faulted",
+				"maintenance": "Maintenance",
+				"unavailable": "Unavailable",
+				"unknown": "Unknown"
+			},
+			"accessibility": {
+				"reservedForDisabled": "Reserved for PRM",
+				"accessibleNotReserved": "Accessible but not reserved for PRM",
+				"notAccessible": "Not accessible",
+				"unknownAccessibility": "Unknown accessibility"
+			},
+			"parkingType": {
+				"onStreet": "On street",
+				"parkingGarage": "Covered parking",
+				"undergroundGarage": "Underground parking",
+				"parkingLot": "Outdoor parking",
+				"unknown": "Unknown"
+			},
+			"facilities": {
+				"hotel": "Hotel",
+				"restaurant": "Restaurant",
+				"cafe": "Cafe",
+				"mall": "Shopping mall",
+				"supermarket": "Supermarket",
+				"sport": "Sports hall",
+				"recreationArea": "Recreation area",
+				"nature": "Park",
+				"museum": "Museum",
+				"bikeSharing": "Bike sharing",
+				"busStop": "Bus stop",
+				"taxiStand": "Taxi",
+				"tramStop": "Tram",
+				"metroStation": "Metro",
+				"trainStation": "Train",
+				"airport": "Airport",
+				"parkingLot": "Parking",
+				"carpoolParking": "Carpool station",
+				"fuelStation": "Discharge station",
+				"wifi": "Wifi"
+			},
+			"implantation": {
+				"street": "Street",
+				"publicParking": "Public parking",
+				"privateWithPublicAccess": "Private parking with public access",
+				"privateForCustomers": "Private parking reserved for customers",
+				"dedicatedFastCharging": "Dedicated fast charging station"
+			},
+			"currentType": {
+				"ac1Phase": "Single-phase",
+				"ac2Phase": "Two-phase",
+				"ac2PhaseSplit": "Split Phase",
+				"ac3Phase": "Three-phase",
+				"dc": "Direct current"
+			},
+			"format": {
+				"socket": "Socket",
+				"cable": "Attached cable"
+			},
+			"position": {
+				"left": "Left",
+				"center": "Center",
+				"right": "Right"
+			}
+		}
+	},
+	"terminal-create": "Create Terminal",
+	"export": "Export",
+	"table": {
+		"name": "Name",
+		"state": "State",
+		"address": "Address",
+		"entity": "Entity",
+		"status": "Status",
+		"actions": "Actions",
+		"refresh": "Refresh data",
+		"refreshShortcut": "Shortcut:",
+		"refreshShortcutKey": "Right Ctrl",
+		"loadMore": "Load more",
+		"underTable": {
+			"status": "Status",
+			"terminalName": "Serial Number/Nickname",
+			"connectionStatus": "Connection",
+			"actions": "Actions",
+			"terminalStatus": "Status",
+			"version": "Version",
+			"future": "In Installation",
+			"inService": "In Service",
+			"deleted": "Deleted",
+			"unknown": "Unknown",
+			"noTerminal": "No terminal is displayed?",
+			"addTerminal": "Click here to add a terminal",
+			"noStationFound": "No charging station found",
+			"noStationFoundText": "Try to search another name or address",
+			"lastDisconnected": "Disconnected on {{date}} at {{time}}",
+			"neverConnected": "Never connected",
+			"connected": "Connected"
+		}
+	},
+	"actions": {
+		"locate": "Locate",
+		"add": "Add Terminal",
+		"edit": "Edit",
+		"delete": "Delete",
+		"details": "View details",
+		"transactions": "View transactions",
+		"move": "Move"
+	},
+	"createUpdate": {
+		"askLink": "You don't have any terminals, Click here to add one"
+	},
+	"map": {
+		"hideMap": "Hide Map",
+		"showMap": "Show Map"
+	},
+	"filter": {
+		"search": {
+			"label": "Search:",
+			"placeholder": "Search by name, address or entity name"
+		},
+		"terminalConnection": {
+			"placeholder": "Terminal Connection",
+			"allConnexion": "All Connections",
+			"connected": "Connected",
+			"disconnected": "Disconnected"
+		},
+		"deployed": {
+			"placeholder": "Terminal Deployment",
+			"allDeployed": "All Deployments",
+			"future": "In Installation",
+			"outOfService": "Out of Service",
+			"inService": "In Service",
+			"deleted": "Deleted"
+		},
+		"terminalStatus": {
+			"placeholder": "Terminal Status",
+			"allStatus": "All Statuses",
+			"delete": "Deleted",
+			"inService": "In Service",
+			"future": "In Installation"
+		},
+		"connectorStatus": {
+			"placeholder": "Connector Status",
+			"available": "Available",
+			"faulted": "Faulted",
+			"charging": "Charging",
+			"preparing": "Preparing",
+			"finishing": "Finishing",
+			"reserved": "Reserved",
+			"unavailable": "Unavailable"
+		},
+		"entity": {
+			"placeholder": "Entities",
+			"allEntities": "All Entities"
+		},
+		"moreFilters": "More Filters",
+		"version": "Version",
+		"model": "Model",
+		"allModels": "All Models",
+		"faultedConnectors": "Terminals with faulted plugs"
+	},
+	"update": {
+		"title": "Edit Charging Pool",
+		"subtitle": "Modify the information below to update the pool",
+		"backButton": "Back",
+		"loading": "Loading...",
+		"errors": {
+			"nameRequired": "Name is required",
+			"entityRequired": "Entity is required",
+			"addressRequired": "Address is required",
+			"cityRequired": "City is required",
+			"pdlMaxLength": "PDL cannot exceed 14 characters",
+			"maxIntensityMin": "Maximum intensity must be greater than or equal to 0",
+			"emi3Pattern": "Invalid EMI3 code format",
+			"amperageMin": "Amperage must be greater than or equal to 0",
+			"floorRequired": "Floor is required for underground parking"
+		},
+		"general": {
+			"title": "General Information",
+			"name": "Name",
+			"deploymentStatus": "Deployment Status",
+			"deploymentStatusPlaceholder": "Select a status",
+			"entity": "Entity",
+			"entityPlaceholder": "Select an entity",
+			"entitySearch": "Search for an entity",
+			"entityOfPool": "Station's entity",
+			"noPermissionChange": "You don't have permission to change the entity.",
+			"description": "Description"
+		},
+		"location": {
+			"title": "Location",
+			"streetNumber": "Street Number",
+			"address": "Address",
+			"coordinates": "GPS Coordinates",
+			"latitude": "Latitude",
+			"longitude": "Longitude",
+			"selectOnMap": "Select on map",
+			"applyToAllTerminals": "Apply coordinates to all terminals",
+			"citySearch": "Search for a city",
+			"citySearchPlaceholder": "Search by city or postal code",
+			"citySearchInfo": "Enter at least 3 characters to start the search"
+		},
+		"gireve": {
+			"title": "Gireve",
+			"publish": "Publish on Gireve",
+			"emi3": "EMI3 Code",
+			"generateEmi3": "Generate EMI3 codes",
+			"emi3Format": "Format: XX*YYY*[P|S|E]0ZZZZZ (ex: FR*S27*P1SGA900044)"
+		},
+		"configuration": {
+			"title": "Configuration",
+			"parkingType": "Parking Type",
+			"parkingTypePlaceholder": "Select a type",
+			"implantation": "Implantation Type",
+			"implantationPlaceholder": "Select implantation type",
+			"accessibility": "Accessibility for PRM",
+			"accessibilityPlaceholder": "Select accessibility type",
+			"restriction": "Size restriction",
+			"isChargingWhenClosed": "Charging when closed",
+			"chargeBalancing": "Activate Charge Balancing",
+			"defaultLimit": "Default amperage limit for charge balancing"
+		},
+		"pricing": {
+			"title": "Pricing and Hours",
+			"pdl": "PDL",
+			"facilities": "Advantage(s)",
+			"facilitiesPlaceholder": "Select advantages",
+			"schedules": "Hours",
+			"schedulesPlaceholder": "Select hours",
+			"addSchedule": "Add new schedule",
+			"priceCosts": "Cost price",
+			"priceCostsPlaceholder": "Select a price",
+			"priceGroup": "Pricing",
+			"priceGroupPlaceholder": "Select a pricing",
+			"noPriceGroup": "No pricing",
+			"noPrice": "No price",
+			"unknownPrice": "Unknown price",
+			"originalPrice": "Original price",
+			"noPermissionChange": "You don't have permission to change the price.",
+			"noSchedule": "No schedule"
+		},
+		"ocpi": {
+			"title": "OCPI Configuration",
+			"cpo": "CPO",
+			"cpoPlaceholder": "Select a CPO",
+			"maxIntensity": "Max Intensity",
+			"noCpo": "No CPO",
+			"unknownCpo": "Unknown CPO",
+			"noPermissionChange": "You don't have permission to change the CPO."
+		},
+		"terminals": {
+			"title": "Charging Terminals",
+			"noTerminals": "No terminals associated with this pool",
+			"infoText": "Terminals associated with this charging pool. Only GPS coordinates and EMI3 code can be modified.",
+			"coordinates": "GPS Coordinates",
+			"emi3": "EMI3 Code",
+			"emi3Format": "Format: XX*YYY*[P|S|E]0ZZZZZ (ex: FR*S27*P1SGA900044*01)",
+			"latitude": "Latitude",
+			"longitude": "Longitude",
+			"selectOnMap": "Select on map",
+			"status-title": "Status",
+			"statusPlaceholder": "Select a status",
+			"status": {
+				"future": "In Installation",
+				"inService": "In Service",
+				"deleted": "Deleted"
+			},
+			"floor": "Floor",
+			"chargePoints": "Charge Points",
+			"noChargePoints": "No charge points associated with this terminal",
+			"chargePoint": "Point",
+			"amperageMax": "Max Intensity",
+			"priceGroup": "Price Group",
+			"priceGroupPlaceholder": "Select a price group",
+			"connectors": "Connectors",
+			"noConnectors": "No connectors associated with this charge point",
+			"amperage": "Max Intensity",
+			"noPermissionChange": "You don't have permission to modify this terminal.",
+			"noEmi3PermissionChange": "You don't have permission to modify the EMI3 code."
+		},
+		"buttons": {
+			"cancel": "Cancel",
+			"update": "Update"
+		},
+		"messages": {
+			"loadError": "Unable to load charging pool data",
+			"invalidId": "Invalid charging pool ID",
+			"updateSuccess": "The charging pool has been successfully updated",
+			"updateError": "Failed to update the charging pool",
+			"genericError": "An error occurred during the update",
+			"emi3Success": "EMI3 codes have been successfully generated taking indexes into account",
+			"emi3TooManyTerminals": "Warning: More than 9 terminals detected. Only the first 9 will have an incremented EMI3 code (P1 to P9).",
+			"validationError": "Validation Error",
+			"checkFields": "Please check the form fields",
+			"coordinatesApplied": "Pool coordinates have been applied to all terminals",
+			"noValidCoordinates": "No valid coordinates found for the pool",
+			"error": "Error",
+			"serverError": "Server Error",
+			"success": "Success"
+		}
+	},
+	"global-events": {
+		"title": "Global Events",
+		"search-by-terminal": "Search by terminal name",
+		"event-information": "List of events"
+	},
+	"legend": {
+		"availableCP": "Available Charging Point",
+		"unavailableCP": "Charging Point charging",
+		"faultedCP": "Charging Point in Error / unavailable",
+		"unknownCP": "Unknown Charging Point"
+	},
+	"confirmations": {
+		"deleteStation": {
+			"message": "Are you sure you want to delete this charging station?",
+			"header": "Delete Confirmation"
+		},
+		"deleteTerminal": {
+			"message": "Are you sure you want to delete this terminal?",
+			"header": "Delete Confirmation",
+			"accept": "Delete",
+			"reject": "Cancel"
+		}
+	},
+	"messages": {
+		"success": "Success",
+		"error": "Error",
+		"stationDeleted": "The charging station has been successfully deleted",
+		"stationDeleteError": "The charging station could not be deleted",
+		"terminalDeleted": "The terminal has been successfully deleted",
+		"terminalDeleteError": "The terminal could not be deleted"
+	},
+	"qrCode": {
+		"title": "QR Code Generation",
+		"terminal": "Terminal(s)",
+		"selectTerminals": "Select one or more terminals",
+		"ticketsUsed": "Number of tickets already used",
+		"ticketsPlaceholder": "Number of tickets",
+		"cancel": "Cancel",
+		"create": "Create QR Code"
+	},
+	"terminal-details": {
+		"deleted-warning": "The terminal has been deleted. You cannot make any modifications!",
+		"ground-resistance-warning": "Warning: The ground resistance of this terminal exceeds 100 ohms. Check the installation.",
+		"status": {
+			"connected": "Connected",
+			"disconnected": "Disconnected",
+			"public": "Public",
+			"gireve": "Gireve"
+		},
+		"details": {
+			"title": "Details",
+			"name": "Name",
+			"nickname": "Nickname",
+			"entity": "Entity",
+			"model": "Model",
+			"protocol": "Protocol",
+			"version": "Version",
+			"ground-resistance": "Ground (ohm)",
+			"max-intensity": "Max Intensity",
+			"intensity-error": "Intensity must be greater than 0",
+			"intensity-exceeded": "One or more charge points have an intensity higher than the maximum intensity of the terminal",
+			"sim": "SIM",
+			"sim-max-length": "SIM cannot exceed 22 characters",
+			"tpe": "TPE",
+			"tpe-max-length": "TPE cannot exceed 12 characters",
+			"ip": "IP",
+			"port": "Port",
+			"price-group": "Price Group",
+			"price-group-placeholder": "Select a price group",
+			"no-price-group": "No price group",
+			"unknown-price-group": "Unknown price group",
+			"view-price-group": "View price group details",
+			"parking-type": "Parking Type",
+			"parking-type-placeholder": "Select a parking type",
+			"parking-type": {
+				"along_motorway": "Along motorway",
+				"parking_garage": "Covered parking",
+				"parking_lot": "Outdoor parking",
+				"on_driveway": "On driveway",
+				"on_street": "On street",
+				"underground_garage": "Underground parking",
+				"unknown": "Unknown"
+			},
+			"floor-level": "Floor Level"
+		},
+		"location": {
+			"title": "Location",
+			"address": "Address",
+			"coordinates": "Location",
+			"select-on-map": "Select on map"
+		},
+		"technical": {
+			"title": "Technical Information",
+			"ip": "IP",
+			"port": "Port",
+			"firmware-last-update": "Firmware Last Update",
+			"charge-box-serial-number": "Charge Box Serial Number",
+			"charge-point-model": "Charge Point Model",
+			"charge-point-serial-number": "Charge Point Serial Number",
+			"charge-point-vendor": "Charge Point Vendor",
+			"meter-serial-number": "Meter Serial Number",
+			"iccid": "ICCID",
+			"imsi": "IMSI"
+		},
+		"buttons": {
+			"cancel": "Cancel",
+			"save": "Save",
+			"refresh": "Refresh"
+		},
+		"tabs": {
+			"summary": "Summary",
+			"configuration": "Configuration",
+			"statistics": "Statistics",
+			"notifications": "Notifications",
+			"events": "Events"
+		},
+		"notifications": {
+			"title": "Notification Settings",
+			"description": "Here are the notification settings configured for this terminal.",
+			"no-settings": "No notification settings found for this terminal.",
+			"no-notifications": "No notifications found for this terminal.",
+			"info": "These settings are read-only. To modify them, please go to your profile.",
+			"history-title": "Notification History",
+			"retention_policy": "Notifications are automatically deleted after 30 days unless they are archived or manually deleted.",
+			"table": {
+				"type": "Type",
+				"receive": "Receive",
+				"email": "Email",
+				"supervision": "Supervision"
+			},
+			"types": {
+				"BOOT_NOTIFICATION": {
+					"title": "Terminal Connection",
+					"description": "Notification when a terminal connects to the system"
+				},
+				"DOOR_OPENED": {
+					"title": "Door Opened",
+					"description": "Notification when a terminal door is successfully opened"
+				},
+				"CHARGE_STARTED": {
+					"title": "Charge Started",
+					"description": "Notification when a transaction starts"
+				},
+				"CONNECTOR_ERROR_SUMMARY": {
+					"title": "Connector Error Summary",
+					"description": "Daily summary listing connectors in error"
+				},
+				"CONNECTOR_STATUS_CHANGED": {
+					"title": "Connector Status Changed",
+					"description": "Notification when a connector status changes"
+				},
+				"CONNECTOR_RESERVATION_CANCELLED": {
+					"title": "Connector Reservation Cancelled",
+					"description": "Notification when a connector reservation is cancelled"
+				},
+				"CONNECTOR_RESERVED": {
+					"title": "Connector Reserved",
+					"description": "Notification when a connector is reserved"
+				},
+				"TERMINAL_OFFLINE": {
+					"title": "Terminal Offline",
+					"description": "Notification when a terminal has been offline for at least 4 hours"
+				}
+			},
+			"filters": {
+				"all": "All",
+				"unread": "Unread",
+				"read": "Read",
+				"active": "Active",
+				"archived": "Archived"
+			},
+			"history": {
+				"table": {
+					"title": "Title",
+					"content": "Content",
+					"type": "Type",
+					"status": "Status",
+					"date": "Date",
+					"actions": "Actions"
+				},
+				"status": {
+					"read": "Read",
+					"unread": "Unread",
+					"archived": "Archived"
+				},
+				"actions": {
+					"mark-read": "Mark as read",
+					"archive": "Archive",
+					"unarchive": "Unarchive"
+				}
+			}
+		},
+		"charge-point": {
+			"title": "Charge Point",
+			"max-intensity": "Max Intensity of point",
+			"intensity-error": "Intensity must be greater than 0",
+			"intensity-exceeded": "The intensity of this charge point exceeds the maximum intensity of the terminal",
+			"vip": "Priority (VIP)",
+			"vip-label": "Priority charge point",
+			"vip-tooltip": "This charge point has priority in load management",
+			"yes": "Yes",
+			"no": "No",
+			"connector-intensity-exceeded": "One or more connectors have an intensity higher than the maximum intensity of the charge point"
+		},
+		"connector": {
+			"title": "Connector",
+			"type": "Type",
+			"position": "Position",
+			"phases": "Current Type",
+			"max-voltage": "Max Voltage",
+      "max-intensity": "Max Intensity",
+      "max-electric-power": "Max Electric Power",
+			"intensity-error": "Intensity must be greater than 0",
+			"intensity-exceeded": "Intensity cannot exceed {{max}} A (charge point limit)",
+			"format": "Format",
+			"format-socket": "Socket",
+			"format-cable": "Attached cable"
+		},
+		"configuration": {
+			"select-menu": "Select a menu to display its configuration",
+			"internal": "Internal Configuration",
+			"search-placeholder": "Search by key name...",
+			"notifications": "Notifications",
+			"terminal-not-found": "Terminal not found. It seems the terminal has disconnected.",
+			"meter-values": "Select meter values",
+			"meter-value-options": {
+				"current-export": "Current Export",
+				"current-import": "Current Import",
+				"current-offered": "Current Offered",
+				"energy-active-export-register": "Energy Active Export Register",
+				"energy-active-import-register": "Energy Active Import Register",
+				"energy-reactive-export-register": "Energy Reactive Export Register",
+				"energy-reactive-import-register": "Energy Reactive Import Register",
+				"energy-active-export-interval": "Energy Active Export Interval",
+				"energy-active-import-interval": "Energy Active Import Interval",
+				"energy-reactive-export-interval": "Energy Reactive Export Interval",
+				"energy-reactive-import-interval": "Energy Reactive Import Interval",
+				"frequency": "Frequency",
+				"power-active-export": "Power Active Export",
+				"power-active-import": "Power Active Import",
+				"power-factor": "Power Factor",
+				"power-offered": "Power Offered",
+				"power-reactive-export": "Power Reactive Export",
+				"power-reactive-import": "Power Reactive Import",
+				"rpm": "RPM",
+				"soc": "SoC",
+				"temperature": "Temperature",
+				"voltage": "Voltage"
+			},
+			"restart-terminal": "Restart Terminal",
+			"restart-confirm": {
+				"header": "Restart Confirmation",
+				"message": "Are you sure you want to restart this terminal? This will interrupt all ongoing charging sessions.",
+				"accept": "Restart",
+				"reject": "Cancel"
+			}
+		},
+		"statistics": {
+			"sessions": "Started Sessions",
+			"average-duration": "Average Charging Time",
+			"total-revenue": "Total Revenue",
+			"connector-usage": "Connector Usage",
+			"no-data": "No data available",
+			"sessions-summary": "Sessions Summary"
+		},
+		"events": {
+			"title": "Terminal Events",
+			"filter-by-type": "Filter by type",
+			"filter-by-type-search": "Search for a type...",
+			"filter-by-category": "Filter by category",
+			"filter-by-category-search": "Search for a category...",
+			"clear-filters": "Clear filters",
+			"filters": "Filters",
+			"close-filters": "Close filters",
+			"id": "ID",
+			"event-type": "Event Type",
+			"category": "Category",
+			"event-data": "Data",
+			"event-information": "Event Information",
+			"created-at": "Created At",
+			"no-events": "No events found for this terminal",
+			"last-reload": "Last reload",
+			"reload": "Reload events",
+			"auto-reload-on": "Auto-reload ON",
+			"auto-reload-off": "Auto-reload OFF",
+			"auto-reload-on-tooltip": "Auto-reload is enabled (every 10s)",
+			"auto-reload-off-tooltip": "Auto-reload is disabled",
+			"categories": {
+				"SYSTEM": "System",
+				"REMOTE_ACTION": "Remote Action",
+				"USAGE": "Usage"
+			},
+			"types": {
+				"BOOT_NOTIFICATION": "Boot Notification",
+				"CONNECTOR_STATUS_CHANGED": "Connector Status Changed",
+				"TERMINAL_DISCONNECTED": "Terminal Disconnected",
+				"DOOR_OPENED": "Door Opened",
+				"CHARGE_STARTED": "Charge Started",
+				"CHARGE_COMPLETED": "Charge Completed",
+				"BADGE_PASS_ERROR": "Badge Pass Error",
+				"REMOTE_CHARGE_STARTED": "Remote Charge Started",
+				"REMOTE_CHARGE_COMPLETED": "Remote Charge Completed",
+				"SEND_LOCAL_LIST": "Send Local List",
+				"SEND_LOCAL_LIST_FAILED": "Send Local List Failed",
+				"REMOTE_CONNECTOR_AVAILABILITY_CHANGED": "Remote Connector Availability Changed",
+				"REMOTE_SOCKET_CLOSED": "Remote Socket Closed",
+				"REMOTE_RESET": "Remote Reset",
+				"DATA_TRANSFER": "Data Transfer",
+				"RESERVATION": "Reservation",
+				"REMOTE_CLEAR_CACHE": "Remote Clear Cache",
+				"REMOTE_CANCEL_RESERVATION": "Remote Cancel Reservation",
+				"CHARGING_PROFILE_SET": "Charging Profile Set",
+				"CONNECTOR_UNLOCKED": "Connector Unlocked",
+				"CONNECTOR_UNLOCK_FAILED": "Connector Unlock Failed",
+				"CONNECTOR_UNLOCK_NOT_SUPPORTED": "Connector Unlock Not Supported",
+				"CONNECTOR_UNLOCK_UNKNOWN_STATUS": "Connector Unlock Unknown Status",
+				"CONNECTOR_UNLOCK_INVALID_RESPONSE": "Connector Unlock Invalid Response",
+				"CONNECTOR_UNLOCK_NO_RESPONSE": "Connector Unlock No Response",
+				"OTHER": "Other"
+			},
+			"status": {
+				"success": "Success",
+				"rejected": "Rejected",
+				"not_supported": "Not Supported",
+				"message_sent": "Message Sent",
+				"accepted": "Accepted",
+				"refused": "Refused",
+				"scheduled": "Scheduled",
+				"unknown": "Unknown",
+				"pending": "Pending",
+				"on_going_reservation": "Ongoing Reservation",
+				"ongoing_reservation": "Ongoing Reservation",
+				"not_implemented": "Not Implemented",
+				"no_response": "No Response"
+			},
+			"availability": {
+				"Operative": "Operational",
+				"Inoperative": "Non-operational"
+			},
+			"labels": {
+				"data": "Data",
+				"data-hidden": "Data too long — click to view",
+				"status": "Status",
+				"connector": "Connector",
+				"availability": "Availability",
+				"date-time": "Date and Time",
+				"previous-connection-time": "Connection Time",
+				"firmware-version": "Firmware Version",
+				"opened-by": "Opened by",
+				"started-by": "Started by",
+				"closed-by": "Closed by",
+				"cancelled-by": "Cancelled by",
+				"requested-by": "Requested by",
+				"sent-by": "Sent by",
+				"message-id": "Message ID",
+				"transaction": "Transaction",
+				"badge": "Badge",
+				"duration": "Duration",
+				"type": "Type",
+				"error": "Error",
+				"disconnection-time": "Disconnection Time",
+				"erroneous-transaction": "Erroneous transaction"
+			},
+			"reset-type": {
+				"Soft": "Soft",
+				"Hard": "Hard"
+			},
+			"charging-profile": {
+				"kind": {
+					"Absolute": "Absolute",
+					"Recurring": "Recurring",
+					"Relative": "Relative"
+				},
+				"purpose": {
+					"TxProfile": "Transaction",
+					"ChargePointMaxProfile": "Charge Point Max",
+					"TxDefaultProfile": "Default Transaction"
+				},
+				"labels": {
+					"profile-type": "Profile Type",
+					"profile-purpose": "Profile Purpose",
+					"connector": "Connector",
+					"stack-level": "Stack Level",
+					"valid-from": "Valid From",
+					"valid-to": "Valid To",
+					"defined-by": "Defined By",
+					"terminal-id": "Terminal ID"
+				}
+			},
+			"click-to-see-data": "See data",
+			"data-tooltip": "Full data"
+		}
+	},
+	"addTerminal": {
+		"title": "Add Terminal(s)",
+		"description": "Assign one or more terminals to the charging station",
+		"placeholder": "Serial Number",
+		"save": "Save",
+		"search": "Search"
+	}
+}

@@ -1,0 +1,407 @@
+{
+  "common": {
+    "yes": "Yes",
+    "no": "No",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "save": "Save",
+    "close": "Close",
+    "search": "Search",
+    "toggle-navigation": "Toggle Navigation",
+    "app-title": "Supervision SGA Mercure",
+    "supervision": "Supervision",
+    "logo": "Logo",
+    "creation": "Creation",
+    "modification": "Modification",
+    "details": "Details",
+    "success": "Success",
+    "error": "Error"
+  },
+  "transactionChart": {
+    "title": "Transaction Chart",
+    "selectMeasure": "Select a measure",
+    "loading": "Loading data...",
+    "noData": "No data available for this type of measure",
+    "dateTime": "Date and time",
+    "stateOfCharge": "State of Charge (%)",
+    "phase": "Phase",
+    "total": "Total",
+    "downloadMetrics": "Download Metrics",
+    "toggleStartValue": "Show from zero (hide base counter)",
+    "startValue": "Start Value",
+    "stopValue": "Stop Value",
+    "measurands": {
+      "powerActiveImport": "Active power consumed by EV",
+      "energyActiveImportRegister": "Power consumed by EV",
+      "soc": "% of charge",
+      "voltage": "Voltage",
+      "currentImport": "Current",
+      "temperature": "Temperature",
+      "currentOffered": "Offered current",
+      "powerOffered": "Offered power"
+    }
+  },
+  "header": {
+    "search": "Search",
+    "notifications": {
+      "title": "Notifications",
+      "coming-soon": "Coming soon",
+      "no-notifications": "No notifications",
+      "mark-all-read": "Mark all as read",
+      "view-all": "View all",
+      "archive": "Archive notification",
+      "unarchive": "Unarchive notification",
+      "today": "Today",
+      "earlier": "Earlier",
+      "unread": "Unread",
+      "mark-as-unread": "Mark as unread",
+      "general": "General",
+      "archived": "Archived",
+      "filter": {
+        "inbox": "Inbox",
+        "general": "General",
+        "archived": "Archived"
+      }
+    },
+    "profile": {
+      "connected-as": "Connected as",
+      "menu": {
+        "notifications": "Notifications",
+        "my-account": "My account",
+        "logout": "Logout"
+      }
+    }
+  },
+  "profile": {
+    "notifications": {
+      "title": "Notification settings",
+      "description": "Manage your notification preferences and view your notification history.",
+      "settings_title": "Notification settings",
+      "loading": "Loading notification settings...",
+      "save_button": "Save preferences",
+      "disable_all_button": "Disable all notifications",
+      "email-disabled-warning": "Email settings cannot be changed at the moment. This option will be enabled later.",
+      "toast": {
+        "toggle-label": "Show pop-up notifications",
+        "toggle-description": "Enable or disable toast messages that briefly appear at the bottom of the screen to inform you about an event. Disable this option if you find these messages too intrusive."
+      },
+      "terminal_only": "Configurable only per charging station",
+      "not_globally_enabled": "This option is not available globally. You must enable it directly on the specific charging station.",
+      "fetch_error": {
+        "title": "Error",
+        "message": "Unable to retrieve notification settings."
+      },
+      "view": {
+        "settings": "Settings",
+        "history": "History"
+      },
+      "toggle": {
+        "receive": "Receive",
+        "email": "By email",
+        "supervision": "In the interface"
+      },
+      "table": {
+        "type": "Type",
+        "receive": "Receive",
+        "email": "Email",
+        "supervision": "Supervision"
+      },
+      "history": {
+        "loading": "Loading notifications...",
+        "no_notifications": "No notifications found.",
+        "history_fetch_error": {
+          "title": "Error",
+          "message": "Unable to retrieve the notification history."
+        },
+        "table": {
+          "title": "Title",
+          "content": "Content",
+          "type": "Type",
+          "status": "Status",
+          "date": "Date"
+        },
+        "status": {
+          "read": "Read",
+          "unread": "Unread",
+          "archived": "Archived"
+        },
+        "filters": {
+          "title": "Filters",
+          "date_range": "Period",
+          "start_date": "Start date",
+          "end_date": "End date",
+          "type": "Notification type",
+          "select_types": "Select types",
+          "reset": "Reset",
+          "apply": "Apply"
+        }
+      }
+    }
+  },
+  "station": {
+    "terminal-details": {
+      "notifications": {
+        "email-disabled-warning": "Emails cannot be modified at the moment. This option will be enabled later."
+      }
+    },
+    "global-events": {
+      "title": "Events",
+      "search-by-terminal": "Search by terminal",
+      "event-information": "List of events"
+    }
+  },
+  "sidebar": {
+    "navigation": {
+      "title": "Navigation",
+      "stations": "Stations",
+      "history": {
+        "title": "History",
+        "transaction": "Transaction History",
+        "discount": "Discount History",
+        "cbPayment": "CB Payment History",
+        "paypalPayment": "PayPal Payment History",
+        "lyraPayment": "Lyra Payment History",
+        "rapprochement": "Reconciliation History"
+      },
+      "stats": {
+        "favorites": "Favorites",
+        "connectors": "Connectors",
+        "badges": "Badges",
+        "cb": "Credit Cards",
+        "transactions": "Transactions",
+        "lyra": "Lyra Payments",
+      "admin": "ES Administration"},
+      "suctionVehicles": "Suction Vehicles",
+      "tickets": "Tickets",
+      "tags": "Tags",
+      "global-events": "Global events"
+    },
+    "administration": {
+      "title": "Administration",
+      "users": "Users",
+      "management": {
+        "title": "Management",
+        "models": "Models",
+        "tariffs": "Tariffs",
+        "entities": "Entities",
+        "cpo": "CPO",
+        "reservations": "Reservations",
+        "chargingProfiles": "Charging Profiles"
+      },
+      "assistance": {
+        "title": "Assistance",
+        "travels": "Travels",
+        "incidents": "Incidents"
+      },
+      "operations": {
+        "title": "Operations",
+        "changeAvailability": "Change Availability",
+        "modifyConfiguration": "Modify Configuration",
+        "retrieveConfiguration": "Retrieve Configuration",
+        "sendPermissions": "Send Permissions",
+        "dataTransfer": "Data Transfer",
+        "restart": "Restart",
+        "releaseConnector": "Release Connector",
+        "remoteStartNew": "Remote Start New",
+        "startDistribution": "Start Distribution",
+        "stopDistribution": "Stop Distribution",
+        "reserveConnector": "Reserve Connector",
+        "cancelReservation": "Cancel Reservation",
+        "clearCache": "Clear Cache",
+        "updateSoftware": "Update Software",
+        "getCompositeSchedule": "Get Composite Schedule",
+        "setCompositeSchedule": "Set Composite Schedule",
+        "clearChargingProfile": "Clear Charging Profile",
+        "getDiagnostics": "Get Diagnostics",
+        "setChargingProfile": "Set Charging Profile",
+        "closeSocket": "Close Socket",
+        "triggerMessage": "Trigger Message"
+      }
+    },
+    "boats": {
+      "title": "Boats",
+      "boats": "Boats",
+      "shipowners": "Shipowners"
+    },
+    "supervision": {
+      "title": "Supervision",
+      "apiKeys": "API Keys"
+    },
+    "ocpi": {
+      "title": "OCPI"
+    }
+  },
+  "footer": {
+    "tooltip": {
+      "trad": "Change language",
+      "updateNote": "Update notes",
+      "Rgpd-Cgu": "GDPR & Terms of Service"
+    }
+  },
+  "permissions": {
+    "actions": {
+      "READ": "Allows viewing information without being able to modify it",
+      "WRITE": "Allows creating new items in this category",
+      "UPDATE": "Allows modifying existing information",
+      "DELETE": "Allows permanently deleting items",
+      "ASSIGN": "Allows assigning or attributing items to other entities or users",
+      "DOWNLOAD": "Allows downloading data as files",
+      "ACTIONS": "Allows performing specific actions on resources"
+    },
+    "attributes": {
+      "SEE_TECHNICAL": "Allows viewing technical information of a terminal",
+      "PLUG_ERROR": "Allow viewing error details of a terminal's plug"
+    },
+    "resources": {
+      "login": {
+        "ACTIONS": "Allow privete user to login to the supervision"
+      },
+      "terminal": {
+        "READ": "Allows viewing terminals",
+        "WRITE": "Allows creating new terminals",
+        "UPDATE": "Allows modifying existing terminals",
+        "DELETE": "Allows deleting terminals",
+        "ACTIONS": "Allows performing specific actions on terminals"
+      },
+      "remote_operations": {
+        "READ": "Allows viewing remote operations"
+      },
+      "reservations": {
+        "READ": "Allows viewing reservations"
+      },
+      "apikeys": {
+        "READ": "Allows viewing API keys"
+      },
+      "charging_pools": {
+        "READ": "Allows viewing charging stations",
+        "WRITE": "Allows creating new charging stations",
+        "UPDATE": "Allows modifying existing charging stations",
+        "DELETE": "Allows deleting charging stations"
+      },
+      "chargingprofiles": {
+        "READ": "Allows viewing charging profiles",
+        "WRITE": "Allows creating new charging profiles",
+        "UPDATE": "Allows modifying existing charging profiles"
+      },
+      "transactions": {
+        "UPDATE": "Allows modifying transactions",
+        "ACTIONS": "Allows performing specific actions on transactions"
+      },
+      "entities": {
+        "READ": "Allows viewing entities",
+        "WRITE": "Allows creating new entities",
+        "UPDATE": "Allows modifying existing entities",
+        "DELETE": "Allows deleting entities"
+      },
+      "tags": {
+        "READ": "Allows viewing badges",
+        "WRITE": "Allows creating new badges",
+        "UPDATE": "Allows modifying existing badges",
+        "DELETE": "Allows deleting badges",
+        "ACTIONS": "Allows blocking or unblocking a badge"
+      },
+      "tags_assignments": {
+        "DELETE": "Allows removing a badge assignment from a user"
+      },
+      "tickets": {
+        "READ": "Allows viewing tickets",
+        "WRITE": "Allows creating new tickets",
+        "UPDATE": "Allows modifying existing tickets (admin only)"
+      },
+      "cpo": {
+        "READ": "Allows viewing Charge Point Operators (CPO)",
+        "WRITE": "Allows creating new Charge Point Operators (CPO)",
+        "UPDATE": "Allows modifying existing Charge Point Operators (CPO)",
+        "DELETE": "Allows deleting Charge Point Operators (CPO)"
+      },
+      "ocpi_credentials": {
+        "READ": "Allows viewing OCPI credentials",
+        "WRITE": "Allows creating new OCPI credentials",
+        "UPDATE": "Allows modifying existing OCPI credentials",
+        "DELETE": "Allows deleting OCPI credentials"
+      },
+      "users": {
+        "READ": "Allows viewing users",
+        "WRITE": "Allows creating new users",
+        "UPDATE": "Allows modifying existing users",
+        "DELETE": "Allows deleting users"
+      },
+      "models": {
+        "READ": "Allows viewing station models",
+        "WRITE": "Allows creating new station models",
+        "UPDATE": "Allows modifying existing station models",
+        "DELETE": "Allows deleting station models"
+      },
+      "tariffs": {
+        "READ": "Allows viewing tariffs",
+        "WRITE": "Allows creating new tariffs",
+        "UPDATE": "Allows modifying existing tariffs",
+        "DELETE": "Allows deleting tariffs"
+      },
+      "travels": {
+        "READ": "Allows viewing travels",
+        "WRITE": "Allows creating new travels",
+        "UPDATE": "Allows modifying existing travels",
+        "DELETE": "Allows deleting travels",
+        "DOWNLOAD": "Allows downloading travel data"
+      },
+      "incidents": {
+        "READ": "Allows viewing incidents",
+        "WRITE": "Allows creating new incidents",
+        "UPDATE": "Allows modifying existing incidents",
+        "DELETE": "Allows deleting incidents"
+      },
+      "boats": {
+        "READ": "Allows viewing boats and water statistics in \"Transactions\"",
+        "WRITE": "Allows creating new boats",
+        "UPDATE": "Allows modifying existing boats",
+        "DELETE": "Allows deleting boats"
+      },
+      "shipowners": {
+        "READ": "Allows viewing shipowners"
+      },
+      "charge_balancing": {
+        "UPDATE": "Allows viewing and configuring charge balancing on charging stations"
+      },
+      "illegal_parked_vehicles": {
+        "READ": "Allows viewing suction vehicles"
+      },
+      "stats_favorites": {
+        "READ": "Allows viewing favorite stations statistics"
+      },
+      "stats_connectors": {
+        "READ": "Allows viewing connector usage statistics"
+      },
+      "stats_badges": {
+        "READ": "Allows viewing badge usage statistics"
+      },
+      "stats_cb": {
+        "READ": "Allows viewing credit card payment statistics"
+      },
+      "stats_transactions": {
+        "READ": "Allows viewing charging transaction statistics"
+      },
+      "stats_lyra": {
+        "READ": "Allows viewing Lyra payment statistics"
+      },
+      "history_transactions": {
+        "READ": "Allows viewing charging transaction history"
+      },
+      "history_cb_payments": {
+        "READ": "Allows viewing credit card payment history"
+      },
+      "history_paypal_payments": {
+        "READ": "Allows viewing PayPal payment history"
+      },
+      "history_lyra_payments": {
+        "READ": "Allows viewing Lyra payment history"
+      },
+      "history_discounts": {
+        "READ": "Allows viewing discount history"
+      },
+      "history_rapprochement": {
+        "READ": "Allows viewing reconciliation history"
+      }
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+    "title": "CB Payment History",
+    "table": {
+      "id": "#",
+      "amount": "Amount",
+      "timestamp": "Date",
+      "content": "Content",
+      "terminalName": "Terminal",
+      "connectorNum": "Connector"
+    },
+    "actions": {
+      "viewContent": "View content"
+    },
+    "contentDialog": {
+      "title": "Payment content",
+      "close": "Close"
+    }
+  }

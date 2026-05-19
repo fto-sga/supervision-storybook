@@ -1,0 +1,22 @@
+{
+  "title": "Move Terminal",
+  "description": "Move terminal '{{terminalName}}' from station {{poolName}}",
+  "selectStation": "Select the new charging station",
+  "placeholder": "Select a station",
+  "note": "Note: GPS coordinates will be reset to match those of the charging pool.",
+  "buttons": {
+    "cancel": "Cancel",
+    "move": "Move"
+  },
+  "messages": {
+    "success": {
+      "title": "Move Successful",
+      "detail": "Terminal moved successfully"
+    },
+    "error": {
+      "title": "Error",
+      "detail": "Error while moving the terminal",
+      "selection": "Please select a terminal and a station"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "startCharge": "Démarrer une charge",
+  "stopCharge": "Arrêter une charge",
+  "changeState": "Changer l'état",
+  "adjustCharge": "Ajuster la charge",
+  "openTrap": "Ouvrir la trappe",
+  "noAction": "Aucun action de disponible",
+  "missingAmperageConfig": "Configuration d'intensité manquante. Veuillez configurer les intensité de la borne.",
+  "errorCodes": {
+    "OtherError": "Une erreur est survenue",
+    "NoError": "Aucune erreur",
+    "ConnectorLockFailure": "Le connecteur ne peut pas etre bloqué ou débloqué",
+    "EVCommunicationError": "Erreur de communication avec le véhicule",
+    "GroundFailure": "Le disjoncteur de défaut à la terre a été activé",
+    "HighTemperature": "La température dans la borne de recharge est trop élevée",
+    "InternalError": "Erreur dans un composant matériel ou logiciel interne",
+    "OverCurrentFailure": "Le dispositif de protection contre les surintensités s'est déclenché",
+    "OverVoltage": "La tension a dépassé un niveau acceptable",
+    "UnderVoltage": "La tension est tombée en dessous d'un niveau acceptable",
+    "PowerMeterFailure": "Erreur de lecture du compteur d'énergie",
+    "WeakSignal": "La borne signale un signal faible (WLAN, LAN, etc.)"
+  }
+}

@@ -1,0 +1,122 @@
+{
+	"title": "Trips List",
+	"create-btn": "Add trip",
+	"table": {
+		"id": "#",
+		"date": "Trip date",
+		"createdAt": "Creation date",
+		"updatedAt": "Last updated",
+		"technician": "Technician",
+		"details": "Details",
+		"incidentCount": "Number of incidents"
+	},
+	"actions": {
+		"edit": "Edit",
+		"delete": "Delete",
+		"download": "Download",
+		"viewIncident": "View incidents",
+		"viewReports": "View reports"
+	},
+	"create-update": {
+		"title": {
+			"add": "Add trip",
+			"edit": "Edit trip"
+		},
+		"subtitle": {
+			"add": "Fill in the information below to create a trip",
+			"edit": "Fill in the information below to edit a trip"
+		},
+		"back": "Back",
+		"form": {
+			"technician": {
+				"label": "Technician",
+				"placeholder": "Select a technician",
+				"emptyFilter": "No results found",
+				"emptyMessage": "Start typing to search",
+				"filterPlaceholder": "Search a technician",
+				"required": "The technician is required"
+			},
+			"date": {
+				"label": "Trip date",
+				"required": "The date is required"
+			},
+			"details": {
+				"label": "Details"
+			},
+			"submit": "Execute"
+		},
+		"map": {
+			"show": "Show map",
+			"hide": "Hide map"
+		},
+		"search": {
+			"global": "Global search",
+			"simple": "Search"
+		},
+		"urgency": {
+			"notUrgent": "Not Urgent",
+			"urgent": "Urgent",
+			"veryUrgent": "Very Urgent",
+			"placeholder": "Select urgency",
+			"all": "All urgencies"
+		},
+		"status": {
+			"placeholder": "Select tracking status",
+			"resolved": "Resolved",
+			"unresolved": "Unresolved",
+			"all": "All statuses",
+			"INTERVENTION_A_PREVOIR": "Intervention planned",
+			"A_SURVEILLER": "To monitor",
+			"VERIFICATION_BE_DEMANDEE": "BE verification requested",
+			"RESOLUTION_AUTOMATIQUE": "Automatic resolution",
+			"MAINTENEUR_A_PREVENIR": "Maintainer to notify",
+			"MAINTENEUR_PREVENU": "Maintainer notified",
+			"EN_ATTENTE_DEVIS_SIGNE": "Waiting for signed quote",
+			"EN_ATTENTE_PIECES": "Waiting for parts",
+			"DEPLACEMENT_SGA_IMPOSSIBLE": "SGA travel impossible",
+				"DEPLACEMENT_SGA_NON_POSSIBLE": "SGA travel not possible"
+		},
+		"table": {
+			"todo": "To do",
+			"urgency": "Urgency/Tracking status",
+			"date": "Date",
+			"terminal": "Terminal",
+			"address": "Address",
+			"description": "Description",
+			"resolved": "Resolved",
+			"yes": "Yes",
+			"no": "No",
+			"noIncidents": "No incidents available",
+			"terminalProblem": "Terminal problem description"
+		},
+		"incidents": "Incidents",
+		"exportModal": {
+			"header": "Export station report",
+			"headers": "Export station reports",
+			"title": "Reports for trip on",
+			"technician": "Technician",
+			"chargingPool": "Concerned station",
+			"chargingPools": "Concerned stations",
+			"exportAll": "Export all",
+			"export": "Export",
+			"name": "Name",
+			"address": "Address",
+			"noIncidents": "No incidents resolved for this intervention.",
+			"close": "Close",
+			"noTravelData": "Trip data not found."
+		},
+	 	"errors": {
+ 		"loadIncidents": "Unable to load incidents",
+ 		"loadTravelDetails": "Unable to load trip details",
+ 		"loadUsers": "Unable to load users",
+ 		"selectTechnicianAndDate": "Please select a technician and a date",
+ 		"error": "Error",
+ 		"success": "Success",
+ 		"travelCreated": "Trip created successfully",
+ 		"travelUpdated": "Trip updated successfully",
+ 		"travelNotFound": "Trip not found.",
+ 		"createFailed": "Failed to create trip.",
+ 		"updateFailed": "Failed to update trip."
+ 	}
+	}
+}

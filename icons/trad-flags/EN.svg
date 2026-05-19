@@ -1,0 +1,73 @@
+  <svg width="width" height="height" class="iconClass" id="Calque_1"
+        xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+        viewBox="0 0 100 60" style="enable-background:new 0 0 100 60;" xml:space="preserve">
+    <style>
+        .st0 {
+            clip-path: url(#SVGID_00000111896439516332108620000017923220477121639605_);
+            fill: #012169;
+        }
+
+        .st1 {
+            clip-path: url(#SVGID_00000111896439516332108620000017923220477121639605_);
+            stroke: #FFFFFF;
+            stroke-width: 12;
+            stroke-miterlimit: 80;
+        }
+
+        .st2 {
+            clip-path: url(#SVGID_00000111896439516332108620000017923220477121639605_);
+        }
+
+        .st3 {
+            clip-path: url(#SVGID_00000127026943679412312150000015078731138975723940_);
+            stroke: #C8102E;
+            stroke-width: 8;
+            stroke-miterlimit: 80;
+        }
+
+        .st4 {
+            clip-path: url(#SVGID_00000111896439516332108620000017923220477121639605_);
+            fill: #C8102E;
+            stroke: #FFFFFF;
+            stroke-width: 4;
+            stroke-miterlimit: 80;
+        }
+    </style>
+    <g>
+        <defs>
+            <path id="SVGID_1_"
+                    d="M90,60H10C4.5,60,0,55.5,0,50l0-40C0,4.5,4.5,0,10,0l80,0c5.5,0,10,4.5,10,10v40C100,55.5,95.5,60,90,60z"
+            />
+        </defs>
+        <clipPath id="SVGID_00000060021474511293777040000013533187950952968098_">
+            <use xlink:href="#SVGID_1_" style="overflow:visible;" />
+        </clipPath>
+        <path style="clip-path:url(#SVGID_00000060021474511293777040000013533187950952968098_);fill:#012169;"
+                d="M0,0v60h100V0H0z" />
+
+        <path
+            style="clip-path:url(#SVGID_00000060021474511293777040000013533187950952968098_);stroke:#FFFFFF;stroke-width:12;stroke-miterlimit:80;"
+            d="
+            M0,0l100,60 M100,0L0,60" />
+        <g style="clip-path:url(#SVGID_00000060021474511293777040000013533187950952968098_);">
+            <defs>
+                <polygon id="SVGID_00000168080064560267648280000012896213187345503384_" points="50,30 100,30 100,60 50,30 50,60 0,60 50,30
+                    0,30 0,0 50,30 50,0 100,0 			" />
+            </defs>
+            <clipPath id="SVGID_00000047741682314642722860000011191143718677367949_">
+                <use xlink:href="#SVGID_00000168080064560267648280000012896213187345503384_"
+                        style="overflow:visible;" />
+            </clipPath>
+
+            <path
+                style="clip-path:url(#SVGID_00000047741682314642722860000011191143718677367949_);stroke:#C8102E;stroke-width:8;stroke-miterlimit:80;"
+                d="
+                M0,0l100,60 M100,0L0,60" />
+        </g>
+
+        <path
+            style="clip-path:url(#SVGID_00000060021474511293777040000013533187950952968098_);fill:#C8102E;stroke:#FFFFFF;stroke-width:4;stroke-miterlimit:80;"
+            d="
+            M-2,22h44V-2h16v24h44v16H58v24H42V38H-2V22z" />
+    </g>
+</svg>

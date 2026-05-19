@@ -1,0 +1,98 @@
+{
+	"title": "Liste des entités",
+	"create-btn": "Ajouter une entité",
+	"columns": "Colonnes",
+	"search": {
+		"placeholder": "Rechercher une entité"
+	},
+	"columns_selected": "{{0}} colonnes sélectionnées",
+	"table": {
+		"name": "Entités",
+		"createdAt": "Date de création",
+		"updatedAt": "Date de modification",
+		"noData": "Aucune entité trouvée"
+	},
+	"actions": {
+		"edit": "Editer",
+		"delete": "Supprimer"
+	},
+	"messages": {
+    "error": {
+      "error": "Erreur",
+      "load": "Impossible de charger les entités",
+      "delete": "Impossible de supprimer l'entité",
+      "delete_summary": "Impossible de supprimer",
+      "delete_entity_1": "Il est impossible de supprimer l'entité 1",
+      "delete_not_found": "Impossible de supprimer l'entité: Entité non trouvé ou déjà supprimé",
+      "delete_error": "Une erreur s'est produite lors de la suppression",
+      "delete_missing_id": "Impossible de supprimer l'entité : ID manquant",
+      "node_key_undefined": "Clé du nœud indéfinie"
+		},
+		"success": {
+			"success": "Succès",
+			"delete_summary": "Entité supprimée avec succès",
+			"delete_detail": "L'entité a été supprimée avec succès."
+		},
+		"confirm": {
+			"delete_message": "Êtes-vous sûr de vouloir supprimer cette entité ? Veuillez vous assurer que :<br><br>- Aucune station n'est liée à cette entité<br>- Aucun utilisateur n'est lié à cette entité<br>- Aucun horaire n'est lié à cette entité<br>- Aucun prix coûtant n'est lié à cette entité<br>- Aucun badge n'est lié à cette entité<br><br>Si l'une de ces dépendances existe, la suppression ne fonctionnera pas.",
+			"delete_header": "Suppression de l'entité {{name}}",
+			"delete_accept": "Supprimer",
+			"delete_reject": "Annuler"
+		}
+	},
+	"mobile": {
+		"select_entity": "Sélectionnez une entité à consulter",
+		"created_at": "Créé le :",
+		"updated_at": "Mis à jour le :",
+		"edit": "Modifier",
+		"delete": "Supprimer"
+	},
+	"create-update": {
+		"title": {
+			"add": "Création d'une entité",
+			"edit": "Modification d'une entité"
+		},
+		"subtitle": {
+			"add": "Remplissez les informations pour créer une entité",
+			"edit": "Remplissez les informations pour modifier une entité"
+		},
+		"back": "Retour",
+		"form": {
+			"entity-name": "Nom de l'entité",
+			"parent-entity": "Entité parente",
+			"image": "Image (optionnel, max 1Mo)",
+			"drop-text": "Cliquez ou glissez un fichier ici",
+			"image-format": "PNG, JPG jusqu'à 1MB",
+			"image-note": "L'image remplacera le logo SGA Mercure actuel",
+			"preview": "Aperçu"
+		},
+		"validation": {
+			"name-required": "Le nom est requis",
+			"name-minlength": "Le nom doit contenir au moins 2 caractères",
+			"name-exists": "Une entité avec ce nom existe déjà dans ce niveau",
+			"parent-required": "L'entité parente est requise",
+			"self-parent": "Vous ne pouvez pas définir l'entité comme son propre parent",
+			"child-parent": "Vous ne pouvez pas définir une entité enfant comme parent"
+		},
+		"placeholder": {
+			"select-parent": "Sélectionner une entité parente",
+			"no-entity-found": "Aucune entité trouvée",
+			"filter": "Rechercher une entité",
+			"name": "Entrez le nom de l'entité"
+		},
+		"submit": {
+			"create": "Créer l'entité",
+			"edit": "Modifier l'entité"
+		},
+		"errors": {
+			"image-size": "La taille de l'image ne doit pas dépasser 1MB",
+			"image-processing": "Erreur lors du traitement de l'image",
+			"success": "Succès",
+			"entity-created": "L'entité a été créée avec succès",
+			"entity-updated": "L'entité a été modifiée avec succès",
+			"error": "Erreur",
+			"create-failed": "Impossible de créer l'entité",
+			"update-failed": "Impossible de modifier l'entité"
+		}
+	}
+}

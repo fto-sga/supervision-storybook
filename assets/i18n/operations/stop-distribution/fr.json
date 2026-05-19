@@ -1,0 +1,20 @@
+{
+  "title": {
+    "add": "Arrêter une distribution"
+  },
+  "subtitle": {
+    "add": "Arrête une distribution sur une borne"
+  },
+  "transactions": "Transactions",
+  "transactionsPlaceholder": "Sélectionnez une ou plusieurs transactions",
+  "noTransactions": "Aucune transaction disponible",
+  "transactionsRequired": "Veuillez sélectionner au moins une transaction",
+  "execute": "Exécuter",
+  "success": "Succès",
+  "error": "Erreur",
+  "invalidForm": "Le formulaire est invalide",
+  "noTransactionsSelected": "Aucune transaction sélectionnée",
+  "stopSuccess": "Les transactions ont bien été arrêtées : '{{ids}}'",
+  "stopPending": "Le message a bien été envoyé à la borne mais celle-ci n'as pas encore été traitée",
+  "stopError": "Les transactions n'ont pas pu être arrêtées : '{{ids}}'"
+}

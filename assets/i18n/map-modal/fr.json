@@ -1,0 +1,8 @@
+{
+	"title": "Sélectionner un emplacement",
+	"loading": "Chargement de la carte...",
+	"buttons": {
+		"cancel": "Annuler",
+		"confirm": "Confirmer"
+	}
+}

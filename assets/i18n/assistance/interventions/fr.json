@@ -1,0 +1,105 @@
+{
+	"title": "Liste des interventions",
+	"create-btn": "Ajouter une intervention",
+	"table": {
+		"id": "#",
+		"date": "Date",
+		"technician": "Technicien",
+		"plannedStart": "Début prévu",
+		"plannedEnd": "Fin prévue",
+		"actualStart": "Début réel",
+		"actualEnd": "Fin réelle",
+		"incident": "Incident",
+		"terminal": "Borne"
+	},
+	"create-update": {
+		"title": {
+			"add": "Planifier une intervention",
+			"edit": "Modifier une intervention"
+		},
+		"subtitle": {
+			"add": "Remplissez les informations ci-dessous pour planifier une intervention",
+			"edit": "Remplissez les informations ci-dessous pour modifier l'intervention"
+		},
+		"back": "Retour",
+		"form": {
+			"technician": "Technicien",
+			"technicianPlaceholder": "Sélectionner un technicien",
+			"interventionDate": "Date d'intervention",
+			"interventionDatePlaceholder": "Sélectionner une date",
+			"plannedStartAt": "Heure de début",
+			"plannedEndAt": "Heure de fin",
+			"submit": "Planifier",
+			"submitEdit": "Mettre à jour"
+		},
+		"map": {
+			"show": "Afficher la carte",
+			"hide": "Masquer la carte",
+			"filter": {
+				"enabled": "Filtrer sur la carte",
+				"disabled": "Filtrer sur la carte"
+			}
+		},
+		"search": {
+			"global": "Recherche globale",
+			"simple": "Recherche"
+		},
+		"urgency": {
+			"notUrgent": "Non Urgent",
+			"urgent": "Urgent",
+			"veryUrgent": "Très Urgent",
+			"placeholder": "Sélectionner l'urgence",
+			"0": "Non Urgent",
+			"1": "Urgent",
+			"2": "Très Urgent"
+		},
+		"table": {
+			"todo": "Sélectionner",
+			"urgency": "Urgence",
+			"urgencySuivi": "Urgence / Suivi de statut",
+			"date": "Date",
+			"terminal": "Borne",
+			"address": "Adresse",
+			"description": "Description",
+			"resolved": "Résolu",
+			"yes": "Oui",
+			"no": "Non",
+			"noIncidents": "Aucun incident disponible",
+			"terminalProblem": "Description du problème de la borne"
+		},
+		"incidents": "Incidents",
+		"errors": {
+			"loadIncidents": "Impossible de charger les incidents",
+			"loadIntervention": "Impossible de charger les détails de l'intervention",
+			"loadUsers": "Impossible de charger les utilisateurs",
+			"selectTechnicianAndDate": "Veuillez sélectionner un technicien, une date et des heures",
+			"error": "Erreur",
+			"success": "Succès",
+			"interventionCreated": "Intervention créée avec succès",
+			"interventionsCreated": "{{count}} intervention(s) créée(s) avec succès",
+			"interventionUpdated": "Intervention modifiée avec succès",
+			"interventionNotFound": "Intervention introuvable.",
+			"createFailed": "Échec de la création de l'intervention.",
+			"updateFailed": "Échec de la modification de l'intervention.",
+			"partialSuccess": "Création partielle",
+			"someInterventionsFailed": "{{success}} intervention(s) créée(s), {{failed}} échec(s)."
+		}
+	},
+	"followUpStatus": {
+		"placeholder": "Sélectionner le statut de suivi",
+		"INTERVENTION_A_PREVOIR": "Intervention à prévoir",
+		"A_SURVEILLER": "À surveiller",
+		"VERIFICATION_BE_DEMANDEE": "Vérification BE demandée",
+		"AUTO": "Automatique",
+		"MAINTENEUR_A_PREVENIR": "Mainteneur à prévenir",
+		"MAINTENEUR_PREVENU": "Mainteneur prévenu",
+		"EN_ATTENTE_DEVIS_SIGNE": "En attente devis signé",
+		"EN_ATTENTE_PIECES": "En attente de pièces",
+		"DEPLACEMENT_SGA_NON_POSSIBLE": "Déplacement SGA non possible"
+	},
+	"actions": {
+		"edit": "Modifier",
+		"delete": "Supprimer",
+		"viewIncident": "Voir l'incident"
+	}
+}

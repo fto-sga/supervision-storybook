@@ -1,0 +1,14 @@
+{
+  "title": "Illegally Parked Cars",
+  "table": {
+    "id": "#",
+    "terminalName": "Terminal",
+    "address": "Address",
+    "resume": "Situation"
+  },
+  "mobile": {
+    "terminal": "Terminal",
+    "city": "City",
+    "count": "Count"
+  }
+}

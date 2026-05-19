@@ -1,0 +1,98 @@
+{
+	"title": "Entities List",
+	"create-btn": "Add Entity",
+	"columns": "Columns",
+	"search": {
+		"placeholder": "Search for an entity"
+	},
+	"columns_selected": "{{0}} columns selected",
+	"table": {
+		"name": "Entities",
+		"createdAt": "Creation Date",
+		"updatedAt": "Update Date",
+		"noData": "No entities found"
+	},
+	"actions": {
+		"edit": "Edit",
+		"delete": "Delete"
+	},
+	"messages": {
+    "error": {
+      "error": "Error",
+      "load": "Unable to load entities",
+      "delete": "Unable to delete entity",
+      "delete_summary": "Unable to delete",
+      "delete_entity_1": "It is not possible to delete entity 1",
+      "delete_not_found": "Unable to delete entity: Entity not found or already deleted",
+      "delete_error": "An error occurred during deletion",
+      "delete_missing_id": "Unable to delete entity: Missing ID",
+      "node_key_undefined": "Node key is undefined"
+		},
+		"success": {
+			"success": "Success",
+			"delete_summary": "Entity deleted successfully",
+			"delete_detail": "The entity has been deleted successfully."
+		},
+		"confirm": {
+			"delete_message": "Are you sure you want to delete this entity? Please ensure that:<br><br>- No stations are linked to this entity<br>- No users are linked to this entity<br>- No schedules are linked to this entity<br>- No cost prices are linked to this entity<br>- No badges are linked to this entity<br><br>If any of these dependencies exist, the deletion will not work.",
+			"delete_header": "Delete entity {{name}}",
+			"delete_accept": "Delete",
+			"delete_reject": "Cancel"
+		}
+	},
+	"mobile": {
+		"select_entity": "Select an entity to view",
+		"created_at": "Created on:",
+		"updated_at": "Updated on:",
+		"edit": "Edit",
+		"delete": "Delete"
+	},
+	"create-update": {
+		"title": {
+			"add": "Create Entity",
+			"edit": "Edit Entity"
+		},
+		"subtitle": {
+			"add": "Fill in the information to create an entity",
+			"edit": "Fill in the information to edit an entity"
+		},
+		"back": "Back",
+		"form": {
+			"entity-name": "Entity Name",
+			"parent-entity": "Parent Entity",
+			"image": "Image (optional, max 1MB)",
+			"drop-text": "Click or drag a file here",
+			"image-format": "PNG, JPG up to 1MB",
+			"image-note": "The image will replace the current SGA Mercure logo",
+			"preview": "Preview"
+		},
+		"validation": {
+			"name-required": "Name is required",
+			"name-minlength": "Name must be at least 2 characters long",
+			"name-exists": "An entity with this name already exists at this level",
+			"parent-required": "Parent entity is required",
+			"self-parent": "You cannot set the entity as its own parent",
+			"child-parent": "You cannot set a child entity as the parent"
+		},
+		"placeholder": {
+			"select-parent": "Select a parent entity",
+			"no-entity-found": "No entity found",
+			"filter": "Search for an entity",
+			"name": "Enter the entity name"
+		},
+		"submit": {
+			"create": "Create Entity",
+			"edit": "Update Entity"
+		},
+		"errors": {
+			"image-size": "Image size must not exceed 1MB",
+			"image-processing": "Error processing image",
+			"success": "Success",
+			"entity-created": "Entity created successfully",
+			"entity-updated": "Entity updated successfully",
+			"error": "Error",
+			"create-failed": "Failed to create entity",
+			"update-failed": "Failed to update entity"
+		}
+	}
+}

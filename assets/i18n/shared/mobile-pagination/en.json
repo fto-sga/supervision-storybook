@@ -1,0 +1,11 @@
+{
+  "page": "Page",
+  "of": "of",
+  "previous_page": "Previous page",
+  "next_page": "Next page",
+  "select_page": "Select a page",
+  "page_number": "Page number",
+  "page_number_error": "Page number must be between 1 and {{max}}.",
+  "cancel": "Cancel",
+  "validate": "Confirm"
+}

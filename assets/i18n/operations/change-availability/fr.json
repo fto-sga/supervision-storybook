@@ -1,0 +1,40 @@
+{
+	"title": {
+		"add": "Modifier la disponibilité"
+	},
+	"subtitle": {
+		"add": "Modifie la disponibilité d'un terminal."
+	},
+	"terminal": "Terminal",
+	"terminalPlaceholder": "Rechercher un terminal...",
+	"noTerminals": "Aucune borne en ligne actuellement",
+	"connector": "Numéro de connecteur",
+	"connectorPlaceholder": "Sélectionner un connecteur",
+	"availability": "Disponibilité",
+	"availabilityPlaceholder": "Sélectionner la disponibilité",
+	"execute": "Appliquer",
+	"changeAvailability": "Changer la disponibilité",
+	"selectAvailabilityForConnector": "Veuillez sélectionner la disponibilité pour le connecteur {{connectorNum}}:",
+	"changeState": "Changer l'état",
+	"cancel": "Annuler",
+	"makeConnectorAvailable": "Rendre la prise disponible",
+	"makeConnectorUnavailable": "Rendre la prise indisponible",
+	"available": "Disponible",
+	"unavailable": "Indisponible",
+	"connectorStatusChanged": "Connecteur {{connectorNum}} {{status}} avec succès",
+	"deactivated": "désactivé",
+	"activated": "activé",
+	"scheduled": "Planifié",
+	"availabilityChangeScheduled": "Demande de changement de disponibilité planifiée",
+	"refused": "Refusé",
+	"terminalRefusedRequest": "La borne a refusé la demande de changement de disponibilité",
+	"unableToChangeState": "Impossible de modifier l'état de la prise",
+	"terminalOffline": "Borne hors ligne",
+	"terminalOfflineDetail": "La borne est hors ligne. Impossible de modifier la disponibilité.",
+	"terminalRequired": "Veuillez sélectionner un terminal",
+	"connectorRequired": "Veuillez sélectionner un connecteur",
+	"availabilityRequired": "Veuillez sélectionner une disponibilité",
+	"terminalEmpty": "Aucun terminal sélectionné",
+	"connectorEmpty": "Aucun connecteur sélectionné",
+	"availabilityEmpty": "Aucune disponibilité sélectionnée"
+}

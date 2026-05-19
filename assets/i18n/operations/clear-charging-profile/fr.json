@@ -1,0 +1,25 @@
+{
+	"title": {
+		"add": "Effacer le profil de charge"
+	},
+	"subtitle": {
+		"add": "Efface le profil de charge de la borne"
+	},
+	"terminal": "Borne",
+	"search": "Rechercher une borne...",
+	"execute": "Exécuter",
+	"chargingProfileID": "Id du profil de charge",
+	"chargePoint": "Connecteur",
+	"stackLevel": "Niveau de pile",
+	"chargingProfilePurpose": "Profil de charge",
+	"searchChargePoint": "Rechercher un point de charge...",
+	"searchChargingProfilePurpose": "Rechercher un profil de charge...",
+	"terminalEmpty": "Aucune borne trouvée",
+	"terminalRequired": "Veuillez sélectionner une borne",
+	"chargingProfileIDRequired": "Veuillez sélectionner un profil de charge",
+	"chargePointRequired": "Veuillez sélectionner un point de charge",
+	"stackLevelRequired": "Veuillez sélectionner un niveau de pile",
+	"chargingProfilePurposeRequired": "Veuillez sélectionner un profil de charge",
+	"chargePointEmpty": "Aucun point de charge trouvé",
+	"chargingProfilePurposeEmpty": "Aucun profil de charge trouvé"
+}

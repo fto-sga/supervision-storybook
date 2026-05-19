@@ -1,0 +1,14 @@
+{
+	"title": "Véhicules ventouses",
+  "table": {
+    "id": "#",
+    "terminalName": "Borne",
+    "address": "Adresse",
+    "resume": "Situation"
+  },
+  "mobile": {
+    "terminal": "Borne",
+    "city": "Ville",
+    "count": "Nombre"
+  }
+}

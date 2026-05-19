@@ -1,0 +1,169 @@
+{
+	"title": "Liste des prix",
+	"create-btn": "Ajouter un prix",
+	"table": {
+		"id": "#",
+		"title": "Intitulé",
+		"ocpiTariffId": "OCPI Tariff ID",
+		"nbTerminals": "Nb Bornes"
+	},
+	"actions": {
+		"details": "Détails",
+		"edit": "Modifier",
+		"delete": "Supprimer"
+	},
+	"delete-confirmation": {
+		"message": "Êtes-vous sûr de vouloir supprimer le groupe de prix '{{title}}' ?",
+		"header": "Suppression du groupe de prix",
+		"accept": "Supprimer",
+		"reject": "Annuler"
+	},
+	"notifications": {
+		"success": "Succès",
+		"error": "Erreur",
+		"delete-success": "Groupe de prix supprimé avec succès",
+		"delete-error": "Impossible de supprimer le groupe de prix",
+		"delete-not-found": "Impossible de supprimer le groupe de prix. Ce groupe de prix n'existe pas ou plus."
+	},
+	"create-update": {
+		"title": {
+			"add": "Création d'un tarif",
+			"edit": "Modification d'un tarif"
+		},
+		"subtitle": {
+			"add": "Remplissez les informations ci-dessous pour créer un tarif",
+			"edit": "Remplissez les informations ci-dessous pour modifier un tarif"
+		},
+		"back": "Retour",
+		"steps": {
+			"general": "Informations générales",
+			"configuration": "Configuration des tarifs",
+			"summary": "Résumé"
+		},
+		"form": {
+			"title": {
+				"label": "Intitulé du tarif",
+				"placeholder": "Entrez l'intitulé du tarif",
+				"required": "L'intitulé est requis"
+			},
+			"expired": "Expiré",
+			"current": "Prix actuel",
+			"future": "Prix futur",
+			"ocpiTariffId": {
+				"label": "OCPI Tariff ID",
+				"description": "Identifiant du tarif pour l'interopérabilité OCPI (optionnel)",
+				"placeholder": "Entrez l'ocpi tariff id"
+			},
+			"addRow": "Ajouter une ligne tarifaire",
+			"tariffNumber": "Prix #",
+			"type": "Type",
+			"typePlaceholder": "Sélectionnez le type de tarif",
+			"connectorNumber": "N° Connecteur",
+			"amount": "Montant HT",
+			"tva": "TVA (%)",
+			"quantity": {
+				"default": "Quantité (Wh)",
+				"session": "Quantité (branchement)",
+				"minute": "Quantité (minute)",
+				"conso": "Quantité (Wh)"
+			},
+			"quantitySuffix": {
+				"default": " Wh",
+				"session": " branchement",
+				"minute": " min",
+				"conso": " Wh"
+			},
+			"validityPeriod": "Période de validité",
+			"startDate": "Début",
+			"endDate": "Fin (optionnel)",
+			"endDateDescription": "Si la date de fin n'est pas précisée, le tarif sera valide sans limite de temps",
+			"minQuantity": "Quantité min",
+      "maxQuantity": "Quantité max",
+      "startHour": "Entre...",
+      "endHour": "Et...",
+      "hour": " heure",
+			"submit": {
+				"create": "Créer le tarif",
+				"edit": "Modifier le tarif"
+			}
+		},
+		"errors": {
+			"notFound": "Non trouvé",
+			"tariffNotFound": "Le tarif avec l'identifiant spécifié est introuvable.",
+			"error": "Erreur",
+			"loadError": "Une erreur s'est produite lors de la récupération des détails du tarif.",
+			"success": "Succès",
+			"createSuccess": "Les détails tarifaires ont été enregistrés avec succès.",
+			"updateSuccess": "Les détails tarifaires ont été mis à jour avec succès.",
+			"saveError": "Une erreur s'est produite lors de la sauvegarde des détails tarifaires."
+		}
+	},
+	"mobile": {
+		"title": "Titre",
+		"nbTerminals": "Nombre de bornes"
+	},
+	"details": {
+		"title": "Détails du tarif",
+		"back": "Retour à la liste",
+		"basicInfo": "Informations de base",
+		"id": "ID",
+		"ocpiTariffId": "OCPI Tariff ID",
+		"nbTerminals": "Nombre de bornes",
+		"priceDetails": "Détails des prix",
+		"noPriceDetails": "Aucun détail de prix disponible",
+		"simulator": {
+			"title": "Simulateur de prix",
+			"startDate": "Date de début",
+			"endDate": "Date de fin",
+			"consumption": "Consommation",
+			"connector": "Connecteur",
+			"withTva": "Inclure la TVA",
+			"calculating": "Calcul en cours...",
+			"result": "Prix estimé :"
+		},
+		"table": {
+			"type": "Type",
+			"connector": "N° Connecteur",
+			"price": "Prix HT",
+			"priceWithTax": "Prix TTC",
+			"tax": "TVA",
+			"quantity": "Quantité",
+			"minQuantity": "Min",
+			"maxQuantity": "Max",
+			"startHour": "Heure de début",
+			"endHour": "Heure de fin",
+			"startDate": "Date de début",
+			"endDate": "Date de fin",
+			"status": "Statut"
+		},
+		"types": {
+			"session": "Session",
+			"minute": "Minute",
+			"conso": "Consommation"
+		},
+		"quantity": {
+			"default": "Quantité",
+			"session": "Session",
+			"minute": "Minutes",
+			"conso": "Consommation"
+		},
+		"quantitySuffix": {
+			"default": "",
+			"session": "branchement",
+			"minute": "min",
+			"conso": "Wh"
+		},
+		"status": {
+			"current": "Actuel",
+			"future": "Futur",
+			"expired": "Expiré"
+		},
+		"errors": {
+			"notFound": "Non trouvé",
+			"tariffNotFound": "Le tarif avec l'identifiant spécifié est introuvable.",
+			"error": "Erreur",
+			"loadError": "Une erreur s'est produite lors de la récupération des détails du tarif.",
+			"priceCalculationError": "Une erreur s'est produite lors du calcul du prix."
+		}
+	}
+}

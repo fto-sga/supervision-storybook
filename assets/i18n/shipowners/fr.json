@@ -1,0 +1,38 @@
+{
+	"title": "Armateurs",
+  "header": {
+    "refusedShipowners": "Liste des armateurs refusés",
+    "shipowners": "Liste des armateurs"
+  },
+  "filters": "Filtres",
+  "global_search": "Recherche globale",
+  "no_data": "Aucune donnée disponible",
+	"table": {
+		"id": "#",
+    "name": "Nom",
+    "billingEmail": "Email de facturation",
+    "address": "Adresse",
+    "zipcode": "Code postal",
+    "cityName": "Ville",
+    "countryName": "Pays",
+    "companyId": "Siret",
+    "phoneNumber": "Téléphone",
+    "codeParis": "Code client"
+	},
+  "actions": {
+    "details": "Détails",
+    "delete": "Supprimer"
+  },
+  "mobile": {
+    "id": "ID",
+    "email": "Email",
+    "address": "Adresse",
+    "city": "Ville",
+    "country": "Pays",
+    "companyId": "ID Entreprise",
+    "phone": "Téléphone",
+    "codeParis": "Code Paris",
+    "details": "Détails",
+    "delete": "Supprimer"
+  }
+}

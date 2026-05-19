@@ -1,0 +1,15 @@
+{
+	"title": {
+		"add": "Redémarrer"
+	},
+	"subtitle": {
+		"add": "Sélectionnez les bornes et le type de redémarrage à effectuer"
+	},
+	"stations": "Sélectionnez les bornes",
+	"placeholder": "Sélectionnez les bornes",
+	"type": "Type de redémarrage",
+	"submit": "Redémarrer",
+	"stationsRequired": "Veuillez sélectionner au moins une borne",
+	"restartTypeRequired": "Veuillez sélectionner un type de redémarrage",
+	"noTerminal": "Aucune borne sélectionnée"
+}

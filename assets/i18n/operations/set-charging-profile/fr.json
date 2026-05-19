@@ -1,0 +1,39 @@
+{
+	"title": {
+		"add": "Configurer un profil de charge"
+	},
+	"subtitle": {
+		"add": "Configure un profil de charge sur une borne."
+	},
+	"terminal": "Terminal",
+	"terminalPlaceholder": "Rechercher un terminal...",
+	"noTerminals": "Aucune borne en ligne actuellement",
+	"connector": "Numéro de connecteur",
+	"connectorPlaceholder": "Sélectionner un connecteur",
+	"searchStation": "Rechercher une borne...",
+	"stationRequired": "Veuillez sélectionner une borne",
+	"searchConnector": "Rechercher un connecteur...",
+	"profile": "Sélectionner un profile de charge",
+	"searchProfile": "Rechercher un profile de charge...",
+	"chargingProfileId": "Id du profil de charge",
+	"chargingProfileIdPlaceholder": "Sélectionner un id de profil de charge",
+	"execute": "Appliquer",
+	"noPermission": "Vous n'avez pas la permission de lire les profils de charge.",
+	"permissionMissing": "Permission manquante",
+	"transaction": "Transaction",
+	"searchTransaction": "Rechercher une transaction...",
+	"noTransaction": "Aucune transaction en ligne actuellement",
+	"noConnector": "Aucun connecteur en ligne actuellement",
+	"noProfile": "Aucun profile de charge en ligne actuellement",
+	"noTerminal": "Aucune borne en ligne actuellement",
+	"profileRequired": "Veuillez sélectionner un profile de charge",
+	"chargePointRequired": "Veuillez sélectionner un connecteur",
+	"chargingProfileIdRequired": "Veuillez sélectionner un id de profil de charge",
+	"success": "Succès",
+	"error": "Erreur",
+	"invalidForm": "Veuillez remplir tous les champs requis.",
+	"applyError": "Une erreur est survenue lors de l'application du profil de charge.",
+	"applyPending": "Le message a bien été envoyé à la borne mais celle-ci n'as pas encore été traitée",
+	"applySuccess": "Le profil de charge a été appliqué avec succès.",
+	"loadConnectorsError": "Impossible de charger les numéros de connecteur"
+}

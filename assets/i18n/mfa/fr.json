@@ -1,0 +1,57 @@
+{
+  "trusted-devices": {
+    "title": "🔐 Mes appareils de confiance",
+    "subtitle": "Gérez les appareils autorisés à accéder à votre compte. Vous pouvez avoir jusqu'à <strong>5 appareils</strong> de confiance.",
+    "loading": "Chargement des appareils...",
+    "empty": {
+      "title": "Aucun appareil enregistré",
+      "subtitle": "Connectez-vous depuis un nouvel appareil pour l'ajouter à votre liste."
+    },
+    "table": {
+      "header": {
+        "device": "Appareil",
+        "status": "Statut",
+        "lastUsed": "Dernière utilisation",
+        "firstUsed": "Première utilisation",
+        "actions": "Actions"
+      },
+      "device": {
+        "unknown": "Appareil inconnu",
+        "browserUnknown": "Navigateur inconnu",
+        "osUnknown": "OS inconnu",
+        "typeUnknown": "Type inconnu"
+      },
+      "status": {
+        "verified": "Vérifié",
+        "pending": "En attente"
+      },
+      "actions": {
+        "resendEmail": "Renvoyer l'email de vérification",
+        "delete": "Supprimer cet appareil"
+      }
+    },
+    "limit": {
+      "title": "Limite d'appareils",
+      "count": "Vous avez <strong>{{current}}/{{max}}</strong> appareil(s) enregistré(s).",
+      "reached": "Vous devez supprimer un appareil existant pour en ajouter un nouveau."
+    },
+    "buttons": {
+      "back": "Retour",
+      "refresh": "Actualiser"
+    },
+    "messages": {
+      "loadError": "Impossible de charger la liste des appareils.",
+      "generalError": "Une erreur s'est produite.",
+      "resendSuccess": "Un email de vérification a été envoyé pour \"{{deviceName}}\".",
+      "resendError": "Impossible de renvoyer l'email.",
+      "deleteSuccess": "L'appareil \"{{deviceName}}\" a été supprimé.",
+      "deleteError": "Impossible de supprimer l'appareil."
+    },
+    "confirmDelete": {
+      "header": "Supprimer l'appareil",
+      "message": "Êtes-vous sûr de vouloir supprimer \"{{deviceName}}\" ?<br><br><strong>Vous devrez vérifier cet appareil à nouveau lors de votre prochaine connexion.</strong>",
+      "accept": "Supprimer",
+      "reject": "Annuler"
+    }
+  }
+}
